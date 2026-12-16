@@ -952,18 +952,6 @@
    "category": "影视"
   },
   {
-   "pluginId": "com.fanren.plugin.jar.zakabnzb",
-   "name": "🔞百年直播┃129平台",
-   "version": "1.0.0",
-   "url": "packages/zakabnzb.exe",
-   "format": "fxp1",
-   "sha256": "a0d68a997ae16d7be44831b29bf6ade4a447a795fa594205ae19c2765cd58d74",
-   "size": 8060877,
-   "stations": 1,
-   "updatedAt": "2026-12-01",
-   "category": "影视"
-  },
-  {
    "pluginId": "com.fanren.plugin.jar.zakachaoliu",
    "name": "🔞潮流AV(JAR)",
    "version": "1.0.0",
@@ -1847,30 +1835,6 @@
    "delistedNote": "已下架：整合包内置子插件版本已落后市场单包（qjs 1.0.1 / 现 1.0.5、ijk 1.0.0 / 现 1.0.2、mediaProxy 1.1.0 / 现 1.2.2、php 1.3.1 / 现 1.3.2），建议直接从市场安装各插件单包。下架标记仅隐藏市场展示，条目与安装包保留在本仓库不删除（已装用户本地记录不受影响），可随时恢复上架。"
   },
   {
-   "id": "iptv-ccsh",
-   "name": "IPTV 直播源（CCSH 采集）",
-   "author": "CCSH/IPTV",
-   "desc": "CCSH/IPTV 仓库全自动采集的央卫视+地方台直播源（每日 04:00 更新，含台标）。数据来源：https://github.com/CCSH/IPTV （MIT）。安装后写入直播配置，切到直播页即生效；频道台标随 m3u tvg-logo 自动加载。直连不可达时包内已用 gh-proxy.com 代理地址，可在源管理编辑。",
-   "version": "1.1.0",
-   "type": "live",
-   "category": "app",
-   "url": "packages/iptv-ccsh-1.1.0.json",
-   "size": 385,
-   "md5": "3d94c518d4797b07bfcb362d17dfe072",
-   "changelog": "v1.1.0：GitHub 加速代理失效修复——ghfast.top 节点已不可用，全量/精简/EPG 三处地址切换为 gh-proxy.com（与客户端默认代理一致）。已装用户在插件市场点更新即可；手动装过旧版的可在源管理自行替换地址。",
-   "tags": [
-    "直播",
-    "应用"
-   ],
-   "icon": "icons/iptv2.png",
-   "platforms": [
-    "android",
-    "win32"
-   ],
-   "delisted": true,
-   "delistedNote": "直播源很卡，用户体验不好；推荐使用沙盒自建 ysp 直播服务（实验室 → Linux 沙盒）。下架标记仅隐藏市场展示，条目与安装包保留在本仓库，可随时恢复上架。"
-  },
-  {
    "id": "lx-sync",
    "name": "洛雪同步",
    "author": "XCQ0607",
@@ -2694,354 +2658,6 @@
    "category": "模块"
   },
   {
-   "pluginId": "com.fanren.plugin.live.userm3u",
-   "name": "🔞成人点播",
-   "version": "1.0.0",
-   "url": "packages/userm3u.exe",
-   "format": "fxp1",
-   "sha256": "11597b161b213c489049c6027ca37cd147fff7abdfdc5e7edb5a27ff57291852",
-   "size": 2109180,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.zhubo",
-   "name": "🔞主播网红",
-   "version": "1.0.0",
-   "url": "packages/zhubo.exe",
-   "format": "fxp1",
-   "sha256": "ab882bd400923e52312a5d296832a3cae809ae82cd8e08b3ede600a6d48ef36a",
-   "size": 2617397,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.luanlun",
-   "name": "🔞乱伦精品",
-   "version": "1.0.0",
-   "url": "packages/luanlun.exe",
-   "format": "fxp1",
-   "sha256": "241c9a60e4749c4479428a4eaa81f71ce1b3e7ca43cc57a90901aa51d01f5e99",
-   "size": 1610297,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.huayu",
-   "name": "🔞华语精品",
-   "version": "1.0.0",
-   "url": "packages/huayu.exe",
-   "format": "fxp1",
-   "sha256": "7b9e80e07febd8a9f96d7c5bec59ef5ebbd3b7c658a650a0b5bfc3d242301136",
-   "size": 963175,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.guochan",
-   "name": "🔞国产精品",
-   "version": "1.0.0",
-   "url": "packages/guochan.exe",
-   "format": "fxp1",
-   "sha256": "193b562ad100900e9cab58b9d054c39a22bb8d8941d37c0d392f6eb2f777823f",
-   "size": 3515126,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.xuesheng",
-   "name": "🔞学生合集",
-   "version": "1.0.0",
-   "url": "packages/xuesheng.exe",
-   "format": "fxp1",
-   "sha256": "bc45cfb192eb0f52fe340f3abf885adf6b011029d9425f2ae30f19764ff3e729",
-   "size": 1594902,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.tanhua",
-   "name": "🔞探花约炮",
-   "version": "1.0.0",
-   "url": "packages/tanhua.exe",
-   "format": "fxp1",
-   "sha256": "44f376758063393884bc772d7160ec5b99e53bcdb4fbf27bf019426a873e3c0a",
-   "size": 1932661,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.riben",
-   "name": "🔞日本有码",
-   "version": "1.0.0",
-   "url": "packages/riben.exe",
-   "format": "fxp1",
-   "sha256": "ea83860ffe6e4326d68523b1a5c92b0be341d36fdca2794b43d942af2b22c709",
-   "size": 4475113,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.oumei",
-   "name": "🔞欧美大屌",
-   "version": "1.0.0",
-   "url": "packages/oumei.exe",
-   "format": "fxp1",
-   "sha256": "3917e0e8fa68f741f380b43dece2e385c0248654c0fd91826e5f956269c9a7b1",
-   "size": 3314891,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.heilian",
-   "name": "🔞黑料吃瓜",
-   "version": "1.0.0",
-   "url": "packages/heilian.exe",
-   "format": "fxp1",
-   "sha256": "19ca5e7ef410aee94d506b5f5ab9452e0524cdda854beb77e8c487d280cbff78",
-   "size": 1296010,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.community10",
-   "name": "🔞社区合集 10",
-   "version": "1.0.0",
-   "url": "packages/community10.exe",
-   "format": "fxp1",
-   "sha256": "9fd5c178889a774cefdb7130ae33614318e371aff7f8b3f1b2f3b6ec441430e4",
-   "size": 527857,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.community11",
-   "name": "🔞社区合集 11",
-   "version": "1.0.0",
-   "url": "packages/community11.exe",
-   "format": "fxp1",
-   "sha256": "3216d38af53ffa292f30f92d5335b1bf296bf9a7d1f53f9df83c4058a8fa2701",
-   "size": 335245,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.wuma",
-   "name": "🔞無碼專區",
-   "version": "1.0.0",
-   "url": "packages/wuma.exe",
-   "format": "fxp1",
-   "sha256": "d4ec2a23129199ab7fc63273d303dd4ad3c4c81a523cd302de169b166dd5806a",
-   "size": 5514456,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.wanghong",
-   "name": "🔞網紅頭條",
-   "version": "1.0.0",
-   "url": "packages/wanghong.exe",
-   "format": "fxp1",
-   "sha256": "adb5272f3f21194c9ffe8f28483b4d67ec7cd8d4dafa9e68fe6e1dc467d3c783",
-   "size": 904754,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.xingba",
-   "name": "🔞杏吧原創",
-   "version": "1.0.0",
-   "url": "packages/xingba.exe",
-   "format": "fxp1",
-   "sha256": "ff2a8a685f750dcc804069d9ab2488be1f61f069bdd37e6e38b36a406e9e3661",
-   "size": 144354,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.chengtou",
-   "name": "🔞成人頭條",
-   "version": "1.0.0",
-   "url": "packages/chengtou.exe",
-   "format": "fxp1",
-   "sha256": "5055c4b1ebbcc37ad3ac011b73d57179d8c7d30d6bcdcbfd1cfcaf930a78d4e3",
-   "size": 635347,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.zhifu",
-   "name": "🔞制服絲襪",
-   "version": "1.0.0",
-   "url": "packages/zhifu.exe",
-   "format": "fxp1",
-   "sha256": "bee307bf561eb7ba44273796a8ea0a4172e300cf672d67741d118dfe272a8449",
-   "size": 676349,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.qunjiao",
-   "name": "🔞群交淫亂",
-   "version": "1.0.0",
-   "url": "packages/qunjiao.exe",
-   "format": "fxp1",
-   "sha256": "348ccc54c9a8747ce419691db07a3bef04ccab5e74ca777e32c02ccd3bae5380",
-   "size": 439660,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.mingxing",
-   "name": "🔞明星換臉",
-   "version": "1.0.0",
-   "url": "packages/mingxing.exe",
-   "format": "fxp1",
-   "sha256": "44745facd52057e336475d40418a91a8d260a1ff31197941ecc92c1943b022ea",
-   "size": 622353,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.zipai",
-   "name": "🔞自拍偷拍",
-   "version": "1.0.0",
-   "url": "packages/zipai.exe",
-   "format": "fxp1",
-   "sha256": "777def829c40243a2bfbdb529cc136cc6c28a8ab4ab9758f480a407630deba0f",
-   "size": 5278767,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.avxiongdi",
-   "name": "🔞AV兄弟无码",
-   "version": "1.0.0",
-   "url": "packages/avxiongdi.exe",
-   "format": "fxp1",
-   "sha256": "af7e92444e34653742b02ad2d093cedda5eb577bc9cf4ee76a0e4a39369a8154",
-   "size": 105955,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.guochanse",
-   "name": "🔞国产色情",
-   "version": "1.0.0",
-   "url": "packages/guochanse.exe",
-   "format": "fxp1",
-   "sha256": "d90afad805e482047f0184f6ba36b4094f426cd8924578fb3cf6143c27f40864",
-   "size": 4620,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.riben2",
-   "name": "🔞日本有码 2",
-   "version": "1.0.0",
-   "url": "packages/riben2.exe",
-   "format": "fxp1",
-   "sha256": "10c2743c50c1908fb20ae82d049809f8882fb91336a4cb10bc91549c5a8c7da3",
-   "size": 1149780,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.douyu",
-   "name": "斗果",
-   "version": "1.0.0",
-   "url": "packages/douyu.exe",
-   "format": "fxp1",
-   "sha256": "faca1093cd4097e6e1ac1273da55d4d41597e0caaf7cdd4ae36e9336bc3044b0",
-   "size": 395,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.douyin",
-   "name": "音果",
-   "version": "1.0.0",
-   "url": "packages/douyin.exe",
-   "format": "fxp1",
-   "sha256": "bd70e8e023d60432a23b07c94adbdbd3cc748de16eb59c39b40d728587137132",
-   "size": 398,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.kugou",
-   "name": "狗果",
-   "version": "1.0.0",
-   "url": "packages/kugou.exe",
-   "format": "fxp1",
-   "sha256": "5b01d45f05228cb1babd2ec33e8f1758a1cc644e7ad06327ceff4f6801046316",
-   "size": 400,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.kuaishou",
-   "name": "手果",
-   "version": "1.0.0",
-   "url": "packages/kuaishou.exe",
-   "format": "fxp1",
-   "sha256": "5ef696fb60707e4d5869f2b8ebe7d3bb0ffc8b77503984be13b9aad1aa8c5920",
-   "size": 404,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.twitch",
-   "name": "弦果",
-   "version": "1.0.0",
-   "url": "packages/twitch.exe",
-   "format": "fxp1",
-   "sha256": "1a8bb90c91dfab4876c97d6b3e4808632bb389435dca205244a47956fa91b3f9",
-   "size": 398,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
-   "pluginId": "com.fanren.plugin.live.tiktok",
-   "name": "跃果",
-   "version": "1.0.0",
-   "url": "packages/tiktok.exe",
-   "format": "fxp1",
-   "sha256": "55566fa01e550c73ff2765d82bd287c89071d77bebdf2373e0aa4f5013cd343d",
-   "size": 398,
-   "stations": 1,
-   "updatedAt": "2026-12-02",
-   "category": "直播"
-  },
-  {
    "pluginId": "com.fanren.plugin.module.hiker",
    "name": "海阔小程序",
    "version": "1.0.0",
@@ -3267,18 +2883,6 @@
    "size": 8367,
    "stations": 1,
    "category": "影视",
-   "updatedAt": "2026-12-15"
-  },
-  {
-   "pluginId": "com.fanren.plugin.hope.cam4",
-   "name": "🔞CAM4（Hope）",
-   "version": "1.0.199",
-   "url": "packages/hope/cam4.zip",
-   "format": "hope",
-   "sha256": "781c3defd1ee04501e046632d33de94c47572f22b570fa9e209e7fca71783ffa",
-   "size": 6266,
-   "stations": 1,
-   "category": "直播",
    "updatedAt": "2026-12-15"
   },
   {
@@ -3918,18 +3522,6 @@
    "updatedAt": "2026-12-15"
   },
   {
-   "pluginId": "com.fanren.plugin.hope.kafeizhibo",
-   "name": "咖啡體育（Hope）",
-   "version": "1.0.344",
-   "url": "packages/hope/kafeizhibo.zip",
-   "format": "hope",
-   "sha256": "288b3025eb78de86a18a5216c0d9f548b800249787efc039a572959ee935a1fd",
-   "size": 5675,
-   "stations": 1,
-   "category": "直播",
-   "updatedAt": "2026-12-15"
-  },
-  {
    "pluginId": "com.fanren.plugin.hope.kkys",
    "name": "KKYS（Hope）",
    "version": "1.0.282",
@@ -4374,18 +3966,6 @@
    "updatedAt": "2026-12-15"
   },
   {
-   "pluginId": "com.fanren.plugin.hope.selive",
-   "name": "🔞色live（Hope）",
-   "version": "1.0.113",
-   "url": "packages/hope/selive.zip",
-   "format": "hope",
-   "sha256": "71938d22f260ff0128c83b022392fd0da25b27be2c2fb7970e7f49263c565f44",
-   "size": 5316,
-   "stations": 1,
-   "category": "直播",
-   "updatedAt": "2026-12-15"
-  },
-  {
    "pluginId": "com.fanren.plugin.hope.shenye",
    "name": "🔞深夜短劇（Hope）",
    "version": "1.0.330",
@@ -4395,18 +3975,6 @@
    "size": 3666,
    "stations": 1,
    "category": "短剧",
-   "updatedAt": "2026-12-15"
-  },
-  {
-   "pluginId": "com.fanren.plugin.hope.sooplive",
-   "name": "🔞SOOP（Hope）",
-   "version": "1.0.280",
-   "url": "packages/hope/sooplive.zip",
-   "format": "hope",
-   "sha256": "f6e61cd2cb3f6d84ac4809a80a85f8b4b4a12c589953685b4bec21e0bcafee44",
-   "size": 7463,
-   "stations": 1,
-   "category": "直播",
    "updatedAt": "2026-12-15"
   },
   {
@@ -4443,18 +4011,6 @@
    "size": 7991,
    "stations": 1,
    "category": "影视",
-   "updatedAt": "2026-12-15"
-  },
-  {
-   "pluginId": "com.fanren.plugin.hope.stripchat",
-   "name": "🔞StripChat（Hope）",
-   "version": "1.0.238",
-   "url": "packages/hope/stripchat.zip",
-   "format": "hope",
-   "sha256": "9119f987ace665475ace49fb7cd8d5c14a37d13f3497d605f4eebc88075e6cd1",
-   "size": 5920,
-   "stations": 1,
-   "category": "直播",
    "updatedAt": "2026-12-15"
   },
   {
@@ -4503,18 +4059,6 @@
    "size": 12584,
    "stations": 1,
    "category": "影视",
-   "updatedAt": "2026-12-15"
-  },
-  {
-   "pluginId": "com.fanren.plugin.hope.tvlive",
-   "name": "自訂 m3u 電視直播（Hope）",
-   "version": "1.0.354",
-   "url": "packages/hope/tvlive.zip",
-   "format": "hope",
-   "sha256": "0bd0b80b07a636a54f96071c2eebde2c6217182416e907472d73aa6b12f062f4",
-   "size": 5566,
-   "stations": 1,
-   "category": "直播",
    "updatedAt": "2026-12-15"
   },
   {
@@ -4635,18 +4179,6 @@
    "size": 15952,
    "stations": 1,
    "category": "影视",
-   "updatedAt": "2026-12-15"
-  },
-  {
-   "pluginId": "com.fanren.plugin.hope.xlovecam",
-   "name": "🔞XloveCam（Hope）",
-   "version": "1.0.212",
-   "url": "packages/hope/xlovecam.zip",
-   "format": "hope",
-   "sha256": "7b88e1b4fd5efb95eb40cf388776835949cb276cff69cb00909d961549c50e92",
-   "size": 7537,
-   "stations": 1,
-   "category": "直播",
    "updatedAt": "2026-12-15"
   },
   {
