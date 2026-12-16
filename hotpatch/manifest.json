@@ -84,6 +84,20 @@
       "size": 30802904,
       "baseVersion": "2026.12.139",
       "notes": "139补丁2：测试版转私有走鉴权版热更新、小说朗读文字页跟随、音乐播放出错修复、女优库国产女优入口，合并一个补丁"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612141,
+      "patch": 1,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so"
+      ],
+      "sha256": "bf7d0466840d5d67f19faf01d7c4f8e408b17a9f587b20c0a891280f627c0d1a",
+      "size": 30868440,
+      "baseVersion": "2026.12.141",
+      "notes": "141补丁1：全区内置恢复显示、插件市场安装站显示、直播内置29源恢复，没开18只藏成人站，合并一个补丁"
     }
   ]
 }
