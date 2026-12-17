@@ -3,17 +3,17 @@
   "releases": [
     {
       "flavor": "auth",
-      "version": "2026.12.139",
-      "versionCode": 202612139,
-      "tag": "v2026.12.139",
-      "name": "鸿蒙视界 2026.12.139",
-      "notes": "139:热更新自动弹窗重启/插件市场自动安装/网盘刮削修复/51站域名超时/MissAV兼容/测试版导航核心/py分享自动打开置顶/内置站点热更新/音乐竖屏点歌台(多媒体)",
-      "apkName": "hmfq-v2026.12.139-arm64.apk",
-      "apkSize": 89892031,
-      "apkSha256": "f6688d8def5e36760f1cd5877ec0d4a2eb4c9bd476b8b1cb139490d88e03be11",
-      "publishedAt": "2026-12-16T03:29:21Z",
-      "apkUrl": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/app-update-auth-202612139/hmfq-v2026.12.139-arm64.apk",
-      "htmlUrl": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/tag/app-update-auth-202612139"
+      "version": "2026.12.148",
+      "versionCode": 202612148,
+      "tag": "v2026.12.148",
+      "name": "鸿蒙视界 2026.12.148",
+      "notes": "148:Hope插件适配/直播内置29源/点播站源常在;补丁1删音乐MissAV首页广告本地优先;补丁2全维度核查修复",
+      "apkName": "hmfq-v2026.12.148-arm64.apk",
+      "apkSize": 90010913,
+      "apkSha256": "a5b30b8ed473b489119c0b1f3bd162f5d04453f0e6e563871305f34f809d2586",
+      "publishedAt": "2026-12-17T10:25:51Z",
+      "apkUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/download/v2026.12.148/hmfq-v2026.12.148-arm64.apk",
+      "htmlUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/tag/v2026.12.148"
     }
   ]
 }
