@@ -193,6 +193,23 @@
       "baseVersion": "2026.12.148",
       "notes": "热更新弹窗显示更新内容、插件市场爬虫工具专区、爬虫工具包上架、清单签名防篡改、含补丁1至4全部修复",
       "sig": "oXEPkTJ62MRqJaXmDub-K7uPXygdXpxOxA57C6aFGMCem0XOakKuPXAUXnz7RvIn_cCQZ--KM0Q28vut1SxaNA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 6,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so"
+      ],
+      "sha256": "72c26aef28583c16bba9ef414a4f44da1c9ca33d26be0f2bbf44baf95a0da7c3",
+      "size": 30868440,
+      "baseVersion": "2026.12.148",
+      "notes": "音乐残留全摘不再添加回来、添加的小说听书漫画记忆播放续章续位置、含补丁1至5全部修复",
+      "sig": "a6j7ANguKJbjL0pGJT4Zfwf0mZQ5LjQr3VQodjtF-sJpUCVDlBK-bqrGd-VIidlrWXETvJnRwnSel_wMB8pMxg"
     }
   ]
 }
