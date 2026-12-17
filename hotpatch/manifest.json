@@ -160,6 +160,22 @@
       "size": 30802904,
       "baseVersion": "2026.12.148",
       "notes": "148补丁3：书源适配老式选择器XPath正则GBK死源跳过、成人短剧全屏流并池、首页轮播恢复、补丁下载镜像优先进度显示最新版清单修正；含补丁1/2全部"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 4,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so"
+      ],
+      "sha256": "2e34c9d66b88492808b6c3fe286e1ccbba50602cb2251fca35f2378445bb51e1",
+      "size": 30868440,
+      "baseVersion": "2026.12.148",
+      "notes": "148补丁3：书源适配老式选择器XPath正则GBK死源跳过、成人短剧全屏流并池、首页轮播恢复、补丁下载镜像优先进度显示最新版清单修正；含补丁1/2全部"
     }
   ]
 }
