@@ -112,6 +112,20 @@
       "size": 30737368,
       "baseVersion": "2026.12.148",
       "notes": "148补丁1：音乐全删、MissAV演员库首页在线段恢复、播放广告字幕清洗默认开、本地播放线路优先在线被墙不报错，合并一个补丁"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 2,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so"
+      ],
+      "sha256": "06a71c10f39171cbed4ea9f39602691c0673af46e9042c7c0c7b8d0cf9ed4316",
+      "size": 30737368,
+      "baseVersion": "2026.12.148",
+      "notes": "148补丁2：全维度核查修复：MissAV首屏缓存失效旧纯本地、fixad带头线不包防403、热补丁黑名单不跨基线误杀、补丁下载超清单断、市场合集对账防串区幽灵站、MissAV去重、刮削限流停泵、代理流式关缓冲；含补丁1全部"
     }
   ]
 }
