@@ -210,6 +210,23 @@
       "baseVersion": "2026.12.148",
       "notes": "音乐残留全摘不再添加回来、添加的小说听书漫画记忆播放续章续位置、含补丁1至5全部修复",
       "sig": "a6j7ANguKJbjL0pGJT4Zfwf0mZQ5LjQr3VQodjtF-sJpUCVDlBK-bqrGd-VIidlrWXETvJnRwnSel_wMB8pMxg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 7,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so"
+      ],
+      "sha256": "470d7e19762b288227f6e019f3bffbd7b7d71dfd5a113397b3a9f2ba59943cd3",
+      "size": 30868440,
+      "baseVersion": "2026.12.148",
+      "notes": "听书后台不自动停止、切后台保活钉死缓冲不断、后台断流自动续播、含补丁1至6全部修复",
+      "sig": "H767-v_6Dj9N9-M0USh9_XMcH6pNZiaPLOdVyTPlEzM_4hJC4pJCaQjrZx8EqNm71AMLehvEB1BL6GgLwA4jVg"
     }
   ]
 }
