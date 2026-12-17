@@ -98,6 +98,20 @@
       "size": 30868440,
       "baseVersion": "2026.12.141",
       "notes": "141补丁1：全区内置恢复显示、插件市场安装站显示、直播内置29源恢复，没开18只藏成人站，合并一个补丁"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 1,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so"
+      ],
+      "sha256": "1755109202a2e27acd3b3800d90e91f26627634e2c7025056ad21f48b693ddfc",
+      "size": 30737368,
+      "baseVersion": "2026.12.148",
+      "notes": "148补丁1：音乐全删、MissAV演员库首页在线段恢复、播放广告字幕清洗默认开、本地播放线路优先在线被墙不报错，合并一个补丁"
     }
   ]
 }
