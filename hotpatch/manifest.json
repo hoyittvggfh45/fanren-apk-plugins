@@ -363,6 +363,23 @@
       "baseVersion": "2026.12.148",
       "notes": "数据库失败记录清了又出现修复：内置站点装载容忍合集/旧库缺可选表列不再报结构不完整、装载成功自动清旧失败记录、手动清除后同一次失败不再重复出现，含补丁1至16全部修复",
       "sig": "LPKWF7BMeYxSOtbaoGRZ-QBWPyCOdZ5NzPUUuOfXPPKiyt8J0CApRqwY8ja_QuJNp_VahL2rQs1O1D83Uw6Zdg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 18,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so"
+      ],
+      "sha256": "d1c559b930728c4bcb9e01aa5cac7a2f29d9f0bcb6d8f92867cefb3f77ac0a42",
+      "size": 31065048,
+      "baseVersion": "2026.12.148",
+      "notes": "爬虫一键免命令：导入Termux py直接自动爬最近更新（分类/搜索按钮切换、页数选择、停止继续断点续爬）、纯标准库随包直跑零下载、缺依赖自动安装官方优先（Termux/PyPI/npm官方，拉不到走市场镜像）、保存统一MYTV/db，含补丁1至17全部修复",
+      "sig": "64gF-zWtTF9bL2QnJPUDFeXqb-hvvMqY7tg7Y3EKxwGBXLQTZLPvTicAoJ1q9Ul64SxOIgUrJIn93g9yw5-4kQ"
     }
   ]
 }
