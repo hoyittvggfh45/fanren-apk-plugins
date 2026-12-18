@@ -278,6 +278,23 @@
       "baseVersion": "2026.12.148",
       "notes": "音乐存量真清理、站源管理与市场已装列表不再显示音乐、含补丁1至9全部修复",
       "sig": "pIfi3mf8SrPEJwhpTGO87clZnQ3J0_Vh7BFuH74r7ADMQxAz2EX5huoH45uKCLi9oogc0sXTNBAIaW1dtcSfTg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 11,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-11/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-11/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-11/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-11/libapp.so"
+      ],
+      "sha256": "a46197cbf0c4409356d864f477284797174183c04d1cf96987a3d133fe16a907",
+      "size": 30868440,
+      "baseVersion": "2026.12.148",
+      "notes": "Termux爬虫工具合并进一键爬取、爬取窗口可直接跑curl/sqlite3/git等工具、curl并入取页链、17RIP等站不再误判无引擎、含补丁1至10全部修复",
+      "sig": "WrXSnvZI5JGAIdDwa8_9kRZ-blssbcf0pKRTgZWIKwXGkkUCeP0AMGlYDhRCGnGBqC6tRmg6vOgat9GFFqw5_A"
     }
   ]
 }
