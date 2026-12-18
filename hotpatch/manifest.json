@@ -295,6 +295,23 @@
       "baseVersion": "2026.12.148",
       "notes": "爬虫依赖环境集成、导入py一键爬免输命令、导入js走node一键跑、node工具包上市场、含补丁1至11全部修复",
       "sig": "KNTgJ21WWyPPbi5boxC8saXpodtVF2uuzT6AlQOEsVIKMX-wL4ommES01qkWODFqjgeTjifU_GWOUgq8_Ye4BQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 12,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so"
+      ],
+      "sha256": "2baee936d4609bac6314253af3be368af013b822912351ca31345d3e6302f20a",
+      "size": 30868440,
+      "baseVersion": "2026.12.148",
+      "notes": "爬虫依赖环境集成、导入py一键爬免输命令、导入js走node一键跑、node工具包上市场、含补丁1至11全部修复",
+      "sig": "lT50ZNXk_Shqag63XVpYxOlO3BwDBjzy7tjnGkKKl59NU5lfb_soxK4ScXwoN1CnppH1zR1e_-QQ1ktaMQfR2w"
     }
   ]
 }
