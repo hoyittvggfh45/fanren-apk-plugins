@@ -380,6 +380,26 @@
       "baseVersion": "2026.12.148",
       "notes": "爬虫一键免命令：导入Termux py直接自动爬最近更新（分类/搜索按钮切换、页数选择、停止继续断点续爬）、纯标准库随包直跑零下载、缺依赖自动安装官方优先（Termux/PyPI/npm官方，拉不到走市场镜像）、保存统一MYTV/db，含补丁1至17全部修复",
       "sig": "64gF-zWtTF9bL2QnJPUDFeXqb-hvvMqY7tg7Y3EKxwGBXLQTZLPvTicAoJ1q9Ul64SxOIgUrJIn93g9yw5-4kQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612149,
+      "patch": 1,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-1/libapp.so.hmenc",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-1/libapp.so.hmenc",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-1/libapp.so.hmenc",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-1/libapp.so.hmenc"
+      ],
+      "sha256": "021eb486fe531a0326f5ae62d45636ceee1fae1f47dfcd8a2a4c47059e35824b",
+      "size": 27264005,
+      "enc": "hmenc1",
+      "plainSha256": "d62e377f9a879e288e3814e9c92be247250263284320706d3237018138b10fac",
+      "plainSize": 27263960,
+      "baseVersion": "2026.12.149",
+      "notes": "直播页站点下方新增刷剧直播（竖屏全屏上下滑换频道）、手动复制ID绑定防自动循环闪退、内置站点装载失败修复、女优信息行、MissAV中转代理播放，含此前全部修复",
+      "sig": "MxAXB-EIS3vwafQqKa4sGhRw1JQ0VzCztd-P04OYQ71YULpaWV1dfAJlS_f0tnYZ4wAy4qa61BgkOM5IF_fGyA"
     }
   ]
 }
