@@ -312,6 +312,23 @@
       "baseVersion": "2026.12.148",
       "notes": "爬虫依赖环境集成、导入py一键爬免输命令、导入js走node一键跑、node工具包上市场、含补丁1至11全部修复",
       "sig": "lT50ZNXk_Shqag63XVpYxOlO3BwDBjzy7tjnGkKKl59NU5lfb_soxK4ScXwoN1CnppH1zR1e_-QQ1ktaMQfR2w"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 13,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so"
+      ],
+      "sha256": "bc7ce929e70e543d7527ae9152f1958a09bd87beb7495209d2407b0453bb70dc",
+      "size": 30999512,
+      "baseVersion": "2026.12.148",
+      "notes": "爬虫保存文件统一到同一保存路径、原爬虫与Termux按钮合并到顶栏一排、含补丁1至12全部修复",
+      "sig": "eb0fOuomz0dbvi7rdgKrENO-Ylr0c-VGGb8WdbMTvirE4xoxpvPKNf8QOaTIUsX0pPkoY8BgFnpEZmD5CasHsQ"
     }
   ]
 }
