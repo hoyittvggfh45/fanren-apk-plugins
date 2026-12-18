@@ -4366,6 +4366,17 @@
       "size": 34394663,
       "category": "爬虫工具",
       "updatedAt": "2026-12-18"
+    },
+    {
+      "pluginId": "com.fanren.plugin.tool.python",
+      "name": "爬虫工具·Python",
+      "version": "3.14.10",
+      "url": "packages/crawler-tool-python-3.14.10.zip",
+      "format": "crawler-tool",
+      "sha256": "bbfaa9ff6efc0009f6bd64d7e20bf6b62b67e6be033c1dca0845d3edc5349c07",
+      "size": 10898672,
+      "category": "爬虫工具",
+      "updatedAt": "2026-12-18"
     }
   ],
   "cores": [
