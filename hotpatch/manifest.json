@@ -329,6 +329,23 @@
       "baseVersion": "2026.12.148",
       "notes": "爬虫保存文件统一到同一保存路径、原爬虫与Termux按钮合并到顶栏一排、含补丁1至12全部修复",
       "sig": "eb0fOuomz0dbvi7rdgKrENO-Ylr0c-VGGb8WdbMTvirE4xoxpvPKNf8QOaTIUsX0pPkoY8BgFnpEZmD5CasHsQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 16,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so"
+      ],
+      "sha256": "0dca8e27fbc4400963690a4f9a95bc570fce53730d154ebf440e1a143041c0c5",
+      "size": 30999512,
+      "baseVersion": "2026.12.148",
+      "notes": "热更新自动推送后台下载：仓库上架新补丁约1分钟自动后台下载弹窗重启、切换界面不重复下载、软件更新页显示当前与仓库最新补丁号，含补丁1至15全部修复",
+      "sig": "spvmyWUg76jRvc67QwieSiAwUAb2i0iQtkHMj4BQtbyol3rm_9svc7DqRBiq_E0-WxDw8mE3v117iZUIqlpgkg"
     }
   ]
 }
