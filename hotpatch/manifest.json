@@ -261,6 +261,23 @@
       "baseVersion": "2026.12.148",
       "notes": "短剧区与插件市场短剧站点修复、Hope短剧分类与选中站恢复、站点库装载失败不撤站、含补丁1至8全部修复",
       "sig": "THWMk9uSlG4nt2fBbyvcdjpIuvsOqcAF_MYAC9_GPJB3FzA5WbYaO5kprujy3Wj5AtNRCqiWphv-vzW4cTTqEA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612148,
+      "patch": 10,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so"
+      ],
+      "sha256": "5a09f3d4fa20a054da2f84600482822a9da4505a98b38ba22964ac557d2ebc5e",
+      "size": 30868440,
+      "baseVersion": "2026.12.148",
+      "notes": "音乐存量真清理、站源管理与市场已装列表不再显示音乐、含补丁1至9全部修复",
+      "sig": "pIfi3mf8SrPEJwhpTGO87clZnQ3J0_Vh7BFuH74r7ADMQxAz2EX5huoH45uKCLi9oogc0sXTNBAIaW1dtcSfTg"
     }
   ]
 }
