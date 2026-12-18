@@ -4355,6 +4355,17 @@
       "size": 9249508,
       "category": "爬虫工具",
       "updatedAt": "2026-12-18"
+    },
+    {
+      "pluginId": "com.fanren.plugin.tool.node",
+      "name": "爬虫工具·Node.js",
+      "version": "24.24.0",
+      "url": "packages/crawler-tool-node-24.24.0.zip",
+      "format": "crawler-tool",
+      "sha256": "64ceece8523d647138565da28fdaed4f6e099ced6bb19e701bdd4754d401789a",
+      "size": 34394663,
+      "category": "爬虫工具",
+      "updatedAt": "2026-12-18"
     }
   ],
   "cores": [
