@@ -499,6 +499,23 @@
       "size": 27395032,
       "notes": "150补丁2：源检测界面统一（站点列表源检测同款三页签界面）；源检测返回后台继续检测；书源分流检测（小说/漫画/听书）；数据库db/sql检测含导入库；检测失败不标记、直接提示删除卸载；软件更新可在app内更新（我的页软件更新行，app内检查下载整包弹窗安装）。含此前全部修复（明文补丁）。",
       "sig": "qVKctbvvZstarDK02NAVTRhTKUKqcqe6-d3KKTUH39oV4yHdPb8oTGhVK83InSJS3KZBmff0nvRE4P6u5j2xoQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 1,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-1/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-1/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-1/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-1/libapp.so"
+      ],
+      "sha256": "2c29f13c0d7c16a9a6d7055d82a9877b81742447de1454235a9cb6115c457c01",
+      "size": 27460568,
+      "notes": "151补丁1：源检测统一日志发机器人（站点域名、分类/列表/标题/封面/取流哪一步取不到统一日志，跑完自动发、导出检测报告自动发）；黄果与51短剧封面修复（拆死中继直连图床、缓存失败裸图直取）。含此前全部修复（明文补丁）。",
+      "sig": "o7JpNywhyto_lFGQ4KfIseHk7PG2GbUSl3IQpkr9T0pxA_Fq6naouIP-QKw1RJFJJhsahPZXPXCDyeYkMpgC1g"
     }
   ]
 }
