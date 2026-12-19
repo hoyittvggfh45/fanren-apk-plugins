@@ -448,6 +448,23 @@
       "baseVersion": "2026.12.149",
       "notes": "搜索卡顿修复（快站先出渐进上屏、本地库并行、同词缓存秒出）、详情无法播放修复（预览缓存直达详情、失败自动重取免包裹兜底），含此前全部修复（明文补丁）",
       "sig": "TiKxdZoGfzWcCarg0qrg9ZCFohhPuL-nxMrCk625RKelVe-OiXy9YQ5ru0GaADlIvhI1PigQyNAeJ6_cxCZgww"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612149,
+      "patch": 7,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so"
+      ],
+      "sha256": "a942cf68b2f1d04b49203da420cae562674441066dcbc7ead5300db94ac54e19",
+      "size": 27329496,
+      "baseVersion": "2026.12.149",
+      "notes": "源检测融合（壳内源检测工具三页签、内置/插件市场/导入/手机本地目录源全量检测、失败源删除、域名通播放不通判失效删除），含此前全部修复（明文补丁）",
+      "sig": "UKC8fgFRl1krJZ7C-lgLhAXip-TYF1PF55nOUyIsK0dqPYVsmfO4DNwFzm5417cplbNzxV_cw7TcxmIQI_hGsA"
     }
   ]
 }
