@@ -550,6 +550,23 @@
       "size": 27460568,
       "notes": "151补丁3：支持 dr3 JS 源导入播放（三站合一短剧：91crdj/黄果/野果，导入自动识别站名进短剧区，封面与黄果播放列表 proxy 解密）；详情页播放器海报墙恢复（点播短剧详情顶部内嵌播放器与整页海报墙、选集内嵌起播）；含补丁2播放器统一与全区域触控拉伸及此前全部修复（明文补丁）。",
       "sig": "zdUqOVEE3C5ohrA1OqStdjVDGiQPlQsqfzcNB_tvUHbXAqxu2lRSu0moWB8npfaW25NGTx5vNce2Mc4kQcpu1A"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 4,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-4/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-4/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-4/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-4/libapp.so"
+      ],
+      "sha256": "4ece0fbfcf3508c8a25465f6a59d56ed892491845f871c3c47b389b170aee9c0",
+      "size": 27591640,
+      "notes": "151补丁4：番茄核心短剧常驻恢复、三站合一短剧内置（番茄/红果/红果镜像不可卸载、墓碑自愈、站表置顶番茄第一）；上游对照兜底（书架增量翻页与整理菜单批量导入、听书自动连播失败重试、漫画翻页预加载重试与下一章预取、短剧画质高度记忆与内嵌首帧看门狗换档）；详情头区演员头像恢复（追剧旁小头像芯片行）；含补丁3 dr3 JS 源与详情播放器海报墙及此前全部修复（明文补丁）。",
+      "sig": "vU32b9GayZnjTy6iHDj585WTDF2CTedhvJnk6F26Xpx_ZlAOy_Aap4XoWfY8WWFDuvUpfqLX8lF6sg8ijRO19g"
     }
   ]
 }
