@@ -431,6 +431,23 @@
       "baseVersion": "2026.12.149",
       "notes": "全手动鉴权（不自动跳不轮询，手动复制ID粘贴绑定）、手动签到、机器人面板内嵌网页面板打开，含此前全部修复（明文补丁）",
       "sig": "YZl8xK13ne4P3O4fFihzCUw7eoLwR1j1AxScskbYkCvboXEKqCaPWXprb5X0iDvqe7NL-HPIbjvKOoA1yQTvWA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612149,
+      "patch": 6,
+      "flutter": "3.50.0",
+      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
+        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so"
+      ],
+      "sha256": "7a9a962b2ea4048681b53c7c7a8c7701f03a70d832358094926c4a12eb2c9237",
+      "size": 27263960,
+      "baseVersion": "2026.12.149",
+      "notes": "搜索卡顿修复（快站先出渐进上屏、本地库并行、同词缓存秒出）、详情无法播放修复（预览缓存直达详情、失败自动重取免包裹兜底），含此前全部修复（明文补丁）",
+      "sig": "TiKxdZoGfzWcCarg0qrg9ZCFohhPuL-nxMrCk625RKelVe-OiXy9YQ5ru0GaADlIvhI1PigQyNAeJ6_cxCZgww"
     }
   ]
 }
