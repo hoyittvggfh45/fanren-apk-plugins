@@ -533,6 +533,23 @@
       "size": 27460568,
       "notes": "151补丁2：播放器统一按照点播来（演员库挂载库详情改点播深色同款、内嵌播放器控件照点播、短剧详情钉顶内嵌起播、网盘多媒体走点播详情链）；默认完整显示不拉伸，所有区域可拉伸播放：触控画面钮循环完整/铺满/拉伸、双指外张拉伸内收完整。含此前全部修复（明文补丁）。",
       "sig": "pDGStdTOtHyLdtPS-w0o11ngPZ-PIp8-lfY-y2Jq1FAGAZjdl6OE5w2EWIoPJK2HMoUmr1RoqnsjCNEOLZxWcw"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 3,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-3/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-3/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-3/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-3/libapp.so"
+      ],
+      "sha256": "c00da73059a9482b450ca123abf8991cbe512a0089531201109a6efb0bbb8868",
+      "size": 27460568,
+      "notes": "151补丁3：支持 dr3 JS 源导入播放（三站合一短剧：91crdj/黄果/野果，导入自动识别站名进短剧区，封面与黄果播放列表 proxy 解密）；详情页播放器海报墙恢复（点播短剧详情顶部内嵌播放器与整页海报墙、选集内嵌起播）；含补丁2播放器统一与全区域触控拉伸及此前全部修复（明文补丁）。",
+      "sig": "zdUqOVEE3C5ohrA1OqStdjVDGiQPlQsqfzcNB_tvUHbXAqxu2lRSu0moWB8npfaW25NGTx5vNce2Mc4kQcpu1A"
     }
   ]
 }
