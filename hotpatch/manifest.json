@@ -584,6 +584,23 @@
       "size": 27591640,
       "notes": "151补丁5：书架导入失败请重试修复（原生多选随整包未到时自动回落单选导入，导入错误透传人话不再一律请重试）；含补丁4核心短剧常驻、三站合一内置、上游兜底、演员头像及此前全部修复（明文补丁）。",
       "sig": "oOHdN0NioB0dvPBO2bFUQG9gIGkmtlN-BgWBHh6BWsK6nZ0wHDUUPV1rYyGKXWPZEl0VqT21jQ0eJvlVl7D72Q"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 6,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-6/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-6/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-6/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-6/libapp.so"
+      ],
+      "sha256": "9ee2618a6162e2a259bafb6ea9e3785ffcce6f67a1ae3f732ca01ee138600b71",
+      "size": 27722712,
+      "notes": "151补丁6：书源JSON适配修复（书旗小说标题不再露JSON原文、封面与分类详情字段按阅读规则解析，JSON字符串节点、@js链段、模板、init、explore分类与JS垫片补齐，更多json书源能打开）；含补丁5书架导入、补丁4核心短剧常驻三站合一内置及此前全部修复（明文补丁）。",
+      "sig": "_SHyb7PkZItC0KQAm7G4wN-3BlK8uCgz0zqKHR5QZGuShymxR9yf6LIKmW_XkqBstp_YlMT-Dcxq5NqGHRvnag"
     }
   ]
 }
