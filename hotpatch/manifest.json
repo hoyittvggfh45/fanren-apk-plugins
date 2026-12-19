@@ -1,470 +1,487 @@
 {
-  "version": 1,
-  "patches": [
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612137,
-      "patch": 1,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so"
-      ],
-      "sha256": "4c7587d7d4dda140f95467de54f54c6b2024bea47064cc52ee08544ff32f1b74",
-      "size": 30475224,
-      "baseVersion": "2026.12.137",
-      "notes": "137补丁1：小说其他源朗读修复、Hope插件专区分类、软件更新页自动热更新"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612137,
-      "patch": 2,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so"
-      ],
-      "sha256": "f5796a2d83a88813b666efb54b02398c11a246ac420404d1b2c8917e2719bb51",
-      "size": 30475224,
-      "baseVersion": "2026.12.137",
-      "notes": "137补丁2：短剧区长按卸载、听书封面、书架飞卢听书修复（叠补丁1全部）"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612138,
-      "patch": 1,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so"
-      ],
-      "sha256": "a9972b1eaae0a0da86afa7ecdb2b9f352b0429e50984ad5520e734ada6795900",
-      "size": 30606296,
-      "baseVersion": "2026.12.138",
-      "notes": "138补丁1：书架影视保存播放线路修复（自动保存当时播放链接、书架打开直接播保存链接不重新搜索，演员库播本地数据库链接）、测试版版本号自动更新修复"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612138,
-      "patch": 2,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so"
-      ],
-      "sha256": "60e59cab8c67f3b593c8c8799c1f21ff34238deb1214e9c87fff3dee23af7434",
-      "size": 30606296,
-      "baseVersion": "2026.12.138",
-      "notes": "138补丁2：热更新自动更新弹窗提示重启（10分钟自动查下载、下载完自动弹窗立即重启/下次打开时生效），含补丁1全部修复"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612139,
-      "patch": 1,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so"
-      ],
-      "sha256": "5932b37b40fae50e62a146aaac60afc7b9f7abc51d913a2b789cfceb252478aa",
-      "size": 30802904,
-      "baseVersion": "2026.12.139",
-      "notes": "139补丁1：鉴权版导航切换分组/弧形、音乐顶部返回条摘除、音乐源内置酷我网易云、洛雪音源接入、小说朗读真人/说书风格，合并一个补丁双版同步"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612139,
-      "patch": 2,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so"
-      ],
-      "sha256": "0c8760e2572f38c90aa302d86b09e7395c997b061a46460ffe2d077fb3b3eb7b",
-      "size": 30802904,
-      "baseVersion": "2026.12.139",
-      "notes": "139补丁2：测试版转私有走鉴权版热更新、小说朗读文字页跟随、音乐播放出错修复、女优库国产女优入口，合并一个补丁"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612141,
-      "patch": 1,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so"
-      ],
-      "sha256": "bf7d0466840d5d67f19faf01d7c4f8e408b17a9f587b20c0a891280f627c0d1a",
-      "size": 30868440,
-      "baseVersion": "2026.12.141",
-      "notes": "141补丁1：全区内置恢复显示、插件市场安装站显示、直播内置29源恢复，没开18只藏成人站，合并一个补丁"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 1,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so"
-      ],
-      "sha256": "1755109202a2e27acd3b3800d90e91f26627634e2c7025056ad21f48b693ddfc",
-      "size": 30737368,
-      "baseVersion": "2026.12.148",
-      "notes": "148补丁1：音乐全删、MissAV演员库首页在线段恢复、播放广告字幕清洗默认开、本地播放线路优先在线被墙不报错，合并一个补丁"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 2,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so"
-      ],
-      "sha256": "06a71c10f39171cbed4ea9f39602691c0673af46e9042c7c0c7b8d0cf9ed4316",
-      "size": 30737368,
-      "baseVersion": "2026.12.148",
-      "notes": "148补丁2：全维度核查修复：MissAV首屏缓存失效旧纯本地、fixad带头线不包防403、热补丁黑名单不跨基线误杀、补丁下载超清单断、市场合集对账防串区幽灵站、MissAV去重、刮削限流停泵、代理流式关缓冲；含补丁1全部"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 3,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so"
-      ],
-      "sha256": "c5df57c80057a258ef1a16353f2d13474cc729223039db8884f742ff0d24e7b1",
-      "size": 30802904,
-      "baseVersion": "2026.12.148",
-      "notes": "148补丁3：书源适配老式选择器XPath正则GBK死源跳过、成人短剧全屏流并池、首页轮播恢复、补丁下载镜像优先进度显示最新版清单修正；含补丁1/2全部"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 4,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so"
-      ],
-      "sha256": "2e34c9d66b88492808b6c3fe286e1ccbba50602cb2251fca35f2378445bb51e1",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "148补丁3：书源适配老式选择器XPath正则GBK死源跳过、成人短剧全屏流并池、首页轮播恢复、补丁下载镜像优先进度显示最新版清单修正；含补丁1/2全部"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 5,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so"
-      ],
-      "sha256": "9afacb915c6a3b068472b99da09f2815ce81b339f36a2af26135568d5785a4e1",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "热更新弹窗显示更新内容、插件市场爬虫工具专区、爬虫工具包上架、清单签名防篡改、含补丁1至4全部修复",
-      "sig": "oXEPkTJ62MRqJaXmDub-K7uPXygdXpxOxA57C6aFGMCem0XOakKuPXAUXnz7RvIn_cCQZ--KM0Q28vut1SxaNA"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 6,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so"
-      ],
-      "sha256": "72c26aef28583c16bba9ef414a4f44da1c9ca33d26be0f2bbf44baf95a0da7c3",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "音乐残留全摘不再添加回来、添加的小说听书漫画记忆播放续章续位置、含补丁1至5全部修复",
-      "sig": "a6j7ANguKJbjL0pGJT4Zfwf0mZQ5LjQr3VQodjtF-sJpUCVDlBK-bqrGd-VIidlrWXETvJnRwnSel_wMB8pMxg"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 7,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so"
-      ],
-      "sha256": "470d7e19762b288227f6e019f3bffbd7b7d71dfd5a113397b3a9f2ba59943cd3",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "听书后台不自动停止、切后台保活钉死缓冲不断、后台断流自动续播、含补丁1至6全部修复",
-      "sig": "H767-v_6Dj9N9-M0USh9_XMcH6pNZiaPLOdVyTPlEzM_4hJC4pJCaQjrZx8EqNm71AMLehvEB1BL6GgLwA4jVg"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 8,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so"
-      ],
-      "sha256": "04de847b5f5f29d442946d57d76d2f9b2254c4b54c446fc9f4a88e5dd12ae31d",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "番茄采集包zip可导回书架与进度、导入页新增从采集包导入、含补丁1至7全部修复",
-      "sig": "CWF0p2XrZMzns0oOpfQUeaezpqkytQw3aSQsBUJT34GYgfPKM3pE957VUYPj6EFfYFNGCYjBh6O1XVYMSrISbw"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 9,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so"
-      ],
-      "sha256": "c447477f4fe222c69c27d66b232e34e6401bd18507b0793befd4f1d1ccfbed23",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "短剧区与插件市场短剧站点修复、Hope短剧分类与选中站恢复、站点库装载失败不撤站、含补丁1至8全部修复",
-      "sig": "THWMk9uSlG4nt2fBbyvcdjpIuvsOqcAF_MYAC9_GPJB3FzA5WbYaO5kprujy3Wj5AtNRCqiWphv-vzW4cTTqEA"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 10,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so"
-      ],
-      "sha256": "5a09f3d4fa20a054da2f84600482822a9da4505a98b38ba22964ac557d2ebc5e",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "音乐存量真清理、站源管理与市场已装列表不再显示音乐、含补丁1至9全部修复",
-      "sig": "pIfi3mf8SrPEJwhpTGO87clZnQ3J0_Vh7BFuH74r7ADMQxAz2EX5huoH45uKCLi9oogc0sXTNBAIaW1dtcSfTg"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 11,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so"
-      ],
-      "sha256": "2baee936d4609bac6314253af3be368af013b822912351ca31345d3e6302f20a",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "爬虫依赖环境集成、导入py一键爬免输命令、导入js走node一键跑、node工具包上市场、含补丁1至11全部修复",
-      "sig": "KNTgJ21WWyPPbi5boxC8saXpodtVF2uuzT6AlQOEsVIKMX-wL4ommES01qkWODFqjgeTjifU_GWOUgq8_Ye4BQ"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 12,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so"
-      ],
-      "sha256": "2baee936d4609bac6314253af3be368af013b822912351ca31345d3e6302f20a",
-      "size": 30868440,
-      "baseVersion": "2026.12.148",
-      "notes": "爬虫依赖环境集成、导入py一键爬免输命令、导入js走node一键跑、node工具包上市场、含补丁1至11全部修复",
-      "sig": "lT50ZNXk_Shqag63XVpYxOlO3BwDBjzy7tjnGkKKl59NU5lfb_soxK4ScXwoN1CnppH1zR1e_-QQ1ktaMQfR2w"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 13,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so"
-      ],
-      "sha256": "bc7ce929e70e543d7527ae9152f1958a09bd87beb7495209d2407b0453bb70dc",
-      "size": 30999512,
-      "baseVersion": "2026.12.148",
-      "notes": "爬虫保存文件统一到同一保存路径、原爬虫与Termux按钮合并到顶栏一排、含补丁1至12全部修复",
-      "sig": "eb0fOuomz0dbvi7rdgKrENO-Ylr0c-VGGb8WdbMTvirE4xoxpvPKNf8QOaTIUsX0pPkoY8BgFnpEZmD5CasHsQ"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 16,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so"
-      ],
-      "sha256": "0dca8e27fbc4400963690a4f9a95bc570fce53730d154ebf440e1a143041c0c5",
-      "size": 30999512,
-      "baseVersion": "2026.12.148",
-      "notes": "热更新自动推送后台下载：仓库上架新补丁约1分钟自动后台下载弹窗重启、切换界面不重复下载、软件更新页显示当前与仓库最新补丁号，含补丁1至15全部修复",
-      "sig": "spvmyWUg76jRvc67QwieSiAwUAb2i0iQtkHMj4BQtbyol3rm_9svc7DqRBiq_E0-WxDw8mE3v117iZUIqlpgkg"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 17,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so"
-      ],
-      "sha256": "7a58556fa633c144fa3ed7a62a21786c0980776eb8e7036afee7cd8b34284d2f",
-      "size": 30999512,
-      "baseVersion": "2026.12.148",
-      "notes": "数据库失败记录清了又出现修复：内置站点装载容忍合集/旧库缺可选表列不再报结构不完整、装载成功自动清旧失败记录、手动清除后同一次失败不再重复出现，含补丁1至16全部修复",
-      "sig": "LPKWF7BMeYxSOtbaoGRZ-QBWPyCOdZ5NzPUUuOfXPPKiyt8J0CApRqwY8ja_QuJNp_VahL2rQs1O1D83Uw6Zdg"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612148,
-      "patch": 18,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so"
-      ],
-      "sha256": "d1c559b930728c4bcb9e01aa5cac7a2f29d9f0bcb6d8f92867cefb3f77ac0a42",
-      "size": 31065048,
-      "baseVersion": "2026.12.148",
-      "notes": "爬虫一键免命令：导入Termux py直接自动爬最近更新（分类/搜索按钮切换、页数选择、停止继续断点续爬）、纯标准库随包直跑零下载、缺依赖自动安装官方优先（Termux/PyPI/npm官方，拉不到走市场镜像）、保存统一MYTV/db，含补丁1至17全部修复",
-      "sig": "64gF-zWtTF9bL2QnJPUDFeXqb-hvvMqY7tg7Y3EKxwGBXLQTZLPvTicAoJ1q9Ul64SxOIgUrJIn93g9yw5-4kQ"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612149,
-      "patch": 2,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so"
-      ],
-      "sha256": "4877c41150c83c89e343cf8d0ed39fdfeb7923fe2adfa5df2d09f03ff5fc7fb6",
-      "size": 27263960,
-      "baseVersion": "2026.12.149",
-      "notes": "修复热更新无法安装与无限重启（明文补丁跳过解密冻结、解密隔离线程、失败原因上屏），直播页站点下方新增刷剧直播（竖屏全屏上下滑换频道）、手动复制ID绑定防自动循环闪退、内置站点装载失败修复、女优信息行、MissAV中转代理播放，含此前全部修复",
-      "sig": "U5JTsF6IcXoytPKAvmkkvNYHJd9NkX5G3ev9tGVz7TqjAlguPlT6Eek8GgLrFtO6zPnzWpJ7I5qLSUkcqb9o9A"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612149,
-      "patch": 4,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so"
-      ],
-      "sha256": "45e0bb374a62edf62c94e637304ab81c4b04dda98f8d5222f8ae7002a671ba49",
-      "size": 27263960,
-      "baseVersion": "2026.12.149",
-      "notes": "app内自动签到（我的页自动签到卡，打开自动签到保活）、机器人面板行（红果账号下面插件市场上面）、女优名单有码女优/无码女优筛选、厂商筛选含一本道与数字番号演员、刷剧直播与站点平铺一排、听书翻页加载失败修复，含此前全部修复（明文补丁）",
-      "sig": "1pviR8zm9kvypoxrucQ2itK5oUsUMAyzsKNx0iy7jAzbrRJBjI2wkZRHe8dvPz3u-KxfHHJlNeMmJRh48p89Fg"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612149,
-      "patch": 5,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so"
-      ],
-      "sha256": "fbc122c34cd0ebcb16ad19af0aace0d070d260b57cbada86b0df3da317c2a666",
-      "size": 27263960,
-      "baseVersion": "2026.12.149",
-      "notes": "全手动鉴权（不自动跳不轮询，手动复制ID粘贴绑定）、手动签到、机器人面板内嵌网页面板打开，含此前全部修复（明文补丁）",
-      "sig": "YZl8xK13ne4P3O4fFihzCUw7eoLwR1j1AxScskbYkCvboXEKqCaPWXprb5X0iDvqe7NL-HPIbjvKOoA1yQTvWA"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612149,
-      "patch": 6,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so"
-      ],
-      "sha256": "7a9a962b2ea4048681b53c7c7a8c7701f03a70d832358094926c4a12eb2c9237",
-      "size": 27263960,
-      "baseVersion": "2026.12.149",
-      "notes": "搜索卡顿修复（快站先出渐进上屏、本地库并行、同词缓存秒出）、详情无法播放修复（预览缓存直达详情、失败自动重取免包裹兜底），含此前全部修复（明文补丁）",
-      "sig": "TiKxdZoGfzWcCarg0qrg9ZCFohhPuL-nxMrCk625RKelVe-OiXy9YQ5ru0GaADlIvhI1PigQyNAeJ6_cxCZgww"
-    },
-    {
-      "flavor": "auth",
-      "baseVersionCode": 202612149,
-      "patch": 7,
-      "flutter": "3.50.0",
-      "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
-        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
-        "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so"
-      ],
-      "sha256": "a942cf68b2f1d04b49203da420cae562674441066dcbc7ead5300db94ac54e19",
-      "size": 27329496,
-      "baseVersion": "2026.12.149",
-      "notes": "源检测融合（壳内源检测工具三页签、内置/插件市场/导入/手机本地目录源全量检测、失败源删除、域名通播放不通判失效删除），含此前全部修复（明文补丁）",
-      "sig": "UKC8fgFRl1krJZ7C-lgLhAXip-TYF1PF55nOUyIsK0dqPYVsmfO4DNwFzm5417cplbNzxV_cw7TcxmIQI_hGsA"
-    }
-  ]
+ "version": 1,
+ "patches": [
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612137,
+   "patch": 1,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-1/libapp.so"
+   ],
+   "sha256": "4c7587d7d4dda140f95467de54f54c6b2024bea47064cc52ee08544ff32f1b74",
+   "size": 30475224,
+   "baseVersion": "2026.12.137",
+   "notes": "137补丁1：小说其他源朗读修复、Hope插件专区分类、软件更新页自动热更新"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612137,
+   "patch": 2,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so"
+   ],
+   "sha256": "f5796a2d83a88813b666efb54b02398c11a246ac420404d1b2c8917e2719bb51",
+   "size": 30475224,
+   "baseVersion": "2026.12.137",
+   "notes": "137补丁2：短剧区长按卸载、听书封面、书架飞卢听书修复（叠补丁1全部）"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612138,
+   "patch": 1,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-1/libapp.so"
+   ],
+   "sha256": "a9972b1eaae0a0da86afa7ecdb2b9f352b0429e50984ad5520e734ada6795900",
+   "size": 30606296,
+   "baseVersion": "2026.12.138",
+   "notes": "138补丁1：书架影视保存播放线路修复（自动保存当时播放链接、书架打开直接播保存链接不重新搜索，演员库播本地数据库链接）、测试版版本号自动更新修复"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612138,
+   "patch": 2,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so"
+   ],
+   "sha256": "60e59cab8c67f3b593c8c8799c1f21ff34238deb1214e9c87fff3dee23af7434",
+   "size": 30606296,
+   "baseVersion": "2026.12.138",
+   "notes": "138补丁2：热更新自动更新弹窗提示重启（10分钟自动查下载、下载完自动弹窗立即重启/下次打开时生效），含补丁1全部修复"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612139,
+   "patch": 1,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so"
+   ],
+   "sha256": "5932b37b40fae50e62a146aaac60afc7b9f7abc51d913a2b789cfceb252478aa",
+   "size": 30802904,
+   "baseVersion": "2026.12.139",
+   "notes": "139补丁1：鉴权版导航切换分组/弧形、音乐顶部返回条摘除、音乐源内置酷我网易云、洛雪音源接入、小说朗读真人/说书风格，合并一个补丁双版同步"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612139,
+   "patch": 2,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so"
+   ],
+   "sha256": "0c8760e2572f38c90aa302d86b09e7395c997b061a46460ffe2d077fb3b3eb7b",
+   "size": 30802904,
+   "baseVersion": "2026.12.139",
+   "notes": "139补丁2：测试版转私有走鉴权版热更新、小说朗读文字页跟随、音乐播放出错修复、女优库国产女优入口，合并一个补丁"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612141,
+   "patch": 1,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612141-1/libapp.so"
+   ],
+   "sha256": "bf7d0466840d5d67f19faf01d7c4f8e408b17a9f587b20c0a891280f627c0d1a",
+   "size": 30868440,
+   "baseVersion": "2026.12.141",
+   "notes": "141补丁1：全区内置恢复显示、插件市场安装站显示、直播内置29源恢复，没开18只藏成人站，合并一个补丁"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 1,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-1/libapp.so"
+   ],
+   "sha256": "1755109202a2e27acd3b3800d90e91f26627634e2c7025056ad21f48b693ddfc",
+   "size": 30737368,
+   "baseVersion": "2026.12.148",
+   "notes": "148补丁1：音乐全删、MissAV演员库首页在线段恢复、播放广告字幕清洗默认开、本地播放线路优先在线被墙不报错，合并一个补丁"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 2,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-2/libapp.so"
+   ],
+   "sha256": "06a71c10f39171cbed4ea9f39602691c0673af46e9042c7c0c7b8d0cf9ed4316",
+   "size": 30737368,
+   "baseVersion": "2026.12.148",
+   "notes": "148补丁2：全维度核查修复：MissAV首屏缓存失效旧纯本地、fixad带头线不包防403、热补丁黑名单不跨基线误杀、补丁下载超清单断、市场合集对账防串区幽灵站、MissAV去重、刮削限流停泵、代理流式关缓冲；含补丁1全部"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 3,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-3/libapp.so"
+   ],
+   "sha256": "c5df57c80057a258ef1a16353f2d13474cc729223039db8884f742ff0d24e7b1",
+   "size": 30802904,
+   "baseVersion": "2026.12.148",
+   "notes": "148补丁3：书源适配老式选择器XPath正则GBK死源跳过、成人短剧全屏流并池、首页轮播恢复、补丁下载镜像优先进度显示最新版清单修正；含补丁1/2全部"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 4,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-4/libapp.so"
+   ],
+   "sha256": "2e34c9d66b88492808b6c3fe286e1ccbba50602cb2251fca35f2378445bb51e1",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "148补丁3：书源适配老式选择器XPath正则GBK死源跳过、成人短剧全屏流并池、首页轮播恢复、补丁下载镜像优先进度显示最新版清单修正；含补丁1/2全部"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 5,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-5/libapp.so"
+   ],
+   "sha256": "9afacb915c6a3b068472b99da09f2815ce81b339f36a2af26135568d5785a4e1",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "热更新弹窗显示更新内容、插件市场爬虫工具专区、爬虫工具包上架、清单签名防篡改、含补丁1至4全部修复",
+   "sig": "oXEPkTJ62MRqJaXmDub-K7uPXygdXpxOxA57C6aFGMCem0XOakKuPXAUXnz7RvIn_cCQZ--KM0Q28vut1SxaNA"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 6,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-6/libapp.so"
+   ],
+   "sha256": "72c26aef28583c16bba9ef414a4f44da1c9ca33d26be0f2bbf44baf95a0da7c3",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "音乐残留全摘不再添加回来、添加的小说听书漫画记忆播放续章续位置、含补丁1至5全部修复",
+   "sig": "a6j7ANguKJbjL0pGJT4Zfwf0mZQ5LjQr3VQodjtF-sJpUCVDlBK-bqrGd-VIidlrWXETvJnRwnSel_wMB8pMxg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 7,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-7/libapp.so"
+   ],
+   "sha256": "470d7e19762b288227f6e019f3bffbd7b7d71dfd5a113397b3a9f2ba59943cd3",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "听书后台不自动停止、切后台保活钉死缓冲不断、后台断流自动续播、含补丁1至6全部修复",
+   "sig": "H767-v_6Dj9N9-M0USh9_XMcH6pNZiaPLOdVyTPlEzM_4hJC4pJCaQjrZx8EqNm71AMLehvEB1BL6GgLwA4jVg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 8,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-8/libapp.so"
+   ],
+   "sha256": "04de847b5f5f29d442946d57d76d2f9b2254c4b54c446fc9f4a88e5dd12ae31d",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "番茄采集包zip可导回书架与进度、导入页新增从采集包导入、含补丁1至7全部修复",
+   "sig": "CWF0p2XrZMzns0oOpfQUeaezpqkytQw3aSQsBUJT34GYgfPKM3pE957VUYPj6EFfYFNGCYjBh6O1XVYMSrISbw"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 9,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-9/libapp.so"
+   ],
+   "sha256": "c447477f4fe222c69c27d66b232e34e6401bd18507b0793befd4f1d1ccfbed23",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "短剧区与插件市场短剧站点修复、Hope短剧分类与选中站恢复、站点库装载失败不撤站、含补丁1至8全部修复",
+   "sig": "THWMk9uSlG4nt2fBbyvcdjpIuvsOqcAF_MYAC9_GPJB3FzA5WbYaO5kprujy3Wj5AtNRCqiWphv-vzW4cTTqEA"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 10,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-10/libapp.so"
+   ],
+   "sha256": "5a09f3d4fa20a054da2f84600482822a9da4505a98b38ba22964ac557d2ebc5e",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "音乐存量真清理、站源管理与市场已装列表不再显示音乐、含补丁1至9全部修复",
+   "sig": "pIfi3mf8SrPEJwhpTGO87clZnQ3J0_Vh7BFuH74r7ADMQxAz2EX5huoH45uKCLi9oogc0sXTNBAIaW1dtcSfTg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 11,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so"
+   ],
+   "sha256": "2baee936d4609bac6314253af3be368af013b822912351ca31345d3e6302f20a",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "爬虫依赖环境集成、导入py一键爬免输命令、导入js走node一键跑、node工具包上市场、含补丁1至11全部修复",
+   "sig": "KNTgJ21WWyPPbi5boxC8saXpodtVF2uuzT6AlQOEsVIKMX-wL4ommES01qkWODFqjgeTjifU_GWOUgq8_Ye4BQ"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 12,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-12/libapp.so"
+   ],
+   "sha256": "2baee936d4609bac6314253af3be368af013b822912351ca31345d3e6302f20a",
+   "size": 30868440,
+   "baseVersion": "2026.12.148",
+   "notes": "爬虫依赖环境集成、导入py一键爬免输命令、导入js走node一键跑、node工具包上市场、含补丁1至11全部修复",
+   "sig": "lT50ZNXk_Shqag63XVpYxOlO3BwDBjzy7tjnGkKKl59NU5lfb_soxK4ScXwoN1CnppH1zR1e_-QQ1ktaMQfR2w"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 13,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-13/libapp.so"
+   ],
+   "sha256": "bc7ce929e70e543d7527ae9152f1958a09bd87beb7495209d2407b0453bb70dc",
+   "size": 30999512,
+   "baseVersion": "2026.12.148",
+   "notes": "爬虫保存文件统一到同一保存路径、原爬虫与Termux按钮合并到顶栏一排、含补丁1至12全部修复",
+   "sig": "eb0fOuomz0dbvi7rdgKrENO-Ylr0c-VGGb8WdbMTvirE4xoxpvPKNf8QOaTIUsX0pPkoY8BgFnpEZmD5CasHsQ"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 16,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-16/libapp.so"
+   ],
+   "sha256": "0dca8e27fbc4400963690a4f9a95bc570fce53730d154ebf440e1a143041c0c5",
+   "size": 30999512,
+   "baseVersion": "2026.12.148",
+   "notes": "热更新自动推送后台下载：仓库上架新补丁约1分钟自动后台下载弹窗重启、切换界面不重复下载、软件更新页显示当前与仓库最新补丁号，含补丁1至15全部修复",
+   "sig": "spvmyWUg76jRvc67QwieSiAwUAb2i0iQtkHMj4BQtbyol3rm_9svc7DqRBiq_E0-WxDw8mE3v117iZUIqlpgkg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 17,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-17/libapp.so"
+   ],
+   "sha256": "7a58556fa633c144fa3ed7a62a21786c0980776eb8e7036afee7cd8b34284d2f",
+   "size": 30999512,
+   "baseVersion": "2026.12.148",
+   "notes": "数据库失败记录清了又出现修复：内置站点装载容忍合集/旧库缺可选表列不再报结构不完整、装载成功自动清旧失败记录、手动清除后同一次失败不再重复出现，含补丁1至16全部修复",
+   "sig": "LPKWF7BMeYxSOtbaoGRZ-QBWPyCOdZ5NzPUUuOfXPPKiyt8J0CApRqwY8ja_QuJNp_VahL2rQs1O1D83Uw6Zdg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612148,
+   "patch": 18,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612148-18/libapp.so"
+   ],
+   "sha256": "d1c559b930728c4bcb9e01aa5cac7a2f29d9f0bcb6d8f92867cefb3f77ac0a42",
+   "size": 31065048,
+   "baseVersion": "2026.12.148",
+   "notes": "爬虫一键免命令：导入Termux py直接自动爬最近更新（分类/搜索按钮切换、页数选择、停止继续断点续爬）、纯标准库随包直跑零下载、缺依赖自动安装官方优先（Termux/PyPI/npm官方，拉不到走市场镜像）、保存统一MYTV/db，含补丁1至17全部修复",
+   "sig": "64gF-zWtTF9bL2QnJPUDFeXqb-hvvMqY7tg7Y3EKxwGBXLQTZLPvTicAoJ1q9Ul64SxOIgUrJIn93g9yw5-4kQ"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612149,
+   "patch": 2,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-2/libapp.so"
+   ],
+   "sha256": "4877c41150c83c89e343cf8d0ed39fdfeb7923fe2adfa5df2d09f03ff5fc7fb6",
+   "size": 27263960,
+   "baseVersion": "2026.12.149",
+   "notes": "修复热更新无法安装与无限重启（明文补丁跳过解密冻结、解密隔离线程、失败原因上屏），直播页站点下方新增刷剧直播（竖屏全屏上下滑换频道）、手动复制ID绑定防自动循环闪退、内置站点装载失败修复、女优信息行、MissAV中转代理播放，含此前全部修复",
+   "sig": "U5JTsF6IcXoytPKAvmkkvNYHJd9NkX5G3ev9tGVz7TqjAlguPlT6Eek8GgLrFtO6zPnzWpJ7I5qLSUkcqb9o9A"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612149,
+   "patch": 4,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-4/libapp.so"
+   ],
+   "sha256": "45e0bb374a62edf62c94e637304ab81c4b04dda98f8d5222f8ae7002a671ba49",
+   "size": 27263960,
+   "baseVersion": "2026.12.149",
+   "notes": "app内自动签到（我的页自动签到卡，打开自动签到保活）、机器人面板行（红果账号下面插件市场上面）、女优名单有码女优/无码女优筛选、厂商筛选含一本道与数字番号演员、刷剧直播与站点平铺一排、听书翻页加载失败修复，含此前全部修复（明文补丁）",
+   "sig": "1pviR8zm9kvypoxrucQ2itK5oUsUMAyzsKNx0iy7jAzbrRJBjI2wkZRHe8dvPz3u-KxfHHJlNeMmJRh48p89Fg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612149,
+   "patch": 5,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-5/libapp.so"
+   ],
+   "sha256": "fbc122c34cd0ebcb16ad19af0aace0d070d260b57cbada86b0df3da317c2a666",
+   "size": 27263960,
+   "baseVersion": "2026.12.149",
+   "notes": "全手动鉴权（不自动跳不轮询，手动复制ID粘贴绑定）、手动签到、机器人面板内嵌网页面板打开，含此前全部修复（明文补丁）",
+   "sig": "YZl8xK13ne4P3O4fFihzCUw7eoLwR1j1AxScskbYkCvboXEKqCaPWXprb5X0iDvqe7NL-HPIbjvKOoA1yQTvWA"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612149,
+   "patch": 6,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-6/libapp.so"
+   ],
+   "sha256": "7a9a962b2ea4048681b53c7c7a8c7701f03a70d832358094926c4a12eb2c9237",
+   "size": 27263960,
+   "baseVersion": "2026.12.149",
+   "notes": "搜索卡顿修复（快站先出渐进上屏、本地库并行、同词缓存秒出）、详情无法播放修复（预览缓存直达详情、失败自动重取免包裹兜底），含此前全部修复（明文补丁）",
+   "sig": "TiKxdZoGfzWcCarg0qrg9ZCFohhPuL-nxMrCk625RKelVe-OiXy9YQ5ru0GaADlIvhI1PigQyNAeJ6_cxCZgww"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612149,
+   "patch": 7,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612149-7/libapp.so"
+   ],
+   "sha256": "a942cf68b2f1d04b49203da420cae562674441066dcbc7ead5300db94ac54e19",
+   "size": 27329496,
+   "baseVersion": "2026.12.149",
+   "notes": "源检测融合（壳内源检测工具三页签、内置/插件市场/导入/手机本地目录源全量检测、失败源删除、域名通播放不通判失效删除），含此前全部修复（明文补丁）",
+   "sig": "UKC8fgFRl1krJZ7C-lgLhAXip-TYF1PF55nOUyIsK0dqPYVsmfO4DNwFzm5417cplbNzxV_cw7TcxmIQI_hGsA"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612150,
+   "patch": 1,
+   "flutter": "3.50.0",
+   "url": "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612150-1/libapp.so",
+   "mirrors": [
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612150-1/libapp.so",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612150-1/libapp.so",
+    "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612150-1/libapp.so"
+   ],
+   "sha256": "ffb9282ea3b91b3c43aae7f2962c26e79f4ebd89654a860cbf2c6c6d39fdd44a",
+   "size": 27395032,
+   "baseVersion": "2026.12.150",
+   "notes": "源检测界面统一（站点列表源检测与站源管理同款三页签界面、只检本站点列表、删除失效同步），含此前全部修复（明文补丁）",
+   "sig": "kzI4XyMesT3Mrr38IwxMb7gpeA_4YegVqZakSgm2slqjy5wc0_Doz919c7oPEeD1AnQoyssU_ftJesj3Xy65PQ"
+  }
+ ]
 }
