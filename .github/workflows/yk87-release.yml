@@ -1,0 +1,16 @@
+name: yk87-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-yk87/part* > actress_db.exe
+          echo "c1a273ff9a4982b09bf9571223a99a2a9a2d92bb0759792c23aeafd2ae3b967e  actress_db.exe" | sha256sum -c -
+          gh release upload "actress-db-20261221slim3lyt18mdqsurendedupnamemergemissav5yk87" actress_db.exe --clobber
