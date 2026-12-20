@@ -854,8 +854,12 @@
       ],
       "sha256": "ba0d439c9c49b105f81f72547ec933423bc13b44778e173accf8722d3a3adb0b",
       "size": 28378072,
-      "notes": "151补丁23：没有播放链接的作品先不显示、有播放链接才显示（链接爬到合并进库后自动出现）；封面proxy派发与data图片渲染（爱威奶等py源封面出图）；演员库左上角统计字体放大换行（演员一行、作品一行）；面板观看排行库内榜单兜底、自动化观影对接演员库全部显示、榜单只显女优作品次数不显用户；含补丁22及此前全部修复（明文补丁）。",
-      "sig": "1hb3awuIf9r_bh9TWZFg8rNtUUubwHESz4wPVYP4c0WCZOyd2bdEeNoPt-8blwuzhiCBrqMl9sTm_xDYq6Vyww"
+      "notes": "151-152合并补丁23：没有播放链接的作品先不显示、有播放链接才显示（链接爬到合并进库后自动出现）；封面proxy派发与data图片渲染（爱威奶等py源封面出图）；演员库左上角统计字体放大换行（演员一行、作品一行）；面板观看排行库内榜单兜底、自动化观影对接演员库全部显示、榜单只显女优作品次数不显用户；含补丁22及此前全部修复（明文补丁，151与152基线同吃）。",
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612152,
+      "targetVersion": "2026.12.152",
+      "targetVersionCode": 202612152,
+      "sig": "XInrDkdWLUL3vJEbf5LXPmznuBpwzgl6Ja_S7jWjUkHoZ7ZJD_WrosoqzObhfCfk5BkmdjOh53Ws2JMn1fouhQ"
     }
   ]
 }
