@@ -652,6 +652,23 @@
       "size": 27984856,
       "notes": "151补丁11：半糖直播内置直播区（直播区常驻半糖直播，公开房/收费房分类房间列表滚动续载点房现取流播放认18门控）、阿里云盘扫码登录与首页/阅读按钮隐藏修复（扫码确认拿凭证、隐藏设置分组底栏真生效）、8k影库列表播放链接同时爬流水线（列表一页入队详情工人并行取播放链接）；含补丁10 8k影库整站爬取后台合并与类型明确自动分流、补丁9导入区CF站内验证及此前全部修复（明文补丁）。",
       "sig": "BtihikyVE1vfrdOdChWdkkGM96kO8e-YlkcM7eKcw1exz54P5OgRt0G053z51LqcMN0wlWIr0o5xf-DBYs-oUg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 12,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-12/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-12/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-12/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-12/libapp.so"
+      ],
+      "sha256": "97084412fda483700e27b06b0217eaef7c96b95cf17c55d1979be88727c6488e",
+      "size": 27984856,
+      "notes": "151补丁12：阅读分流播放（影视区混合源小说漫画分类进阅读器、播放器parse=1章节页抽正文漫画抽图集支持阅读、小说区py正文阅读）与8k爬取保存数据进导入区数据库合并关联新增播放链接线路（每20部检查点合并、取消也落库、新增作品与新增女优累计统计）；含补丁11半糖直播内置、反馈修复及此前全部修复（明文补丁）。",
+      "sig": "Udr7gtU4_CnY3FdoIluwlpiEXKo2EiZa-Gahd_NCZJ-sNjWY7NAizCK1hLT5SDxIwOZ7nRgAGK8hfKhFqrkoVw"
     }
   ]
 }
