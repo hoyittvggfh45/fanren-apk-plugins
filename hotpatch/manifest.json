@@ -669,6 +669,23 @@
       "size": 27984856,
       "notes": "151补丁12：阅读分流播放（影视区混合源小说漫画分类进阅读器、播放器parse=1章节页抽正文漫画抽图集支持阅读、小说区py正文阅读）与8k爬取保存数据进导入区数据库合并关联新增播放链接线路（每20部检查点合并、取消也落库、新增作品与新增女优累计统计）；含补丁11半糖直播内置、反馈修复及此前全部修复（明文补丁）。",
       "sig": "Udr7gtU4_CnY3FdoIluwlpiEXKo2EiZa-Gahd_NCZJ-sNjWY7NAizCK1hLT5SDxIwOZ7nRgAGK8hfKhFqrkoVw"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 13,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-13/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-13/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-13/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-13/libapp.so"
+      ],
+      "sha256": "beff16b361b1d55b1a85df1c1147cfc9dbe050f50df7c414e98fe6850c1d8d8e",
+      "size": 27984856,
+      "notes": "151补丁13：点头像不跳页顶部分类不变（所有源folder下钻页内替换带面包屑返回、演员库点头像看作品同改只换下方列表）与作者免签到（作者绑定壳签到状态恒已签显作者免签到）；含补丁12阅读分流播放、8k爬取进导入区数据库及此前全部修复（明文补丁）。",
+      "sig": "y2xg0CnxClpp6SC5lpkIR7g5e-5HOWY8LUff4QpXIw7KnCHqa0kFjvSp4IMcTmDacUULCneU3xAtiDIqIgJL3w"
     }
   ]
 }
