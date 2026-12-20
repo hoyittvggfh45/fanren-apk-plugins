@@ -754,6 +754,23 @@
       "size": 28050392,
       "notes": "151补丁17：听书插件包zip导入支持（本地选zip与书源远程zip直链导入，听书包40源、电子书朗读9源逐源登记进听书区，番茄听书播放器播放记忆播放）；含补丁16小说漫画听书区条目进阅读详情及此前全部修复（明文补丁）。",
       "sig": "8LfOmiMN8ryyHqyW7aMzJxkahZfNH0pbWMd04PcGJYbZvuooMURf-e22g332fOPTy94rG9jkcR4FwySs8peWzA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 18,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-18/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-18/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-18/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-18/libapp.so"
+      ],
+      "sha256": "589d83142500a5dd79c96f416d4ac7e8af27bba88c59a1f41fd07097e052e755",
+      "size": 28247000,
+      "notes": "151补丁18：所有小说照官方核心看小说还能听小说朗读（小说详情听书钮进阅读器自动朗读、导入本地小说同支持）、系统朗读引擎失败自动换音色引擎续念（不让用户手动查音色）、听书包内置（ebook与Sources听书包随补丁自动带进听书区常驻不可卸）、女优简繁同名合并一张卡（波多野结衣简繁两行并一卡作品数相加头像保留）；含补丁17听书插件包支持及此前全部修复（明文补丁）。",
+      "sig": "vwCjIP9GZmfxuKNkpMjAT_Kj3EDYbQbHCTDpWmwjUMFEHnefaTNyrr0FNzrsmaYuSqfXIrEELe58xUVmJZkfPQ"
     }
   ]
 }
