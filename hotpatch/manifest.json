@@ -686,6 +686,23 @@
       "size": 27984856,
       "notes": "151补丁13：点头像不跳页顶部分类不变（所有源folder下钻页内替换带面包屑返回、演员库点头像看作品同改只换下方列表）与作者免签到（作者绑定壳签到状态恒已签显作者免签到）；含补丁12阅读分流播放、8k爬取进导入区数据库及此前全部修复（明文补丁）。",
       "sig": "y2xg0CnxClpp6SC5lpkIR7g5e-5HOWY8LUff4QpXIw7KnCHqa0kFjvSp4IMcTmDacUULCneU3xAtiDIqIgJL3w"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 14,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-14/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-14/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-14/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-14/libapp.so"
+      ],
+      "sha256": "37e282a1c2b99e1368572ea274fc40016c6135f8a6560c3076f77ecfd0db87d8",
+      "size": 27984856,
+      "notes": "151补丁14：签到积分兑换保活天数（24积分兑换1天保活，机器人面板与壳我的页均可兑换，显可兑换积分保活到期与可兑换天数）；含补丁13点头像不跳页、作者免签到及此前全部修复（明文补丁）。",
+      "sig": "ACl3oO2eufT1JjrJucmsMKulijcFHhtRObiYcRQxwkquUz5fa_EB3hALGU2d9I_I_hXuWfrrzpcnT76F1Rrdjg"
     }
   ]
 }
