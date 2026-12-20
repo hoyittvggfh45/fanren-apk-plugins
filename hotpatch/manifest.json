@@ -720,6 +720,23 @@
       "size": 27984856,
       "notes": "151补丁15：小说区py小说阅读修复（parse=1章节页抽正文、抽不到WebView渲染兜底、阅读器与播放器改道逐章救援）；含补丁14签到积分兑换保活及此前全部修复（明文补丁）。",
       "sig": "SxwLhUafP4HZKVjoRx_zSAsUuxnEQCAG2AIbNFwmFYab7J6tJmvqTTM2rktsgA2t7ntHR83ZvmrnEd1rqgDC_g"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 16,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-16/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-16/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-16/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-16/libapp.so"
+      ],
+      "sha256": "01927909d047b8371a102f691187ff5ec33d77f7fdf7dd6772543709ef2ef680",
+      "size": 27984856,
+      "notes": "151补丁16：小说漫画听书区条目进阅读详情不进播放器（区形态最强、混合源小说漫画分类按分类名分流不因数字id落视频）；含补丁15小说区py阅读修复及此前全部修复（明文补丁）。",
+      "sig": "JiqnEfo3ztWbkeyxkN9VCF13fpWzJ7qSvS1w36kMEUkSUqDi5mDfZm2hEtfYhO8UY7fZES3xCxvdj30WY2UvDA"
     }
   ]
 }
