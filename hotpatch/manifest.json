@@ -703,6 +703,23 @@
       "size": 27984856,
       "notes": "151补丁14：签到积分兑换保活天数（24积分兑换1天保活，机器人面板与壳我的页均可兑换，显可兑换积分保活到期与可兑换天数）；含补丁13点头像不跳页、作者免签到及此前全部修复（明文补丁）。",
       "sig": "ACl3oO2eufT1JjrJucmsMKulijcFHhtRObiYcRQxwkquUz5fa_EB3hALGU2d9I_I_hXuWfrrzpcnT76F1Rrdjg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 15,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-15/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-15/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-15/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-15/libapp.so"
+      ],
+      "sha256": "ba54a65219b2ef17a14ca70474e83bfed0f47ec67436ecd3fc6bba6f709c7692",
+      "size": 27984856,
+      "notes": "151补丁15：小说区py小说阅读修复（parse=1章节页抽正文、抽不到WebView渲染兜底、阅读器与播放器改道逐章救援）；含补丁14签到积分兑换保活及此前全部修复（明文补丁）。",
+      "sig": "SxwLhUafP4HZKVjoRx_zSAsUuxnEQCAG2AIbNFwmFYab7J6tJmvqTTM2rktsgA2t7ntHR83ZvmrnEd1rqgDC_g"
     }
   ]
 }
