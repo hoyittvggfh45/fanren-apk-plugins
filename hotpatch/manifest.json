@@ -771,6 +771,23 @@
       "size": 28247000,
       "notes": "151补丁18：所有小说照官方核心看小说还能听小说朗读（小说详情听书钮进阅读器自动朗读、导入本地小说同支持）、系统朗读引擎失败自动换音色引擎续念（不让用户手动查音色）、听书包内置（ebook与Sources听书包随补丁自动带进听书区常驻不可卸）、女优简繁同名合并一张卡（波多野结衣简繁两行并一卡作品数相加头像保留）；含补丁17听书插件包支持及此前全部修复（明文补丁）。",
       "sig": "vwCjIP9GZmfxuKNkpMjAT_Kj3EDYbQbHCTDpWmwjUMFEHnefaTNyrr0FNzrsmaYuSqfXIrEELe58xUVmJZkfPQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 19,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-19/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-19/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-19/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-19/libapp.so"
+      ],
+      "sha256": "3d422666795976938727e6aed56d51dc05c705c9e734b48aa43eb92231ae63a6",
+      "size": 28312536,
+      "notes": "151补丁19：朗读静默卡死自动切在线朗读（系统引擎不出声看门狗换自带在线朗读续念）、内置听书源垫片Cookie修复（全局函数与文档节点垫齐、Cookie罐落盘403带Cookie重试）；含补丁18及此前全部修复（明文补丁）。",
+      "sig": "hA7Q9hUY9fNnkf_3JXMMuF47yzpaKynZEGazj-8QK-etMVyE4qZ9CgVxeevI8XvWK1aFjV7N4UtsOwYCagZaRw"
     }
   ]
 }
