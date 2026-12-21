@@ -923,6 +923,27 @@
       "size": 28378072,
       "notes": "151-153合并补丁26：失效内置站删除不带进新版（审计失效7站摘除，随包模块53删至46、站点名单614删至602，旧清单/旧库带回也不复活，无法判定16站不判死保留）；无播放链接作品详情自动补链写入保存下次能看；红果/番茄取流按官方签名方式优先；红果/HGTV全修（红果短剧不再误进听书详情、红果镜像分类补全部/动漫与本体对齐、HGTV详情递归挂死修复）；女优榜单点头像与作品当前页显示不跳转（头像行+页内详情播放，顶部搜索八页签不变）；素人头像随机从素人作品5000张封面轮换显示；番茄短剧分类补齐全部/推荐/看剧/漫剧并可翻页；女优列表与详情作品数统一有播放链接口径；数据库导入后台保活切界面不失败；手势档位换算移出原生方便热更新；听书锁屏媒体控制分发（锁屏卡原生部分随153整包）；含补丁25及此前全部修复（番茄小说评论恢复、双返回只留一个、数据库来源标记黄色仓库/8k、榜单不跳页扩前1000、统计11号加总视频、无播放链接作品不显示、封面proxy/data出图、观看排行、直播常驻与重装取回云端绑定、线路自动切换点播演员库互通等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
       "sig": "uDl0fJRNZd_4RVAeoHJ35to-u9GZbg57K5WvOIIzuBezF-71zXdz0F-ZtpX5vWV6vR3026AZa7ol3v-qsChFZQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 27,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612153,
+      "targetVersion": "2026.12.153",
+      "targetVersionCode": 202612153,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-27/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-27/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-27/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-27/libapp.so"
+      ],
+      "sha256": "9b613002e0a754b458d7c9cfae0634ea3970e55e324ccc0463acc5a81b86a3d7",
+      "size": 28378072,
+      "notes": "151-153合并补丁27：视频列表标题添加站点来源（在线标在线那个站点，本地数据库标库里来源如黄色仓库/8k影库/who's，多来源去重连显，无来源不编造）；含补丁26及此前全部修复（失效内置站删除、无链接详情自动补链、红果/番茄官方签名取流、红果/HGTV全修、榜单头像作品不跳、素人封面轮换、番茄短剧分类翻页、女优数统一、导入保活、原生移出、锁屏、番茄小说评论恢复、双返回只留一个、数据库来源标记、统计11号加总视频、无播放链接作品不显示、封面proxy/data出图、观看排行、直播常驻与重装取回云端绑定、线路自动切换点播演员库互通等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
+      "sig": "QLtyMqEHezLZ8rcGSxopwocZBRsif989xrapIcijWx4gNKZYYmMY57xfxEMZORLaQF_g2MnQnWPvmtZQN0qR-w"
     }
   ]
 }
