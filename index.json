@@ -4381,11 +4381,11 @@
   {
    "pluginId": "com.fanren.plugin.py.chaoliu",
    "name": "🔞潮流AV",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "url": "packages/chaoliu.exe",
    "format": "fxp1",
-   "sha256": "ee29e6a7fc81969162d12347ee2d8c615c3fc2dc71277e1a0413d967ebe4d224",
-   "size": 68961,
+   "sha256": "284c15b06ca52f71b0a375cfed95dd4d529720ccbb44f1602f4d5bb1eef4a292",
+   "size": 68993,
    "stations": 1,
    "updatedAt": "2026-12-21",
    "category": "影视"
