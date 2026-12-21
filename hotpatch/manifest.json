@@ -860,6 +860,27 @@
       "targetVersion": "2026.12.152",
       "targetVersionCode": 202612152,
       "sig": "LEwGCu29ZPqFdsY_qbLeqDVbyM2_sH_WkbaOouHAWivaNNrpDvvEa1ftpH5gVKTIQ_Z7RdNdjnYjd4N5PcqAJQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 24,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612152,
+      "targetVersion": "2026.12.152",
+      "targetVersionCode": 202612152,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-24/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-24/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-24/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-24/libapp.so"
+      ],
+      "sha256": "fb83c25ecfbc341de231a988d640e54e23d41c47882c7c6cdda1ec339a3c4092",
+      "size": 28378072,
+      "notes": "151-152合并补丁24：详情页双返回只留一个（页顶返回保留、播放器第二个返回关掉）；数据库线路标记站点来源（黄色仓库/8k影库/who's，本地线路标签与站源卡多来源各一行）；女优榜单点击不跳页（顶部搜索八页签不变、原网格保活、下方只换作品网格）；演员库左上角统计改11号三行（演员/作品/总视频，总视频为真实作品总数）；面板自动化观影能看、取源删除、今日任务删签到一项；含补丁23及此前全部修复（无播放链接作品不显示、封面proxy/data出图、观看排行、直播常驻与重装取回绑定、线路自动切换互通换链等，明文补丁，151与152基线同吃，热更新链接不变）。",
+      "sig": "dcJ8ImdRtVkvcIT5H8pQFmTxpZUqkbRsyIvxz8PiNawb9w_uUUydlpNsuTfs0zkjzl_BlR3nw_A3da1qs0mAzw"
     }
   ]
 }
