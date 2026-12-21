@@ -1049,6 +1049,27 @@
       "size": 28574680,
       "notes": "151-153合并补丁32：演员库首页按数据库标签和分类新增分类（成人影片/国产精品/无码专区/卡通动漫/伦理三级/巨乳美乳/群交淫乱/欧美性爱/亚洲有码/制服丝袜/国产传媒/角色扮演，中文字幕已有不重复；证据分类实有才摆，点开本地分类名集合或标签关键词取数、有播放链接才出，挂载对账不混类）；含补丁31及此前全部修复（榜单字体、标签番号女优关联、首页点播推荐、最近更新本地在线混合、整包不用安装走热更新、数据库磁力边下边播、素人头像轮换、首页类型数据库标签、番茄上游sync29、排行榜播放浏览量、榜单不跳页、视频列表站点来源、失效站删除、无链接自动补链、红果/番茄官方签名、番茄评论恢复等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
       "sig": "e4NhxbsS3e0M0zDIsSm-dG52dWBhLClXKnBCwXlK3wYgK6Ak_GWI1pn1tbo5vZBUFEV8JoRgSoqUtNzIeL16qg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 33,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612153,
+      "targetVersion": "2026.12.153",
+      "targetVersionCode": 202612153,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-33/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-33/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-33/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-33/libapp.so"
+      ],
+      "sha256": "21874a7cca24b029981247881329a036ac737e5fdbb74009f7846464505b7fa5",
+      "size": 28574680,
+      "notes": "151-153合并补丁33：演员库类型标签改女优库式卡片列表带作品、女子大生头像改作品封面轮换、8k播放链接贴片广告跳过、听书锁屏迷你播放器与锁屏黑屏不自动暂停强制后台播放、离开听书界面其他媒体停下自动续播；含补丁32及此前全部修复（演员库首页数据库分类、榜单字体、标签番号女优关联、首页点播推荐、最近更新本地在线混合、整包不用安装走热更新、数据库磁力边下边播、素人头像轮换、首页类型数据库标签、番茄上游sync29、排行榜播放浏览量、榜单不跳页、视频列表站点来源、失效站删除、无链接自动补链、红果/番茄官方签名、番茄评论恢复等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
+      "sig": "yYAJShuwgd8iyENyZBg1JQhlqzWrFQXH0tb2EYTsWTo9qQIkHpq4Pfv6XcHghL7oPEhp5vdQZxszDkukLMt9sg"
     }
   ]
 }
