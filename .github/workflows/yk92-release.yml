@@ -1,0 +1,16 @@
+name: yk92-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-yk92/part* > actress_db.exe
+          echo "6ee35d54cecc3c385687fc96be8e6bda7d61d657c18316a8745097c2c53e7920  actress_db.exe" | sha256sum -c -
+          gh release upload "actress-db-20261221slim3lyt18mdqsurendedupnamemergemissav5yk92" actress_db.exe --clobber
