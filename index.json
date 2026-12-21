@@ -4381,11 +4381,11 @@
   {
    "pluginId": "com.fanren.plugin.py.91sanji",
    "name": "🔞91三级",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "url": "packages/91sanji.exe",
    "format": "fxp1",
-   "sha256": "d43b9e29d0339f0fc39e359f203cd4c9471b3535174bb3c059d7f104a78f17a7",
-   "size": 22500,
+   "sha256": "204ae4cab4c3d7da0b942b9568c304e6382a87f876a60b6d39936bc3b24e0ed2",
+   "size": 24012,
    "stations": 1,
    "updatedAt": "2026-12-21",
    "category": "影视"
