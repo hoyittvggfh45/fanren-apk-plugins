@@ -1175,6 +1175,27 @@
       "size": 28640216,
       "notes": "151-153合并补丁38：分类修复——搜索索引行修复（男优/国产女优恒置顶摆女优后面不再被动态分类挤走、筛选单选不再两枚同粉、搜厂商弹窗不再每敲一字重跑聚合转圈、分类聚合走索引提速）；有码女优只数有码作品、无码女优只数无码作品并按该数排序，点开详情带拆分只出该类作品，详情恒摆全部作品/有码作品/无码作品三档带部数，不再有码无码日本女优显示作品都一样；男优分类恢复显示；含补丁37及此前全部修复（榜单详情去广告、女优分类动态、启动直接进界面、最近更新体现合库新增、闪退修复、8k广告收纳、段评、直播txt、海阔json等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
       "sig": "gaOfh6xvxMU7U5Wh6Q5nmieAayH14EFLSho5vyGoz6cHF2BQuC5ZHZ1no07u-AoJOfyHG8U_nuHVBh6nboW02Q"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 39,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612153,
+      "targetVersion": "2026.12.153",
+      "targetVersionCode": 202612153,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-39/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-39/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-39/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-39/libapp.so"
+      ],
+      "sha256": "c509d7e73f9181b59876d2d2fa4aaf2293b4e2999b66128c3cf4036d817cb75e",
+      "size": 28771288,
+      "notes": "151-153合并补丁39：番茄上游sync30——书架过期封面刷新与批量探测回退、评论身份（本书作者/楼主标签、作者赞过徽标，修人人都是作者误标）、高刷请求与冷启动收敛、真人剧频道与漫剧/AI识别、下载管理器核心（小说/听书/短剧统一暂停继续停止清除）、高亮取色盘；原生高刷件单补丁带不了须下一整包、Dart侧回落平台刷新率；含补丁38及此前全部修复（分类搜索索引有码无码男优、榜单详情去广告、女优分类动态、启动直接进界面、最近更新、闪退修复等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
+      "sig": "cc4Hm1jXHfw_772xiyx9juzzlSRiQO0kaGx9Kx90jWm1IlzO0NEEkxEq9-CluplW034ZNvy1DNcSdx58PI8Eiw"
     }
   ]
 }
