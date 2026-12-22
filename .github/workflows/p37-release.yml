@@ -1,0 +1,16 @@
+name: p37-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p37/part* > libapp.so
+          echo "05eb9d793df078d888540a7b7f51840e75900405ecc6a0a516bdaaf44cd8ac2f  libapp.so" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-37" libapp.so --clobber
