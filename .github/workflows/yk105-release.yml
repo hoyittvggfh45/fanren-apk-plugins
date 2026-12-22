@@ -1,0 +1,16 @@
+name: yk105-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-yk105/part* > actress_db.exe
+          echo "b17134be9b90169e6e27e90f4d87a86070546ae7533e2fc3fd3ef0dfb8700815  actress_db.exe" | sha256sum -c -
+          gh release upload "actress-db-20261223slim3lyt18mdqsurendedupnamemergemissav5yk105" actress_db.exe --clobber
