@@ -1132,7 +1132,7 @@
       "sha256": "285f503259ae6aa68de81187042a5d4276b07c5ade6fa856196729da50a4fce7",
       "size": 28640216,
       "notes": "151-153合并补丁36：演员库首页最近更新体现每次合库新增（最近合并来源改非静态来源自动认，瑟瑟等新来源合入后自动进最近更新不用改壳；段内按来源轮转交错、每部认最新合并来源，任一来源几千部不整段压住其他新批、首屏每家露面）；含补丁35及此前全部修复（闪退修复预览压制与内存降档、8k贴片广告收纳去广告、番茄段评与评论空白、直播txt导入、海阔json闪退、标签卡片、女子大生头像轮换、听书锁屏与强制后台、首页数据库分类、排行榜播放浏览量、榜单不跳页、整包不用安装走热更新、磁力边下边播等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
-      "sig": "_jMx5up679PDjfDBPajTsNAkgf_QYAHWm51CkG4lW9PnIFg-D-dHCNzzRoM_Vo_cs-i2v8SBOptcncP3t29RoQ"
+      "sig": "8-eNPjMVxNOt7qBID09s9vlQ8Kzgla1UcHdPjpJ5FsRl0ZMYrbzHTHHPIwwrnOxWkSVFdlVhcRNfn4hR5DhDwQ"
     }
   ]
 }
