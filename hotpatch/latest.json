@@ -2,16 +2,16 @@
   "flavor": "auth",
   "baseVersionCode": 202612151,
   "baseVersion": "2026.12.151",
-  "patch": 56,
+  "patch": 57,
   "minBaseVersionCode": 202612151,
   "maxBaseVersionCode": 202612154,
   "targetVersion": "2026.12.154",
   "targetVersionCode": 202612154,
   "perBase": {
-    "202612151": 56,
-    "202612152": 56,
-    "202612153": 56,
-    "202612154": 56
+    "202612151": 57,
+    "202612152": 57,
+    "202612153": 57,
+    "202612154": 57
   },
-  "notes": "151-154补丁56（bundle补丁包）：支持导入.vpm模块文件——定根安装链与外部打开分流早已通，但本地文件选择器扩展名表没vpm且.vpm不在安卓MIME表、只给扩展名会被file_selector丢弃灰掉选不中；修复统一kLocalImportExtensions含vpm、kLocalImportMimeTypes补octet-stream/zip，pickTextFiles加mimeTypes透传，切站弹窗导入本地文件与站源管理批量导入共用口径，站源管理zip插件钮扩zip/vpm，插件市场+改二选一本地导入.vpm模块文件/粘贴订阅链接，本地路多选按内容验包装VpmModuleStore、装完底栏出钮市场可打开卸载，错包中文报错。含补丁55导航聚多星旧音乐删除与模块图标美化、补丁54聚多星删除含市场（bundle不再带聚多星exec）、补丁53内置native书源58源自动分流与唱KTV替换音乐模块与女优库鉴权门壳侧、补丁52 MusicK沉浸首页、补丁51 MusicK打开与导航图标、补丁50模块卸载、补丁49音乐模块、补丁48主题配色、补丁47段评核心SONAME、补丁46 dex原生热更新、补丁43点播/段评/DS三模块、补丁42 DS二进制插件运行时及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。"
+  "notes": "151-154补丁57（bundle补丁包）：唱KTV曲库适配走在线DB整包下载并清误填仓库地址——实证不是在线SQL查询，模块先POST默认双域名client/v5/app_db_version/latest拿url/versionName，再整包下载约110MB song.db到files/song.db，点歌/歌手/分类全走本地SQLite song/singer/song_type表，播放按number向官方接口换地址；麦动Muse曲库表结构与编号体系不同不能整包替换，仓库地址当自定义源会被拼app_db_version路径POST回404即曲库下载失败。宿主打开唱KTV前清误填GitHub仓库类db_online_url并切db_source online走默认在线DB下载，真填.db直链或app_db_version接口不动。含MusicBox/MusicK残留目录扫除加固、补丁56支持导入.vpm模块文件、补丁55导航聚多星旧音乐删除与模块图标美化、补丁54聚多星删除含市场（bundle不再带聚多星exec）、补丁53内置native书源58源自动分流与唱KTV替换音乐模块与女优库鉴权门壳侧、补丁52 MusicK沉浸首页、补丁51 MusicK打开与导航图标、补丁50模块卸载、补丁49音乐模块、补丁48主题配色、补丁47段评核心SONAME、补丁46 dex原生热更新、补丁43点播/段评/DS三模块、补丁42 DS二进制插件运行时及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。"
 }
