@@ -4437,6 +4437,18 @@
    "stations": 1,
    "updatedAt": "2026-12-23",
    "category": "音乐"
+  },
+  {
+   "pluginId": "com.fanren.plugin.vpm.musick",
+   "name": "MusicK",
+   "version": "0.3.46",
+   "url": "packages/musick-v0.3.46.vpm",
+   "format": "vpm",
+   "sha256": "fbabe32b72f4430ac858f4936f1af0357a493e8310022735c3f15d3160e3b17a",
+   "size": 5339719,
+   "stations": 1,
+   "updatedAt": "2026-12-23",
+   "category": "音乐"
   }
  ],
  "cores": [
