@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-21",
+ "updatedAt": "2026-12-23",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4401,6 +4401,18 @@
    "stations": 1,
    "updatedAt": "2026-12-21",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.ds.duojudrama",
+   "name": "多聚短剧",
+   "version": "0.1.1",
+   "url": "packages/duojudrama-v0.1.1.zip",
+   "format": "ds-binary",
+   "sha256": "06f59932bb0c09cb64dd986f856d471efe614528f50addf1d1a6f75eb17ac9ae",
+   "size": 13314600,
+   "stations": 1,
+   "updatedAt": "2026-12-23",
+   "category": "短剧"
   }
  ],
  "cores": [
