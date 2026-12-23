@@ -2,15 +2,15 @@
   "flavor": "auth",
   "baseVersionCode": 202612151,
   "baseVersion": "2026.12.151",
-  "patch": 43,
+  "patch": 46,
   "minBaseVersionCode": 202612151,
   "maxBaseVersionCode": 202612153,
   "targetVersion": "2026.12.153",
   "targetVersionCode": 202612153,
   "perBase": {
-    "202612151": 43,
-    "202612152": 43,
-    "202612153": 43
+    "202612151": 46,
+    "202612152": 46,
+    "202612153": 46
   },
-  "notes": "151-153合并补丁43（bundle补丁包）：点播暂无内容修复（父分类空阶梯兜底走子分类/首页、分类父级标记保留）；段评仍空白定根修复（comment/list整面110001回退ugc/comment_list取正文，native核心so随bundle下发）；DS三模块导航分区+宿主桥阅读播放（多聚短剧/聚多星进多媒体组、多聚阅听进阅读组，模块内小说漫画听书短剧走宿主原生阅读播放）；含补丁42 DS二进制插件运行时+聚多星exec、补丁41段评/短剧弹幕/听书章评、补丁40听书后台无缝自动下一集及此前全部修复（明文bundle补丁，151、152与153基线同吃，热更新链接不变）。"
+  "notes": "151-153补丁46（bundle补丁包）：dex原生热更新与原热更新合并（bundle新增dex/classes.dex纯Java入口com.hongmeng.hotpatch.Entry，151起基线DexClassLoader动态加载，承载高刷请求与刷新率推送、导航栏inset、书架多选/扫描文件夹pickBookFiles+pickBookFolder，通道与原生同名同口径后注册接管，软件更新页显原生dex热更新已生效自检行；Manifest新权限组件与已声明Service类本体仍须整包）；含补丁43点播暂无内容+段评正文修复+DS三模块导航宿主桥、补丁42 DS二进制插件运行时+聚多星exec、补丁41段评/短剧弹幕/听书章评、补丁40听书后台无缝自动下一集及此前全部修复（明文bundle补丁，151、152与153基线同吃，热更新链接不变）。"
 }
