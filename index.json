@@ -4425,6 +4425,18 @@
    "stations": 1,
    "updatedAt": "2026-12-23",
    "category": "小说"
+  },
+  {
+   "pluginId": "com.fanren.plugin.ds.juduoxing",
+   "name": "聚多星",
+   "version": "0.7.3",
+   "url": "packages/juduoxing-v0.7.3.zip",
+   "format": "ds-binary",
+   "sha256": "c97a8355b82db5e0e7271b28bad4f9ed389baa3d3af30ed1e94cca53ce0c93c2",
+   "size": 12003712,
+   "stations": 1,
+   "updatedAt": "2026-12-23",
+   "category": "短剧"
   }
  ],
  "cores": [
