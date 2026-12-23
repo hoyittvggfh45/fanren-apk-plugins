@@ -1,0 +1,16 @@
+name: p56-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p56/part* > bundle.zip
+          echo "4511a1379641b9cfa78d3c2d9470c4367e634732bd957daa47a67b74ad80a8d5  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-56" bundle.zip --clobber
