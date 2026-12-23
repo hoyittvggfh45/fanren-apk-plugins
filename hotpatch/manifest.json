@@ -1951,6 +1951,55 @@
       "size": 52800358,
       "notes": "151-154补丁65合并包（bundle补丁包，带dex与assets）：53-64全部改动合并一包推送，不再逐个补丁下载。内容：所有vpm模块并入鸿蒙视界顶部导航模块档内嵌不跳转页面（多模块顶部切换、市场/底栏/迷你条打开全落模块档、切走收起迷你条不停播）、vpm当核心模块区域常驻、MusicK恢复上架解除墓碑（MusicBox与聚多星仍删除）、MusicK返回影视不停播视图永驻只移位不卸载、唱KTV无歌曲数据修复明文接口走本机代理、MusicK改名.bin导入按内容验包放行、vpm外部分享打开装完直达核心模块区、音乐单曲循环守卫（原生loop+歌尾兜底重解析）、音乐模块删顶部标题返回钮空白整页上移、唱KTV模块+pan jar合并内置在线曲库自动加载（bundle带assets/modules/ktv.vpm与assets/jars/pan.jar及覆盖层同份）、音乐数据库内置自动加载后台预载曲库、音乐迷你播放器全局保活退出模块不停播、洛雪LX音源脚本适配导入、模块MV明文链升https修复播放器2007、唱KTV曲库走在线DB整包下载清误填地址、支持导入.vpm模块文件、导航聚多星旧音乐删除与模块图标美化、聚多星删除含市场（bundle不再带聚多星exec）、内置native书源58源自动分流小说漫画听书、唱KTV替换音乐模块宿主适配、女优库鉴权门壳侧。含补丁52 MusicK沉浸首页、补丁51 MusicK打开与导航图标、补丁50模块卸载、补丁49音乐模块、补丁48主题配色、补丁47段评核心SONAME、补丁46 dex原生热更新、补丁43点播/段评/DS三模块、补丁42 DS二进制插件运行时及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "vfOltdj21e4axAqIUcKzlSdPj_hH9VcaZyVQeljcTvERQtc0J0bq4W9SUQ4Yt2c7_1X7-BLSQUGJNv1NYNDZVQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 66,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-66/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-66/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-66/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-66/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "ffac34694d7b4dee8772236968148bd4f24cd2c344d765dcf224aeaefc7ced74",
+          "size": 30213080
+        },
+        {
+          "path": "native/libfqapi_core.so",
+          "sha256": "20fa4dd636c2de319e9ac187beb2d09e47b80183fe5bed3411e830b56b9f1f83",
+          "size": 8679728
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "694936cbf531ae2a8b571efeff7b1cd11aa7df428f713ada5dd5bc508b1e4762",
+          "size": 59332
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        }
+      ],
+      "sha256": "0df6fe8e184bcd41a687fd02fc9bcb02ab171ff65b34a68414a4867292e1c129",
+      "size": 22739635,
+      "notes": "151-154补丁66合并包（bundle瘦身过渡包，带dex与assets单份）：全部最新修复合并一包推送。内容：MusicK安装了导航里没有、唱KTV点了打不开修复（多媒体组底栏九钮同屏均分全显MusicK不再滑出屏幕外、锁推荐首页同为核心模块区宿主点唱KTV/MusicK内嵌打开不打回推荐）、安装后模块页签一起显示（装卸刷新只认最后一趟、图标读失败不作废整表）、卸载连页签一起卸载（底栏页签当场摘除、最后一个vpm卸掉顶部模块页签消失、内置唱KTV卸载记墓碑重启不自动装回复活、手动再装恢复）、唱KTV卸载不了修复（市场真卸验目录真删不假报、pan jar唱KTV站行连摘不再播种）、补丁瘦身（本包为过渡包：全件合入但压缩下发、assets只带单份不再双份，约52.8MB降到约22MB；前面补丁已打进去的未变件从下一包起不重复合入、落盘时继承）。含补丁65合并包全部（所有vpm并入顶部模块档内嵌不跳转、vpm核心模块区域、MusicK恢复上架MusicBox与聚多星仍删除、MusicK返回影视不停播、唱KTV无歌曲数据走本机代理、MusicK改名.bin导入、vpm外部分享打开、单曲循环守卫、删顶部标题返回钮、唱KTV+pan jar合并内置在线曲库自动加载、迷你播放器、洛雪音源、vpm导入、导航删除与图标美化、内置书源58源自动分流、女优库鉴权门壳侧）及补丁52-42与此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "P2Xov5A6ZO6hWfFTNtazaQhGPKxqfERVlDU_JcPsISb1Q_yKeqMqwW_RleSG7o77tTWuxUoHHHrkaapGIE0LWw"
     }
   ]
 }
