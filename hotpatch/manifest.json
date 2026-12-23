@@ -1355,6 +1355,50 @@
       "size": 49575855,
       "notes": "151-154合并补丁43（bundle补丁包）：点播暂无内容修复（父分类空阶梯兜底走子分类/首页、分类父级标记保留）；段评仍空白定根修复（comment/list整面110001回退ugc/comment_list取正文，native核心so随bundle下发）；DS三模块导航分区+宿主桥阅读播放（多聚短剧/聚多星进多媒体组、多聚阅听进阅读组，模块内小说漫画听书短剧走宿主原生阅读播放）；含补丁42 DS二进制插件运行时+聚多星exec、补丁41段评/短剧弹幕/听书章评、补丁40听书后台无缝自动下一集及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "6VpWUEkpRVPNcRD-CIZ3lVob13zYrmRyUjepnZgExpdmiLBtUpMYbLi8umrbSb5db-_583n0GbPzPiLv67BTGQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 47,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-47/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-47/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-47/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-47/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "269090fe28ada2e5ae23213f66d0e18f2ad86c52d90512442f987909a4e907a4",
+          "size": 28902360
+        },
+        {
+          "path": "exec/juduoxing",
+          "sha256": "d114cb1cb142fa74b7fd8b6aa887960f849ad33208dd10a5eb6f8566c4833629",
+          "size": 11993441
+        },
+        {
+          "path": "native/libfqapi_core.so",
+          "sha256": "20fa4dd636c2de319e9ac187beb2d09e47b80183fe5bed3411e830b56b9f1f83",
+          "size": 8679728
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "bf4062b981e16c2a4f0b91c0a5d1b38d12520505fa2a051b6959f18908c7f495",
+          "size": 17168
+        }
+      ],
+      "sha256": "93a233b8bfd00fdcad8f1c325ebc2d5e0d90c979f88368d93af1172074ae1698",
+      "size": 49593145,
+      "notes": "151-154补丁47（bundle补丁包）：段评核心没生效定根修复（上游段评Dart口径与我方一致，差异在核心SONAME：我方Rust核心无SONAME，原生预加载补丁核心后FRB按库名dlopen仍加载包内旧核心，段评ugc回退等于没到手机；修复Dart核心初始化读原生status runningPatch+bundleDir，补丁native/libfqapi_core.so在盘按绝对路径ExternalLibrary.open复用预加载同一份，.cargo/config.toml双安卓目标加-Wl,-soname,libfqapi_core.so今后核心带SONAME）；含补丁47 dex原生热更新合并、补丁43点播暂无内容+段评正文+DS三模块导航宿主桥、补丁42 DS运行时+聚多星exec及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "bH0zTNV58dve94hOubcZlk0c_96KcuudKkBpsUhAeryPVypZ9BXNkIcRk-A8O6a3zwzcvqViEJY4OHzYEuyCHw"
     }
   ]
 }
