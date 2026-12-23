@@ -4437,6 +4437,18 @@
    "stations": 1,
    "updatedAt": "2026-12-23",
    "category": "短剧"
+  },
+  {
+   "pluginId": "com.fanren.plugin.vpm.musicbox",
+   "name": "MusicBox",
+   "version": "0.9.165",
+   "url": "packages/musicbox-v0.9.165.vpm",
+   "format": "vpm",
+   "sha256": "4de2816d99c6de787c742a3dfdbb4fe053d17a41c1d478b12fa47099178bc452",
+   "size": 2228624,
+   "stations": 1,
+   "updatedAt": "2026-12-23",
+   "category": "音乐"
   }
  ],
  "cores": [
