@@ -2,16 +2,16 @@
   "flavor": "auth",
   "baseVersionCode": 202612151,
   "baseVersion": "2026.12.151",
-  "patch": 47,
+  "patch": 48,
   "minBaseVersionCode": 202612151,
   "maxBaseVersionCode": 202612154,
   "targetVersion": "2026.12.154",
   "targetVersionCode": 202612154,
   "perBase": {
-    "202612151": 47,
-    "202612152": 47,
-    "202612153": 47,
-    "202612154": 47
+    "202612151": 48,
+    "202612152": 48,
+    "202612153": 48,
+    "202612154": 48
   },
-  "notes": "151-154补丁47（bundle补丁包）：段评核心没生效定根修复（上游段评Dart口径与我方一致，差异在核心SONAME：我方Rust核心无SONAME，原生预加载补丁核心后FRB按库名dlopen仍加载包内旧核心，段评ugc回退等于没到手机；修复Dart核心初始化读原生status runningPatch+bundleDir，补丁native/libfqapi_core.so在盘按绝对路径ExternalLibrary.open复用预加载同一份，.cargo/config.toml双安卓目标加-Wl,-soname,libfqapi_core.so今后核心带SONAME）；含补丁47 dex原生热更新合并、补丁43点播暂无内容+段评正文+DS三模块导航宿主桥、补丁42 DS运行时+聚多星exec及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。"
+  "notes": "151-154补丁48（bundle补丁包）：主题与字体配色不协调修复前景背景成对（onPrimary/onSecondary/onTertiary不再写死白字，亮金/冰青/钻蓝等亮强调色按相对亮度选高对比前景；普通背景预设按预设自身亮度定整套字面，深色预设切浅色外观不再深字压深底；整套色板容器色全走色板不再混皮肤金青绿；默认textTheme/iconTheme恒钉当前ink；深紫渐变页容器内统一深色字面主题）；含补丁47段评核心SONAME加载修复、补丁46 dex原生热更新合并、补丁43点播暂无内容+段评正文+DS三模块导航宿主桥、补丁42 DS运行时+聚多星exec及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。"
 }
