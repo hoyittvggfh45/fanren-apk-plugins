@@ -1238,6 +1238,40 @@
       "size": 28771288,
       "notes": "151-153合并补丁41：番茄段评气泡有数正文回来——按id直取正文带段评全套口径、空页阶梯兜底频道39/43/38关折叠最新排序、扁平条目与字符串content容忍解析；短剧弹幕时长兜底与剧评解析；听书章评照上游先本章计数加按id取正文、无段评回落书评；含补丁40听书后台无缝自动下一集及此前全部修复（番茄上游sync30、分类搜索索引有码无码男优、榜单详情去广告、女优分类动态、启动直接进界面、最近更新、闪退修复等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
       "sig": "dKXNDghbIH9JSUd0YlziVGNQp1DanPquKx3IYyYwHRRCKtQfcOWDCamdYDFX9YkakB-UJFmfqasLdopZMSQAjA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 42,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612153,
+      "targetVersion": "2026.12.153",
+      "targetVersionCode": 202612153,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-42/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-42/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-42/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-42/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "0bd881537b6706d6ef8d3a40e7ad82e994b2b7619d740a21d105daf43657117b",
+          "size": 28771288
+        },
+        {
+          "path": "exec/juduoxing",
+          "sha256": "d114cb1cb142fa74b7fd8b6aa887960f849ad33208dd10a5eb6f8566c4833629",
+          "size": 11993441
+        }
+      ],
+      "sha256": "2834b6de40bec2cd67de356930af037c3bd3e8d064540e2041e567a82340d00f",
+      "size": 40764949,
+      "notes": "151-153合并补丁42（bundle补丁包）：DS二进制插件运行时——多聚短剧/多聚阅听等DS版zip(plugin.json runtime=binary+arm64后端)市场可装可卸可更新、本地导入按内容认包、打开拉起后端WebView页内播放，不是自动加模块；聚多星后端随补丁包exec/juduoxing下发（刷剧+阅听，音乐模式已剔除不带回），设置页聚多星入口页内播放；含补丁41段评/短剧弹幕/听书章评、补丁40听书后台无缝自动下一集及此前全部修复（明文bundle补丁，151、152与153基线同吃，热更新链接不变）。",
+      "sig": "GoaemfZ1NF2EWEvOu-RGk4B3xujxoWY4Ghy7JVKIVdMRnM4vK28XZje4E6F-4aiW-aPAE6yu7jv5A5pMO8QF6Q"
     }
   ]
 }
