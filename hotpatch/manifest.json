@@ -1619,6 +1619,45 @@
       "size": 49759905,
       "notes": "151-154补丁52（bundle补丁包）：MusicK沉浸首页界面照截图——首页/本地/搜索+现在就听+为你推荐+频道+底部迷你播放器整页；定根清单navigation=immersive/homeRoute=home壳此前不认，打开页恒摆顶栏压住模块首页、宿主从不调入口homeRoute()契约（MusicK在此拉起2591原生后端回home）。修复VpmModuleInfo认navigation/homeRoute并落账（旧账缺省不沉浸回落desktopRoute），沉浸模块页不摆顶栏整页全屏、底色贴首页渐变顶色不闪黑、错误态摆返回钮、退出走系统返回先问模块，打开路由homeRoute优先；宿主打开先调entry.homeRoute(instanceId)触发后端拉起并用回的路由，回空/异常回落清单route。含补丁51 MusicK打开与导航太紧图标美化、补丁50新增模块卸载入口、补丁49音乐模块MusicBox+MusicK vpm宿主、补丁48主题配色、补丁47段评核心SONAME、补丁46 dex原生热更新、补丁43点播/段评/DS三模块、补丁42 DS运行时+聚多星exec及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "QKtPKCfgJtyygnSf2lm_NhNIu5kYnk-T_o37YsXPWACDMF92AIDbsDzsjQ55a5jwS_Ug0mKMXLkbtTZwjDi8Gg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 53,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-53/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-53/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-53/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-53/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "737b3183581c0ccbd165312b094e879e4d34998814aaef4dbd0631b7b2b89296",
+          "size": 30082008
+        },
+        {
+          "path": "native/libfqapi_core.so",
+          "sha256": "20fa4dd636c2de319e9ac187beb2d09e47b80183fe5bed3411e830b56b9f1f83",
+          "size": 8679728
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "2d9398a93429c0586a8b8380a2369272e900786f64b035ddfac58df06abb36f8",
+          "size": 53680
+        }
+      ],
+      "sha256": "cc75cca85f749b4e37ef155fedb1c1861964010dc86c99a1c0b52c585103a23c",
+      "size": 38815760,
+      "notes": "151-154补丁53（bundle补丁包）：内置native书源58源自动分流——用户上传两份native书源JSON共59源适配内置，小说21/漫画25/听书12，音乐在线照音乐站源删除令剔除只留vpm模块例外；宿主垫http/cache/ui/vars/声明式表达式与lib DSL等价函数，五段search/explore/detail/toc/content走QuickJS，正文novel://、漫画pics://、听书音频直链，导入native JSON同样按type自动分流、18+组打isAdult。另含聚多星删除含市场（设置入口/专页/后端服务摘除、已装扫除停进程删落盘、拒装防复活、市场旧索引不列不可装，本bundle不再带exec/juduoxing）、女优库只能走app下发鉴权门壳侧（带绑定凭证向服务端要分片/整包签名链、过渡期回落公开路，服务端部署与撤公开仓待后续）、唱KTV v2.7替换音乐模块宿主适配（补ModuleEnvironment.moduleId与PageHost.back两法、底栏进多媒体组）。含补丁52 MusicK沉浸首页、补丁51 MusicK打开与导航图标、补丁50模块卸载、补丁49音乐模块、补丁48主题配色、补丁47段评核心SONAME、补丁46 dex原生热更新、补丁43点播/段评/DS三模块、补丁42 DS运行时+聚多星exec及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "xi6-nNqCXgvtUuhXEvw-wdFCQU0T03liNzaj7XJg8A1hCM0SXRRscQkRUZPXmsAWVx_zS91OXSTzSj9s52ZEQw"
     }
   ]
 }
