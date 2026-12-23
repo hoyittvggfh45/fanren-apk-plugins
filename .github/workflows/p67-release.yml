@@ -1,0 +1,16 @@
+name: p67-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p67/part* > bundle.zip
+          echo "1ca1d2e0ba61fca450afebe6620fc118cea06f693d6c9807fea24c3e46f2a7a1  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-67" bundle.zip --clobber
