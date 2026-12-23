@@ -1814,6 +1814,45 @@
       "size": 38816652,
       "notes": "151-154补丁57（bundle补丁包）：唱KTV曲库适配走在线DB整包下载并清误填仓库地址——实证不是在线SQL查询，模块先POST默认双域名client/v5/app_db_version/latest拿url/versionName，再整包下载约110MB song.db到files/song.db，点歌/歌手/分类全走本地SQLite song/singer/song_type表，播放按number向官方接口换地址；麦动Muse曲库表结构与编号体系不同不能整包替换，仓库地址当自定义源会被拼app_db_version路径POST回404即曲库下载失败。宿主打开唱KTV前清误填GitHub仓库类db_online_url并切db_source online走默认在线DB下载，真填.db直链或app_db_version接口不动。含MusicBox/MusicK残留目录扫除加固、补丁56支持导入.vpm模块文件、补丁55导航聚多星旧音乐删除与模块图标美化、补丁54聚多星删除含市场（bundle不再带聚多星exec）、补丁53内置native书源58源自动分流与唱KTV替换音乐模块与女优库鉴权门壳侧、补丁52 MusicK沉浸首页、补丁51 MusicK打开与导航图标、补丁50模块卸载、补丁49音乐模块、补丁48主题配色、补丁47段评核心SONAME、补丁46 dex原生热更新、补丁43点播/段评/DS三模块、补丁42 DS二进制插件运行时及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "lDTYnrmLRRgn0ppyBzS3t32MkhBhiOM3oWUBq_pi4WfuI3sw5KOyCrNLWhSJqJ24hpWFyktP5WDmsx3LQX6h6w"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 58,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-58/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-58/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-58/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-58/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "2718debd316ef63e1eb5e5653183320277bb6ba3e979939eaf3850d992c9e005",
+          "size": 30082008
+        },
+        {
+          "path": "native/libfqapi_core.so",
+          "sha256": "20fa4dd636c2de319e9ac187beb2d09e47b80183fe5bed3411e830b56b9f1f83",
+          "size": 8679728
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "d69e6014caaba79a46d87b776cfb821417c2d5f4cff464567676ccfe2ac4b40b",
+          "size": 54572
+        }
+      ],
+      "sha256": "408bbcfdd959f554ec0db355eb4e2e4d2cf4396cc1ac7064899e83b18fe1c9b7",
+      "size": 38816652,
+      "notes": "151-154补丁58（bundle补丁包）：模块MV明文链升https修复播放器2007——定根MusicK推的酷狗MV是http明文链，壳network_security_config只许本机明文，ExoPlayer回ERROR_CODE_IO_CLEARTEXT_NOT_PERMITTED(2007)等不到首帧重试6次全灭；修复vpmPlayableUrl只换scheme、路径查询逐字节保留走CDN https端点，模块页推播url与cover都过一遍，本机127.0.0.1/localhost明文放行不动。含补丁57唱KTV曲库适配走在线DB整包下载清误填仓库地址与MusicBox/MusicK残留目录扫除加固、补丁56支持导入.vpm模块文件、补丁55导航聚多星旧音乐删除与模块图标美化、补丁54聚多星删除含市场（bundle不再带聚多星exec）、补丁53内置native书源58源自动分流与唱KTV替换音乐模块与女优库鉴权门壳侧、补丁52 MusicK沉浸首页、补丁51 MusicK打开与导航图标、补丁50模块卸载、补丁49音乐模块、补丁48主题配色、补丁47段评核心SONAME、补丁46 dex原生热更新、补丁43点播/段评/DS三模块、补丁42 DS二进制插件运行时及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "tUU7CbCrpTLyI7hGVnY3hMwUiVnCKbM6DsiMxCdfVLZEbKYxq6QC7TvdxQQ4AIIshI49Eb3oIS9M5EuhEo_Y-A"
     }
   ]
 }
