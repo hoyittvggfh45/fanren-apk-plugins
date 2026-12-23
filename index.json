@@ -4413,6 +4413,18 @@
    "stations": 1,
    "updatedAt": "2026-12-23",
    "category": "短剧"
+  },
+  {
+   "pluginId": "com.fanren.plugin.ds.duojuyuetting",
+   "name": "多聚阅听",
+   "version": "0.1.0",
+   "url": "packages/duojuyuetting-v0.1.0.zip",
+   "format": "ds-binary",
+   "sha256": "48e0a924d1749e0303b30a32f080276d4045879a9ca68362400929700bf8dccf",
+   "size": 13321677,
+   "stations": 1,
+   "updatedAt": "2026-12-23",
+   "category": "小说"
   }
  ],
  "cores": [
