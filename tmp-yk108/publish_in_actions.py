@@ -58,8 +58,7 @@ run("git", "rm", "-r", "--cached", "--ignore-unmatch",
     "tmp-yk108", ".github/workflows/yk108-shards.yml")
 # also remove from worktree so add -A below does not re-add
 run("rm", "-rf", "tmp-yk108", ".github/workflows/yk108-shards.yml")
-run("git", "add", "-A", "index.json", "actress-remote",
-    "tmp-yk108", ".github/workflows/yk108-shards.yml")
+run("git", "add", "-A", "index.json", "actress-remote")
 st = subprocess.run(["git", "status", "--porcelain"],
                     capture_output=True, text=True).stdout
 print(st[:2000], flush=True)
