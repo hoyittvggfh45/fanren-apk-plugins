@@ -1217,6 +1217,27 @@
       "size": 28771288,
       "notes": "151-153合并补丁40：听书后台无缝自动下一集——切换其他软件/锁屏后台播放一集不再停，章末保留播放意图保活不释放唤醒锁、后台章末不走3秒倒计时立即无缝开下一章（预取后2章）、回前台/其他媒体停下/心跳补接连播、取消连播清意图；含补丁39及此前全部修复（番茄上游sync30、分类搜索索引有码无码男优、榜单详情去广告、女优分类动态、启动直接进界面、最近更新、闪退修复等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
       "sig": "SY6KA5tv3Mqy8zWNMmvV-mZJ3b1mxQtWMsa32FtYodos5CLTBKv7rh1tvpcQ87MVaCarLQrs_tc9RGp81ZQEoA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 41,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612153,
+      "targetVersion": "2026.12.153",
+      "targetVersionCode": 202612153,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-41/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-41/libapp.so",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-41/libapp.so",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-41/libapp.so"
+      ],
+      "sha256": "335b1bebf9212c157cff600711f9bd4b80610793fbbe37ffbbfd0649f789f907",
+      "size": 28771288,
+      "notes": "151-153合并补丁41：番茄段评气泡有数正文回来——按id直取正文带段评全套口径、空页阶梯兜底频道39/43/38关折叠最新排序、扁平条目与字符串content容忍解析；短剧弹幕时长兜底与剧评解析；听书章评照上游先本章计数加按id取正文、无段评回落书评；含补丁40听书后台无缝自动下一集及此前全部修复（番茄上游sync30、分类搜索索引有码无码男优、榜单详情去广告、女优分类动态、启动直接进界面、最近更新、闪退修复等，明文补丁，151、152与153基线同吃，热更新链接不变）。",
+      "sig": "dKXNDghbIH9JSUd0YlziVGNQp1DanPquKx3IYyYwHRRCKtQfcOWDCamdYDFX9YkakB-UJFmfqasLdopZMSQAjA"
     }
   ]
 }
