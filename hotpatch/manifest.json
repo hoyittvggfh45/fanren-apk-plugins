@@ -1487,6 +1487,50 @@
       "size": 49758369,
       "notes": "151-154补丁49（bundle补丁包）：音乐模块适配——MusicBox v0.9.165与MusicK v0.3.46做成音乐模块（vpm宿主随dex热更新下发，DexClassLoader只读加载，页栈/返回键/权限/选文件/图片/MV推壳播放器全接；市场format=vpm音乐类目可装可卸可更新可打开，本地导入与外部打开.vpm按内容认装，装好后导航栏多媒体组尾部新增模块钮装卸即时增减点钮页内播放；MusicBox八在线音源/洛雪音源导入竞速/本地音乐/下载/MV/飞猫KTV/全屏歌词，MusicK sdk11复合kind带arm64原生后端七源搜索榜单歌单歌手评论MV本地音乐下载锁屏控制；音乐过滤只对vpm模块豁免，音乐站源照删不复活；KTV麦克风与本地音乐扫描权限随下一整包生效，在线音乐吃补丁先行）；含补丁48主题与字体配色前景背景成对、补丁47段评核心SONAME加载修复、补丁46 dex原生热更新合并、补丁43点播暂无内容+段评正文+DS三模块导航宿主桥、补丁42 DS运行时+聚多星exec及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "-rdGE197bFLbLSO65IhUZbPooI_reZrsL_DhecJuQEvPNxYiYynf_3V9PzxqwjB5TR9IGKjsJ4Cu-R6qCJr1sw"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 50,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-50/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-50/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-50/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-50/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "67aaa3ddbb3dd9376c39cef95444f109015a5c0733d5766b9483a1a6011d0c33",
+          "size": 29033432
+        },
+        {
+          "path": "exec/juduoxing",
+          "sha256": "d114cb1cb142fa74b7fd8b6aa887960f849ad33208dd10a5eb6f8566c4833629",
+          "size": 11993441
+        },
+        {
+          "path": "native/libfqapi_core.so",
+          "sha256": "20fa4dd636c2de319e9ac187beb2d09e47b80183fe5bed3411e830b56b9f1f83",
+          "size": 8679728
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "bff6d157876ab38514cd1e119433a44ea81fbc11eceb2601207aafe1c07e43d1",
+          "size": 51320
+        }
+      ],
+      "sha256": "4c3508ff6de902316c5c906cce714829ff955b3dc0b3f882ce8e846e78ddbf1a",
+      "size": 49758369,
+      "notes": "151-154补丁50（bundle补丁包）：新增模块卸载入口修复——插件市场已装DS二进制/vpm音乐模块卡片此前只显打开把卸载顶掉，卸载藏在已安装展开列表里看不见；修复已装模块卡片摆双钮打开（有更新时先更新）+卸载，卸载走同一确认后真删（DS停后端删落盘目录/vpm先关模块删落盘摘账，导航模块钮装卸即时增减），确认文案按模块改删文件与导航入口不提站点，普通插件卡片口径不变；含补丁49音乐模块MusicBox+MusicK vpm宿主、补丁48主题与字体配色前景背景成对、补丁47段评核心SONAME加载修复、补丁46 dex原生热更新合并、补丁43点播暂无内容+段评正文+DS三模块导航宿主桥、补丁42 DS运行时+聚多星exec及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "a-9FcriDmsqrXTCQLnflIdjWfKzr-_HvtVJyRkLAezMEIiEylucdULgM5l5EMizaDyJzo5uX4P1gtWIrpLg91Q"
     }
   ]
 }
