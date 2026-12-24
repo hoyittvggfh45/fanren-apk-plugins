@@ -1,0 +1,16 @@
+name: p74-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p74/part* > bundle.zip
+          echo "432b01d3825cd0afbe090f79cf3eb2fa621d0b5c509638172123462ff8e86385  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-74" bundle.zip --clobber
