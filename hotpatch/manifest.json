@@ -2311,6 +2311,35 @@
       "size": 12214496,
       "notes": "151-154补丁75合并包（只带变了的件）：全部最新修复合并一包推送。内容：MuseTV市场能装插件逐个适配能开（二进制参数环境健康路径往返、市场打开分发统一、服务包自动补运行时、源包按形态登记、系统引擎说实话登记备用、vpm契约补齐、弹幕与节目单与朗读与直播订阅消费端接线）；听书真人讲书二报没回来修复（真人条目永不丢弃、精确id多路恢复、真人为空延迟重拉一次，顶栏智能朗读与真人讲书切换回来）；全主题字体检查修复（弹层前景背景成对、浅色与樱花粉下听书目录章节名看得见、各主题对比度达标）；MusicK与唱KTV宿主缺失修复（装补丁清dex-opt旧oat）。本包只带变了的libapp加dex两件，前面补丁已打进去且未变的native核心与ktv.vpm/pan.jar资产不重复合入、落盘时从现行补丁继承。含此前全部补丁修复（模块按角色对应、唱KTV曲库旧版兜底升级、番茄短剧翻页、MuseTV市场第二索引源、唱KTV内存加载与坏dex自愈、导航装卸页签、瘦身继承、vpm核心模块区、MusicK恢复、返回影视不停播、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "RW1SduSecrD4ndkR_9CrgT8uc3WQ7I35Yr8JkfL9ZKsRCK-cOPFqQnH-wtuV67aMnFFDvOhHl9h6zcvF-JsH2g"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 76,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-76/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-76/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-76/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-76/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "526d0f35e671cda318d35a5594d9a125ee1987478982c33074d49587afdeea9d",
+          "size": 30409688
+        }
+      ],
+      "sha256": "78a993dc6f9277d8355ba56cbe7a4c3a3abc134daa06150c2efdf2c6eb54f805",
+      "size": 12174524,
+      "notes": "151-154补丁76合并包（只带变了的件）：活树最新全部修复合并一包推送。内容：MuseTV市场能装插件逐个适配能开（二进制参数环境健康路径往返、市场打开分发统一、服务包自动补运行时、源包按形态登记、系统引擎说实话登记备用、vpm契约补齐、弹幕与节目单与朗读与直播订阅消费端接线）；听书真人讲书二报没回来修复（真人条目永不丢弃、精确id多路恢复、真人为空延迟重拉一次，顶栏智能朗读与真人讲书切换回来）；全主题字体检查修复（弹层前景背景成对、浅色与樱花粉下听书目录章节名看得见、各主题对比度达标）；MusicK与唱KTV宿主缺失修复（装补丁清dex-opt旧oat）。本包只带libapp一件，前面补丁已打进去且未变的dex、native核心与ktv.vpm/pan.jar资产不重复合入、落盘时从现行补丁继承。含此前全部补丁修复（模块按角色对应、唱KTV曲库旧版兜底升级、番茄短剧翻页、MuseTV市场第二索引源、唱KTV内存加载与坏dex自愈、导航装卸页签、瘦身继承、vpm核心模块区、MusicK恢复、返回影视不停播、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "aGgn20USwP9JyY1pTItNqpDDAjy8A5-WrnmlvKXdYQ1We421ocPxGE3X4GB3C0mXY0KlDBpCs6YXmTPzM1rehQ"
     }
   ]
 }
