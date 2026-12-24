@@ -2165,6 +2165,50 @@
       "size": 12151530,
       "notes": "151-154补丁71合并包（只带变了的件）：全部最新修复合并一包推送。内容：短剧核心番茄短剧全部分类不能翻页修复（定根网格24小时缓存命中时首屏不出网络、只备新客户端，游标还在第0页，点加载更多直接要第2页跳页抛错，网格记失败后重试同一页永远失败，全部分类及推荐、看剧、漫剧同路翻不了页；预取与点按并发要同一页还会同读一个游标重复取同一位置互相覆盖。修复同分类串行取页，同页重复要回已取页缓存不打网络不推进游标，跳页或新客户端直接要第N页时从头顺序走游标补齐前面页再回目标页，流尾回空页不再加载更多）。本包带变了的libapp加dex两件（dex与补丁69、70同件、相对补丁68已变，跳过69与70的手机也拿到唱KTV内存加载宿主），前面补丁已打进去且未变的native核心与ktv.vpm/pan.jar资产不重复合入、落盘时从现行补丁继承。含补丁70全部（MuseTV模块市场适配进插件市场第二索引源、新分类MuseTV模块、DS服务宿主）、69全部（唱KTV内存加载兜底与dex哈希自愈）、68全部（小说真人讲书主播版本恢复）、67全部（唱KTV坏dex自愈）、66全部（MusicK导航可见与唱KTV内嵌打开、安装后页签显示、卸载连页签一起卸载不复活、唱KTV真卸与pan站连摘、瘦身继承）与65全部（vpm顶部模块档内嵌、核心模块区域、MusicK恢复、返回影视不停播、KTV曲库本机代理、.bin导入、外部分享、单曲循环、删顶栏、唱KTV+pan jar内置、迷你播放器、洛雪音源、书源58源分流、鉴权门壳侧）及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "F3eQORHvM9xPgqFKih_qNGhkQvaQvGzefHGv3NNDChC2BMN_HvffQ2Dk8Xyi4qMPGHWH1UGaimtOPmvdDduBnA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 72,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-72/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-72/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-72/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-72/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "fd77a98513acc6c8d56baae00db17949cc55f8a5d6ab4c025770b32c2d4ddd11",
+          "size": 30278616
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "3fead144780c61a98f6891101c990cc768f8405e9c0dcb49131a0f3144b0ee00",
+          "size": 61608
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        }
+      ],
+      "sha256": "e4cdbd198d7b088822918c9f059389b838c4d480f7cec113d77ecd4c3e1ba28e",
+      "size": 19083459,
+      "notes": "151-154补丁72合并包（只带变了的件加关闭跳包洞的强制件）：全部最新修复合并一包推送。内容一：唱KTV曲库下载失败修复旧版资产缺失兜底下载升级（定根手机界面还是vpm2.7旧版，曲库接口明文直连被壳明文禁令挡下报接口无响应、song.db不存在；旧版应被内置v3.6资产替换，但154整包没带ktv.vpm资产、瘦身包省略assets靠继承，跳过过渡包的手机继承链断、资产永远到不了。修复资产读不到或版本不够时从仓库三路镜像兜底下载同一份内置包、哈希钉死验过才装、装好自动预载曲库；上游曲库接口与121MB曲库实测都活）。内容二：模块按角色对应、系统工具内容各归各、不能全部都是音乐模块（定根MuseTV条目全标MuseTV模块、所有vpm全归音乐分类、系统引擎整类不列、DS服务模块装了无底栏入口。修复新模块角色注册表：系统引擎/系统运行时/工具/听书/短剧/阅读/网盘/直播/影视各归各，音乐只认唱KTV与MusicK；市场分类与分区按角色、MuseTV模块只作来源专区；系统引擎列进市场装进引擎仓登记能力、装卸对账齐全；底栏分组按角色、系统不占内容底栏、已装DS服务模块进对应分组；核心模块区切换钮按角色排序非音乐标分类）。本包带libapp加dex加assets/modules/ktv.vpm加assets/jars/pan.jar四件（dex相对补丁68已变、资产强制带上关闭跳包洞，跳过中间补丁的手机也拿到唱KTV内存加载宿主与内置资产），前面补丁已打进去且未变的native核心不重复合入、落盘时从现行补丁继承。含补丁71全部（番茄短剧全部分类翻页修复）、70全部（MuseTV模块市场适配进插件市场第二索引源、DS服务宿主）、69全部（唱KTV内存加载兜底与dex哈希自愈）、68全部（小说真人讲书主播版本恢复）、67全部（唱KTV坏dex自愈）、66全部（MusicK导航可见与唱KTV内嵌打开、安装后页签显示、卸载连页签一起卸载不复活、唱KTV真卸与pan站连摘、瘦身继承）与65全部（vpm顶部模块档内嵌、核心模块区域、MusicK恢复、返回影视不停播、KTV曲库本机代理、.bin导入、外部分享、单曲循环、删顶栏、唱KTV+pan jar内置、迷你播放器、洛雪音源、书源58源分流、鉴权门壳侧）及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "sqfh8FATXnhntSqpNvTfqstW_RFP3HIg3o2P-a5a1KTiaQORwJXoOM3jtf6kBWj9Ddrizcwi2BbBYcHWLD7Vig"
     }
   ]
 }
