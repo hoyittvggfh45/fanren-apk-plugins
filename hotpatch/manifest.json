@@ -2428,6 +2428,50 @@
       "size": 19156187,
       "notes": "151-154补丁78合并包（只带变了的件加防跳包强制件）：鸿蒙群反馈修复——唱KTV提示音乐模块打开失败、模块dex已损坏入口类找不到（MusicK正常）定根宿主内存加载兜底用了只读堆buffer、每次都抛错从没成功过，改direct buffer真兜底，入口类不在dex的旧账也自动重装；IPTV直播改端口同步第二处（数据目录system-config.json旧端口优先于宿主端口，拉起前与改口当场同步），hentai-node成人源显式传--port实际端口，服务端口环境最后强制覆盖旧口。本包带libapp与dex（变了的）加防跳包强制件ktv.vpm/pan.jar，未变的native核心不重复合入、落盘继承。含此前全部补丁修复（市场双版本去重、端口冲突自动换口手动改端口、MuseTV市场插件逐个适配、真人讲书恢复、全主题字体、宿主清dex-opt、模块按角色对应、曲库兜底升级、番茄短剧翻页、导航装卸页签、vpm核心模块区、MusicK恢复、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "yaVBxVUFquc35_BMKOm7zq7WATJOSMY_vIS9Va6Je9OVt7-bH9j0U1zQy0Dq0zw5iTOMzQq5wKyQVbP6xrgGtw"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 79,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-79/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-79/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-79/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-79/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "86b151e324c52590bbb4c17f23529a9f80d722717a7b78f197896db111f4d2df",
+          "size": 30475224
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "a06ee1b2e5453dd216e635b25bfb487650e1b65bdd5d0a3bda93d99cf2bcbea8",
+          "size": 86260
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        }
+      ],
+      "sha256": "67f6d9f878cda3d45b3a3e12dc49bc625d0346cbd642caaf861f4de099a758c7",
+      "size": 19172142,
+      "notes": "151-154补丁79合并包（只带变了的件加防跳包强制件）：鸿蒙群反馈二修——补丁交付链修复（jsDelivr镜像滞后绕缓存、原生后台认151-154范围下bundle随下一整包），市场MusicK/唱KTV双版本去重残余清净，唱KTV错误页重试清缓存重开、入口真定义校验与损坏降级内置修复，端口第二处通用同步（配置json/yaml/frp/clash任意旧口钉实际口，改口自动换口全链同步）；插件市场清理只留站点与MusicK、其他模块全部删除不列（已装存量与本地导入不受影响）；字幕修复——拿数据库番号与标题女优日期时长核对字幕候选与内容，详情页提前预取核对后写入本机字幕库，起播先查库秒挂、查无记miss不重复全网搜。本包带libapp与dex（变了的）加防跳包强制件ktv.vpm/pan.jar，未变的native核心不重复合入、落盘继承。含此前全部补丁修复（唱KTV内存加载direct buffer、IPTV改端口同步、市场去重、端口冲突自动换口、MuseTV逐个适配、真人讲书、全主题字体、宿主清dex-opt、模块角色、曲库兜底、番茄短剧翻页、vpm核心模块区、MusicK恢复、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "HZeoeBjV2CNRZXmcBvBp3VZfArNOVtRbN98Rf6nn6XSnS8L9av_r9VFLVhbJDkoB0BXdDmJRJGIYV3YoMBKt3g"
     }
   ]
 }
