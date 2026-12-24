@@ -2516,6 +2516,50 @@
       "size": 19176180,
       "notes": "151-154补丁80合并包（只带变了的件加防跳包强制件）：IPTV打开黑屏修复——改端口/自动换口不再抹空频道快照，进直播页先拉起已装IPTV服务再重拉频道表，失败无快照给错误卡重试不再一片黑，服务恢复后订阅自动重载，旧进程不健康先杀不留孤儿占口，配置损坏备份不冲掉账号源；MusicK又不行修复——模块重装改整包备齐整体换名失败回滚旧版可用，别名账并集查账、卸载恒带本体id真卸，dex宿主内存加载带库路径、dex被删不驱逐活实例；听书锁屏黑屏听着听着停止修复——缓冲卡死或位置30秒不动自动按当前位重开本章续播，后台断流重试不设上限退避封顶一直重试到网络回来，保活全程钉死不被冻结，系统朗读丢焦点持续重试（原生保活心跳随下一整包）。本包带libapp与dex（变了的）加防跳包强制件ktv.vpm/pan.jar，未变native核心不重复合入落盘继承。含此前全部补丁修复（补丁交付链、市场只留站点与MusicK、字幕按番号核对提前入库、唱KTV内存加载、端口全链同步、MuseTV逐个适配、真人讲书、全主题字体、宿主清dex-opt、模块角色、曲库兜底、番茄短剧翻页、vpm核心模块区、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "XXZghn9IuGJbN9hKGot9sroeY0TCoaG5JBYdQOuGS11d6m6A92Fgr5-qbSzqugM2SlicsU-SLmAeQwFpXaKaMA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 81,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-81/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-81/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-81/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-81/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "29326bd2e7561d3987f711056fc696f9de9432cc3a1d6c06bef9ac4a2f734cbc",
+          "size": 30475224
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "113692b8a3d9ac09ca58f30a8a18aa73ef3dbd8b0a1f4c3e32f996f07f5fff3a",
+          "size": 86412
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        }
+      ],
+      "sha256": "a28764aa2724e7aaf7e98ed53b9fcaf98af7b9d41294fcb2f398ec099d767fa0",
+      "size": 19176787,
+      "notes": "151-154补丁81合并包（只带变了的件加防跳包强制件）：听书听着听着软件自动重启修复——此前纯音频不压制预览，听书页盖住首页后预览解码器仍在后台解码，热补丁又每分钟轮询后台下载并弹窗重启，两者叠加把进程推过查杀线被杀后又被听书服务拉起看着像自动重启；修复听书/朗读在播时预览名额全收回、三预览面立即停播让路，暂停关闭后恢复，听书在播时热更新不自动查不轮询不下载不弹重启框，手动检查不受限，听书停下立刻补查补弹。本包带libapp（变了的）加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心不重复合入落盘继承。含此前全部补丁修复（IPTV黑屏、MusicK又不行、听书锁屏停播、补丁交付链、市场只留站点与MusicK、字幕按番号核对提前入库、唱KTV内存加载、端口全链同步、MuseTV逐个适配、真人讲书、全主题字体、宿主清dex-opt、模块角色、曲库兜底、番茄短剧翻页、vpm核心模块区、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "3oteYvNsqFGYTqJghuth8gO8araxH5yZiTGekFquQ1RzyjDrtxTkb4eP1UpoJjkSerVlcErAmst4b0L66qkSRg"
     }
   ]
 }
