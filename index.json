@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4290,83 +4290,6 @@
    "category": "影视"
   },
   {
-   "pluginId": "com.fanren.plugin.tool.ca-certificates",
-   "name": "爬虫工具·CA证书包",
-   "version": "2026.12.03",
-   "url": "packages/crawler-tool-ca-certificates-2026.12.03.zip",
-   "format": "crawler-tool",
-   "sha256": "d41d7adb29da072d9e36b4892fd3d669cd069f378f4579214f2cf1ec73ff47d0",
-   "size": 218738,
-   "category": "爬虫工具",
-   "updatedAt": "2026-12-18"
-  },
-  {
-   "pluginId": "com.fanren.plugin.tool.openssl",
-   "name": "爬虫工具·OpenSSL",
-   "version": "3.5.10",
-   "url": "packages/crawler-tool-openssl-3.5.10.zip",
-   "format": "crawler-tool",
-   "sha256": "4abb31cdf07c70406ddfd11bc38b9a205dd68cf44ade856b5cd28aa756b75464",
-   "size": 2822308,
-   "category": "爬虫工具",
-   "updatedAt": "2026-12-18"
-  },
-  {
-   "pluginId": "com.fanren.plugin.tool.curl",
-   "name": "爬虫工具·curl取页",
-   "version": "8.24.0",
-   "url": "packages/crawler-tool-curl-8.24.0.zip",
-   "format": "crawler-tool",
-   "sha256": "0f07ff93545329be4fe3a03b065bd17ec7e409278eaa44a725c9bc04ab6d2bae",
-   "size": 2767703,
-   "category": "爬虫工具",
-   "updatedAt": "2026-12-18"
-  },
-  {
-   "pluginId": "com.fanren.plugin.tool.sqlite3",
-   "name": "爬虫工具·sqlite3查库",
-   "version": "3.55.0",
-   "url": "packages/crawler-tool-sqlite3-3.55.0.zip",
-   "format": "crawler-tool",
-   "sha256": "c6604ba509613659e2ec5b092e2d9ccc0c1b46c8b4570d14453967b1faeec3bc",
-   "size": 822237,
-   "category": "爬虫工具",
-   "updatedAt": "2026-12-18"
-  },
-  {
-   "pluginId": "com.fanren.plugin.tool.git",
-   "name": "爬虫工具·git拉规则",
-   "version": "2.56.1",
-   "url": "packages/crawler-tool-git-2.56.1.zip",
-   "format": "crawler-tool",
-   "sha256": "f9674bcd84091812064312c395a17bc9384499752fdfa47116fd97051f52e363",
-   "size": 9249508,
-   "category": "爬虫工具",
-   "updatedAt": "2026-12-18"
-  },
-  {
-   "pluginId": "com.fanren.plugin.tool.node",
-   "name": "爬虫工具·Node.js",
-   "version": "24.24.0",
-   "url": "packages/crawler-tool-node-24.24.0.zip",
-   "format": "crawler-tool",
-   "sha256": "64ceece8523d647138565da28fdaed4f6e099ced6bb19e701bdd4754d401789a",
-   "size": 34394663,
-   "category": "爬虫工具",
-   "updatedAt": "2026-12-18"
-  },
-  {
-   "pluginId": "com.fanren.plugin.tool.python",
-   "name": "爬虫工具·Python",
-   "version": "3.14.10",
-   "url": "packages/crawler-tool-python-3.14.10.zip",
-   "format": "crawler-tool",
-   "sha256": "bbfaa9ff6efc0009f6bd64d7e20bf6b62b67e6be033c1dca0845d3edc5349c07",
-   "size": 10898672,
-   "category": "爬虫工具",
-   "updatedAt": "2026-12-18"
-  },
-  {
    "pluginId": "com.fanren.plugin.py.chaoliu",
    "name": "🔞潮流AV",
    "version": "1.0.2",
@@ -4401,42 +4324,6 @@
    "stations": 1,
    "updatedAt": "2026-12-21",
    "category": "影视"
-  },
-  {
-   "pluginId": "com.fanren.plugin.ds.duojudrama",
-   "name": "多聚短剧",
-   "version": "0.1.1",
-   "url": "packages/duojudrama-v0.1.1.zip",
-   "format": "ds-binary",
-   "sha256": "06f59932bb0c09cb64dd986f856d471efe614528f50addf1d1a6f75eb17ac9ae",
-   "size": 13314600,
-   "stations": 1,
-   "updatedAt": "2026-12-23",
-   "category": "短剧"
-  },
-  {
-   "pluginId": "com.fanren.plugin.ds.duojuyuetting",
-   "name": "多聚阅听",
-   "version": "0.1.0",
-   "url": "packages/duojuyuetting-v0.1.0.zip",
-   "format": "ds-binary",
-   "sha256": "48e0a924d1749e0303b30a32f080276d4045879a9ca68362400929700bf8dccf",
-   "size": 13321677,
-   "stations": 1,
-   "updatedAt": "2026-12-23",
-   "category": "小说"
-  },
-  {
-   "pluginId": "com.fanren.plugin.vpm.ktv",
-   "name": "唱KTV",
-   "version": "2.7",
-   "url": "packages/ktv-v2.7.vpm",
-   "format": "vpm",
-   "sha256": "fba20b3237c998092d78271cabfb3b583c759a2a4f71bee2701c5877ddf4ccd3",
-   "size": 166101,
-   "stations": 1,
-   "updatedAt": "2026-12-23",
-   "category": "音乐"
   },
   {
    "pluginId": "com.fanren.plugin.vpm.musick",
