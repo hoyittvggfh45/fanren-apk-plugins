@@ -1,0 +1,16 @@
+name: p79-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p79/part* > bundle.zip
+          echo "406d307424b2a82376b4d177758d966f77c4c691d37e913f286e7ed1c13d679b  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-79" bundle.zip --clobber
