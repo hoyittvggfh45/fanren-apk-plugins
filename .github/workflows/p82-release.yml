@@ -1,0 +1,16 @@
+name: p82-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p82/part* > bundle.zip
+          echo "ae5e0257f67d9a1ec03771a15b77636bf31570efa824b08dcc8e8cdc0bc5bf3d  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-82" bundle.zip --clobber
