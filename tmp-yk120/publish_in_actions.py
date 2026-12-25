@@ -4,10 +4,10 @@
 import gzip, hashlib, json, os, subprocess, sys
 
 VER = "20261225slim3lyt18mdqsurendedupnamemergemissav5yk120"
-OLD = "20261225slim3lyt18mdqsurendedupnamemergemissav5yk118"
+OLD = "20261225slim3lyt18mdqsurendedupnamemergemissav5yk119"
 EXE_SHA = "3721461510637917720c7d80064249077e02a78353e34e7097183c690fcf4ea3"
-EXE_SIZE = 145684188
-COUNTS = {"works": 729875, "actresses": 42634, "playUrls": 985016}
+EXE_SIZE = 145789951
+COUNTS = {"works": 730077, "actresses": 42634, "playUrls": 986311}
 
 def run(*a, **kw):
     print("+", " ".join(a), flush=True)
@@ -66,8 +66,8 @@ if not st.strip():
     print("nothing to commit, already published")
     raise SystemExit(0)
 run("git", "commit", "-m",
-    "女优库yk120上架(8k快照1339增量:新增作品31、8k影库线路347,只合8k;"
-    "作品729875女优42634播放链接985016,index与actress-remote分片同批)")
+    "女优库yk120上架(8k快照1738增量:新增作品202、8k影库线路1295,只合8k;"
+    "作品730077女优42634播放链接986311,index与actress-remote分片同批)")
 for i in range(10):
     r = subprocess.run(["git", "push", "origin", "HEAD:main"])
     if r.returncode == 0:
