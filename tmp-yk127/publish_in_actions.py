@@ -5,8 +5,8 @@ import gzip, hashlib, json, os, subprocess, sys
 
 VER = "20261226slim3lyt18mdqsurendedupnamemergemissav5yk127"
 OLD = "20261226slim3lyt18mdqsurendedupnamemergemissav5yk126"
-EXE_SHA = "9e0800c863ae1a902a64b74b6a2b6d49ff9adf91fa0ddd34059dd1802c144886"
-EXE_SIZE = 146138646
+EXE_SHA = "866c5646358540397f070a4c551e47f1cf3221ff2cf6f1276e69d99a0ff28676"
+EXE_SIZE = 146397627
 COUNTS = {"works": 731431, "actresses": 42634, "playUrls": 993728}
 
 def run(*a, **kw):
