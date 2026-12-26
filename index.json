@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-24",
+ "updatedAt": "2026-12-26",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4328,13 +4328,13 @@
   {
    "pluginId": "com.fanren.plugin.vpm.musick",
    "name": "MusicK",
-   "version": "0.3.46",
-   "url": "packages/musick-v0.3.46.vpm",
+   "version": "0.3.69",
+   "url": "packages/musick-v0.3.69.vpm",
    "format": "vpm",
-   "sha256": "fbabe32b72f4430ac858f4936f1af0357a493e8310022735c3f15d3160e3b17a",
-   "size": 5339719,
+   "sha256": "83b7a02dd39b15992f1f3b1658a3859a144ffcb958c5c75fa6b4a5db23c51204",
+   "size": 5450581,
    "stations": 1,
-   "updatedAt": "2026-12-23",
+   "updatedAt": "2026-12-26",
    "category": "音乐"
   }
  ],
