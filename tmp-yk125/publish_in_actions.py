@@ -4,7 +4,7 @@
 import gzip, hashlib, json, os, subprocess, sys
 
 VER = "20261226slim3lyt18mdqsurendedupnamemergemissav5yk125"
-OLD = "20261226slim3lyt18mdqsurendedupnamemergemissav5yk123"
+OLD = "20261226slim3lyt18mdqsurendedupnamemergemissav5yk124"
 EXE_SHA = "1d7f8a54be8b6971413ad442809d58d147bb1e1d4f18811dede073af9052bbf6"
 EXE_SIZE = 146099908
 COUNTS = {"works": 730767, "actresses": 42634, "playUrls": 990140}
