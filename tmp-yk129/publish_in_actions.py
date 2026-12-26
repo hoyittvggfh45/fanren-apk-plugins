@@ -7,7 +7,7 @@ VER = "20261227slim3lyt18mdqsurendedupnamemergemissav5yk129"
 OLD = "20261227slim3lyt18mdqsurendedupnamemergemissav5yk128"
 EXE_SHA = "1eed307f520c53dcd0e0f1f4174f05bfd886fbf90d5fd6142768e67716212452"
 EXE_SIZE = 146688082
-COUNTS = {"works": 732208, "actresses": 42634, "playUrls": 997040}
+COUNTS = {"works": 732257, "actresses": 42634, "playUrls": 997484}
 
 def run(*a, **kw):
     print("+", " ".join(a), flush=True)
@@ -67,7 +67,7 @@ if not st.strip():
     raise SystemExit(0)
 run("git", "commit", "-m",
     "女优库yk129上架(8k快照0538增量:新增作品49、8k影库线路444,只合8k;"
-    "作品732208女优42634播放链接997040,index与actress-remote分片同批)")
+    "作品732257女优42634播放链接997484,index与actress-remote分片同批)")
 for i in range(10):
     r = subprocess.run(["git", "push", "origin", "HEAD:main"])
     if r.returncode == 0:
