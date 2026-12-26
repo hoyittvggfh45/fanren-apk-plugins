@@ -2736,6 +2736,55 @@
       "size": 19183426,
       "notes": "151-154补丁85合并包（只带变了的件加防跳包强制件）：听书返回桌面重开进首页加双声音修复——定根回前台没人把听书页带回来、同章重新进入照样按保存进度重开一路、没人认领的旧声音没人停、冷启动恢复只认历史第一条听书首条被顶掉就断链。修复回前台会话在播自动带现有听书页到前台复用同一播放器（切走时是当前页必带、边听边逛首页后台听满60秒才带、暂停不带），同书同章无明确起点直接复用活会话不重开，新会话起播前停孤儿播放器与系统朗读声，冷启动按恢复标记那本书找历史、标记新鲜窗放宽到6小时。Manifest启动模式与原生跨实例单声音互斥已落码随下一整包生效，热补丁带不了。本包带libapp（变了的）加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心不重复合入落盘继承。含此前全部补丁修复（听书听一段时间重启三修、女优榜单白底白字、IPTV黑屏、MusicK又不行、听书锁屏停播、补丁交付链、市场只留站点与MusicK、字幕按番号核对提前入库、唱KTV内存加载、端口全链同步、真人讲书、全主题字体、vpm核心模块区、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
       "sig": "KglBu66Gfb3yTs1s-yio0ffQalHHgC3a-EwwixvaNds8eEA-e7k59N9n7v0SY0nzDfZXhLeMSftlpYEQKF6XmA"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 86,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-86/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-86/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-86/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-86/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "a7d4ec6598ab71b9cc888d536a38e36f2c9ac91d4c081fe158114d9fc1980955",
+          "size": 30540760
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "5039db60fa46adef5ac0cf1934dd21c7cf6e5784687094162cd28adf5e07b1ef",
+          "size": 87216
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        },
+        {
+          "path": "assets/music/lx_molan_v2.5.0.js",
+          "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+          "size": 553482
+        }
+      ],
+      "sha256": "4ffda56f99874c5c5ab00506354cfd0368d6cf6cb299382e1b7a95e30306a8f5",
+      "size": 19558101,
+      "notes": "151-154补丁86合并包（只带变了的件加防跳包强制件）：hghubx整包更新适配，hgsrc源包能导入能播放、本地jar能导入——定根codec只认manifest加code不认hgsrc记录，zip导入只登记假规则加回环死站，主导入口zip当文本解码必失败整包源无入口，垫片缺host第二参、host.info、htmlQuery、fetchAsync、真状态码与crypto全家，客户端分类不走channels、playback回的播放头被丢弃直链403黑屏，本地jar文件导入被拒。修复代码自写只研究协议行为：codec认hgsrc合成manifest带base与channels、剥假规则与回环死站，真包实测恰155源零假站，主导入口zip整包逐条批量登记、单条hgsrc嗅探走海阔链，垫片补fn(input,host)与async/await、host.info、自写htmlQuery、fetch走原生信封真状态码响应头过盾链、fetchAsync、storage别名、crypto全家（md5/sha1/sha256/sha512/hmac/hkdf/AES-CBC-ECB-CTR/gzip真inflate），ECDH与AES-GCM账号通道仍如实不支持，客户端分类走channels、播放头带进本地代理取流，本地jar落盘枚举Spider逐个登记。MusicK内置墨澜聚合洛雪音源v2.5.0播种：脚本随壳资产下发，装好或打开MusicK经后端导入接口自动导入一次，已播种删停不复活、手动新版不降级、旧版同名先删后导，资产哈希钉死校验，听书中不轮询。MusicK v0.3.69已上插件市场不占补丁。本包带libapp（变了的）加墨澜音源资产assets/music/lx_molan_v2.5.0.js（防跳包必带，漏带播种静默失败）加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心不重复合入落盘继承。含此前全部补丁修复（听书返回桌面重开进首页加双声音、听书听一段时间重启三修、女优榜单白底白字、IPTV黑屏、听书锁屏停播、补丁交付链、市场只留站点与MusicK、字幕按番号核对提前入库、唱KTV内存加载、端口全链同步、真人讲书、全主题字体、vpm核心模块区、曲库本机代理、书源分流、鉴权门壳侧）（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+      "sig": "NqI6SmIAPFWb8zrWp923JJ0Ase-HuDAHUwSjyP327eMaLGj3tt8EceSs88_mxpN8d1uctslhHNRpOZIAW-ru9g"
     }
   ]
 }
