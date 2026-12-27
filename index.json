@@ -4420,6 +4420,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "漫画"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.hanime1",
+   "name": "🔞Hanime1",
+   "version": "1.0.0",
+   "url": "packages/hanime1.exe",
+   "format": "fxp1",
+   "sha256": "505a87fd26b880e50008a681bb3575aa7edecc71aac034928599e4c1dab5b5c1",
+   "size": 15985,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "影视"
   }
  ],
  "cores": [
