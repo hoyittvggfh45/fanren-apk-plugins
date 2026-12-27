@@ -4360,6 +4360,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.hhzrj",
+   "name": "🔞合欢宗日记",
+   "version": "1.0.0",
+   "url": "packages/hhzrj.exe",
+   "format": "fxp1",
+   "sha256": "b5d34d21d48dff221c6201564ce0a1d525a9be4596357f74cd82fa3b25fe3c27",
+   "size": 9591,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "影视"
   }
  ],
  "cores": [
