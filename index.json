@@ -4348,6 +4348,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.sfbj",
+   "name": "🔞少妇白洁",
+   "version": "1.0.0",
+   "url": "packages/sfbj.exe",
+   "format": "fxp1",
+   "sha256": "770c2479bcd74be8e55299756c4eeac9d8e63ead50e191994f1f69022513e5e6",
+   "size": 9277,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "影视"
   }
  ],
  "cores": [
