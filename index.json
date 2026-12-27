@@ -4396,6 +4396,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.biliwenku",
+   "name": "哔哩文库",
+   "version": "1.0.0",
+   "url": "packages/biliwenku.exe",
+   "format": "fxp1",
+   "sha256": "245635ce94533fe515c5d89dc4396ccd1cba6706bb7bb5877d77b4b67bca170f",
+   "size": 16548,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "小说"
   }
  ],
  "cores": [
