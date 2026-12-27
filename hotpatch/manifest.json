@@ -3030,6 +3030,55 @@
       "size": 19579417,
       "notes": "151-154补丁91合并包（只带变了的件加防跳包强制件）：直播区新增青橙直播——逆向聚合资源提取的成人秀场直播源，分类全部/热门等后端分类动态拉取，房间实时开播列表去重按观看排序，付费房标注，彩票广告房过滤，播放地址动态解密出FLV直链。直播内置源共31源。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承。含此前全部补丁修复（筛选区收起展开、听书中手动检查真下载、所有视频区二级分类标签筛选、备份恢复闪退、hghubx适配、MusicK墨澜音源、听书回桌面不双声、听书重启三修、榜单配色、IPTV、市场只留站点与MusicK、字幕、唱KTV、端口、真人讲书、主题字体、vpm模块区、曲库代理、书源分流）（明文bundle，151-154同吃，热更新链接不变）。",
       "sig": "hTfnsLZIT1urJ8A06NFyihz3bTId2A8JvTn7iujP8q5-FAvttbEhqfTxx3Vl_hGy2kxTP9I5IN4iZZQI4TaRRQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 92,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-92/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-92/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-92/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-92/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "d30931c523c61ca79d75fa990a94cebec5a38c431adf04ef757557d09cdf5dc0",
+          "size": 30606296
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "5039db60fa46adef5ac0cf1934dd21c7cf6e5784687094162cd28adf5e07b1ef",
+          "size": 87216
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        },
+        {
+          "path": "assets/music/lx_molan_v2.5.0.js",
+          "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+          "size": 553482
+        }
+      ],
+      "sha256": "921a46d3c17dfc4841f6aa4326543a096b82b2f986f9842f0287b93003ec297f",
+      "size": 19577059,
+      "notes": "151-154补丁92合并包（只带变了的件加防跳包强制件）：一级分类不再重复——顶部已有分类行的区筛选区只留二级分类/标签/排序/标题番号，二级与标签紧跟一级分类下面；筛选区字体8号、间距收紧占高更小；演员库恢复原来的样子不弄多级分类，撤掉筛选条。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承。含此前全部补丁修复（青橙直播、筛选区收起展开、听书中手动检查真下载、所有视频区二级分类标签筛选、备份恢复闪退、hghubx适配、MusicK墨澜音源、听书回桌面不双声、听书重启三修、榜单配色、IPTV、市场只留站点与MusicK、字幕、唱KTV、端口、真人讲书、主题字体、vpm模块区、曲库代理、书源分流）（明文bundle，151-154同吃，热更新链接不变）。",
+      "sig": "FWdBsqLDLkPHU_Id5MN7EuNqvzOcjrT2rLDHMqeU6nBSTo9QjwcIcP0HSeE80aG_eGaFmhkM0HrKnPgofYYG7w"
     }
   ]
 }
