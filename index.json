@@ -4372,6 +4372,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.fkdjb",
+   "name": "🔞疯狂的鸡巴",
+   "version": "1.0.0",
+   "url": "packages/fkdjb.exe",
+   "format": "fxp1",
+   "sha256": "6d3c97d3de5884581c7041a20c5327396e009bad3d293d911b7c379b3bf39bf5",
+   "size": 9724,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "影视"
   }
  ],
  "cores": [
