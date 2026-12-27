@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-27",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4336,6 +4336,18 @@
    "stations": 1,
    "updatedAt": "2026-12-26",
    "category": "音乐"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.5jd",
+   "name": "🔞捂奸道",
+   "version": "1.0.0",
+   "url": "packages/5jd.exe",
+   "format": "fxp1",
+   "sha256": "2ffcdc1332c7fc6c8387bf0615cc80f0159fbc4f0afb8343b0ec2703132ca04c",
+   "size": 9633,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "影视"
   }
  ],
  "cores": [
