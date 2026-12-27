@@ -4384,6 +4384,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.snls",
+   "name": "🔞熟女老师",
+   "version": "1.0.0",
+   "url": "packages/snls.exe",
+   "format": "fxp1",
+   "sha256": "6dba64ddf66b702955b2e6471b5ff13bb0d53546fd9cedd36c398944b276e532",
+   "size": 10163,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "影视"
   }
  ],
  "cores": [
