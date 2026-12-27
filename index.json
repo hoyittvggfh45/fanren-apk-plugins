@@ -4408,6 +4408,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "小说"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.copymanga",
+   "name": "拷贝漫画",
+   "version": "1.0.0",
+   "url": "packages/copymanga.exe",
+   "format": "fxp1",
+   "sha256": "da76d149e174a388e104f284809b973a591d3365dfe69ff9a530071f76b51cee",
+   "size": 15137,
+   "stations": 1,
+   "updatedAt": "2026-12-27",
+   "category": "漫画"
   }
  ],
  "cores": [
