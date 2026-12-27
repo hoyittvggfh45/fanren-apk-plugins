@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4444,6 +4444,18 @@
    "stations": 1,
    "updatedAt": "2026-12-27",
    "category": "短剧"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.tayu",
+   "name": "🔞她欲视频",
+   "version": "1.0.0",
+   "url": "packages/tayu.exe",
+   "format": "fxp1",
+   "sha256": "eacd4d09d9e55b470a4f79c84c5c006156b4978f1ac60faeea46d85924087506",
+   "size": 10519,
+   "stations": 1,
+   "updatedAt": "2026-12-28",
+   "category": "影视"
   }
  ],
  "cores": [
