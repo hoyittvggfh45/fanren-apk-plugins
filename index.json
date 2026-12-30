@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-30",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4455,6 +4455,18 @@
    "size": 10519,
    "stations": 1,
    "updatedAt": "2026-12-28",
+   "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.shenmidianying",
+   "name": "🔞神秘电影",
+   "version": "1.0.0",
+   "url": "packages/shenmidianying.exe",
+   "format": "fxp1",
+   "sha256": "62f93fff5c261bbe21290a5805055c2014941a581840f3b8709dfdca69cb669b",
+   "size": 10109,
+   "stations": 1,
+   "updatedAt": "2026-12-30",
    "category": "影视"
   }
  ],
