@@ -3520,6 +3520,55 @@
       "size": 19661311,
       "notes": "151-154补丁101合并包（只带变了的件加防跳包强制件）：小说听书真人男女多声真生效——修换男声还是女声（在线朗读握手改手写形态过服务端指纹，云希男声晓晓女声真分开，音色回退只同性别、百度女声不冒充男声）；场景音效——抗战战场枪炮、雨夜、风雪、山林、城市、海边、室内7类现场声按正文自动配、混在旁白下，声音设置可开关调强度手动选场景；离线声音包——声音设置下载男女多声语音包（103声约200MB）与场景音效包到手机，断网也能朗读。旁白默认云扬说书。含补丁100与此前全部修复。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
       "sig": "D7xZCS-EmVm2NtiEoflFsjuJUQ57PkSvHuZvZk6kSNeUU9szEejw8kmL5uTJwh4RSK09WJ5qrdLp0FDZXrUtow"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 102,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-102/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-102/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-102/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-102/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "152e3d68f4ff3daa3fc5567013931be3a8c94553cb99ddb2a6771cc7b07f7f88",
+          "size": 30802904
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "e8f3937bcaf347aefac291856e978e46b1207243a34a7eb8644b810dee9af23d",
+          "size": 130304
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        },
+        {
+          "path": "assets/music/lx_molan_v2.5.0.js",
+          "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+          "size": 553482
+        }
+      ],
+      "sha256": "7e81f821ed73433c2b46c671c76a1089b72fb4629cccabf4d35dae91b75e7434",
+      "size": 19678308,
+      "notes": "151-154补丁102合并包（只带变了的件加防跳包强制件）：场景音效逐句跟随小说文字——播到哒哒哒枪声、轰轰轰炮声、飞机投弹、雨夜、脚步敲门等句子自动切环境声并叠拟声，无线索段渐弱到安静，手动选场景可锁定，声音设置明示当前场景；离线语音包下载断点续传——切界面回桌面继续下、进度不归零、重开明示已下百分比继续下载；多人朗读性别定死——同一说话人全书同性别同音色、女角色全程女声，无标签对话不再一句男一句女。含补丁101与此前全部修复。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
+      "sig": "7rA_SmdqwyIQIcvP6tMu_rvgNFGLnZgUypRZsHuWspzBiNnuFtokbOVq0pQ44aJ48GKHIZ38cNS3Vfe8BP3guw"
     }
   ]
 }
