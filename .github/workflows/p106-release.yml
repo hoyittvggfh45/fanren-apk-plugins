@@ -1,0 +1,16 @@
+name: p107-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p106/part* > bundle.zip
+          echo "95b2a7545d3cf51419563cec462c7e860acf3b166eb0c8158828fee600d9bce7  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-107" bundle.zip --clobber
