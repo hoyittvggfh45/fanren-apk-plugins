@@ -4468,6 +4468,18 @@
    "stations": 1,
    "updatedAt": "2026-12-30",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.manwa",
+   "name": "🔞漫蛙漫画",
+   "version": "1.0.0",
+   "url": "packages/manwa.exe",
+   "format": "fxp1",
+   "sha256": "b66f1839bc05bf429ce98e5eec9ad113c9983130094b271a9e1352450609a540",
+   "size": 21704,
+   "stations": 1,
+   "updatedAt": "2026-12-30",
+   "category": "漫画"
   }
  ],
  "cores": [
