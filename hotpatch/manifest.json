@@ -3765,6 +3765,55 @@
       "size": 19829040,
       "notes": "151-154补丁106合并包（只带变了的件加防跳包强制件）：适配dr2/ds规则JS源（GetAV-ds这类var rule规则对象源），导入后分类/推荐/列表/详情/搜索/播放全链能跑，不再报JS spider does not provide categoryContent；补丁前已导入的规则源不用删了重导。含补丁105与此前全部修复。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
       "sig": "zrbpHzXh5p1PPHNJnHkDB_6NVli2Obp4xV9biexo4ESV_HWctgqA4VeTBIhY1jESTsgDHaedVJnQVXWMt2nefQ"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 107,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-107/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-107/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-107/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-107/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "686ae29966c74ba423eb791a30d9626a48c99538d811c20cc7beb01357912256",
+          "size": 31065048
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "e8f3937bcaf347aefac291856e978e46b1207243a34a7eb8644b810dee9af23d",
+          "size": 130304
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        },
+        {
+          "path": "assets/music/lx_molan_v2.5.0.js",
+          "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+          "size": 553482
+        }
+      ],
+      "sha256": "95b2a7545d3cf51419563cec462c7e860acf3b166eb0c8158828fee600d9bce7",
+      "size": 19830988,
+      "notes": "151-154补丁107合并包（只带变了的件加防跳包强制件）：正常播放与刷剧播放共用同一播放会话，来回切换同流同集同进度接着播不重新加载不转圈，切集换线才重载。含补丁106与此前全部修复。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
+      "sig": "3J2neYDpNfNgXqrXM4lY56OivA1CwIcoGejYDeuWcmJsa6h-xsG_7Zf7aE1a57mQ91Q8h6fmFcyisL6OsfjqmQ"
     }
   ]
 }
