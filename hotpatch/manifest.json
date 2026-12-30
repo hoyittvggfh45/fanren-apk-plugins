@@ -3569,6 +3569,55 @@
       "size": 19678308,
       "notes": "151-154补丁102合并包（只带变了的件加防跳包强制件）：场景音效逐句跟随小说文字——播到哒哒哒枪声、轰轰轰炮声、飞机投弹、雨夜、脚步敲门等句子自动切环境声并叠拟声，无线索段渐弱到安静，手动选场景可锁定，声音设置明示当前场景；离线语音包下载断点续传——切界面回桌面继续下、进度不归零、重开明示已下百分比继续下载；多人朗读性别定死——同一说话人全书同性别同音色、女角色全程女声，无标签对话不再一句男一句女。含补丁101与此前全部修复。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
       "sig": "7rA_SmdqwyIQIcvP6tMu_rvgNFGLnZgUypRZsHuWspzBiNnuFtokbOVq0pQ44aJ48GKHIZ38cNS3Vfe8BP3guw"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 103,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-103/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-103/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-103/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-103/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "2b29b7046e0bec89c82c3de9360ee333286415ee1a6f0b640711ac04995534bd",
+          "size": 30999512
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "e8f3937bcaf347aefac291856e978e46b1207243a34a7eb8644b810dee9af23d",
+          "size": 130304
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        },
+        {
+          "path": "assets/music/lx_molan_v2.5.0.js",
+          "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+          "size": 553482
+        }
+      ],
+      "sha256": "db5ed11a6a3d8db4fe203a8596c3a6e1f900f23286628ea8141fbd7545cb4ff1",
+      "size": 19816472,
+      "notes": "151-154补丁103合并包（只带变了的件加防跳包强制件）：新增RSS订阅站点——扩展区站点列表顶部常驻「RSS订阅」入口，粘贴订阅地址添加、导入xml/zip文件、订阅列表刷新删除；上传的RSS zip包46个分类站已直接内置预置进扩展区，开箱显示点开能播放（命中硬线5站与死站1站不内置）；每个订阅即一个站，分类条目封面详情页内播，音频RSS同路。含补丁102与此前全部修复。本包带libapp（变了的）加墨澜音源资产加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
+      "sig": "YaJqR8Ws0VJ9A9f1QrURZANSKfaPqzoml0nyHqHi8Z68NgHkbJ76mrof4C9j5p87sDWtSeeCFfRFo53eRIQv-Q"
     }
   ]
 }
