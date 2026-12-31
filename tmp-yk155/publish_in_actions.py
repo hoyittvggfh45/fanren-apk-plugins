@@ -5,8 +5,8 @@ import gzip, hashlib, json, os, subprocess, sys
 
 VER = "20261231slim3lyt18mdqsurendedupnamemergemissav5yk155"
 OLD = "20261231slim3lyt18mdqsurendedupnamemergemissav5yk154"
-EXE_SHA = "580a2064da668e60349755eacb09f02c18ad07ebacf01561fd5d857e44e5d034"
-EXE_SIZE = 148078772
+EXE_SHA = "ba8253e3d9292acb11830b384aaef0027dc5f41de6292860e63c1331a90128e7"
+EXE_SIZE = 148099693
 COUNTS = {"works": 735138, "actresses": 42634, "playUrls": 1022915}
 
 def run(*a, **kw):
@@ -67,7 +67,7 @@ if not st.strip():
     raise SystemExit(0)
 run("git", "commit", "-m",
     "女优库yk155上架(8k快照1339增量:新增作品27、8k影库线路483,只合8k;"
-    "作品735036女优42634播放链接1021649,index与actress-remote分片同批)")
+    "作品735138女优42634播放链接1022915,index与actress-remote分片同批)")
 for i in range(10):
     r = subprocess.run(["git", "push", "origin", "HEAD:main"])
     if r.returncode == 0:
