@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4336,6 +4336,22 @@
    "stations": 1,
    "updatedAt": "2026-12-26",
    "category": "音乐"
+  },
+  {
+   "pluginId": "com.fanren.plugin.vpm.actress",
+   "name": "🔞演员库",
+   "version": "1.0.0",
+   "url": "packages/actress-v1.0.0.vpm",
+   "format": "vpm",
+   "sha256": "eea0f9a27082064d9b57c7bcc6b84ac4789851f6d5438f76953625d8e80322f4",
+   "size": 75768,
+   "stations": 0,
+   "updatedAt": "2026-12-31",
+   "category": "模块",
+   "adult": true,
+   "minShellVersion": 202612154,
+   "minHotpatch": 113,
+   "desc": "演员库原生dex插件：作品流/女优名单/详情/标签分类/搜索/榜单+2026榜/导入数据库（在线通用链+手动）/挂载库/收藏历史/补全补链。需鸿蒙视界补丁113以上宿主。数据库约148MB不打进插件包，在线导入与鸿蒙视界通用同一条链；卸载默认保留数据库、挂载、收藏与历史。"
   },
   {
    "pluginId": "com.fanren.plugin.py.5jd",
