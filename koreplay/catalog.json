@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Koreplay 扩展市场（fanren）",
-  "description": "Koreplay VPM 模块目录，与 JLPlay 主源合并列出。演员库数据库走 fanren index.json 通用链，不在此重复开包。",
+  "description": "Koreplay 扩展市场（fanren 第二源，置顶合并）：🔞演员库 VPM 模块与同源自建 koreplugin（与本本体同签名 v1.0.45，官方封印包与本本体不配套勿装）。演员库数据库走 fanren index.json 通用链，不在此重复开包。",
   "updatedAt": "2026-12-31",
   "mirrors": [],
   "entries": [
@@ -21,6 +21,206 @@
           "minSdk": 26,
           "publishedAt": "2026-12-31",
           "notes": "Koreplay 宿主版：底栏最后页签、本地数据库导入/收藏/历史、openMedia 多线路播放。"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "听书",
+      "kind": "plugin",
+      "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/audio-arm64-v8a.koreplugin",
+          "size": 194768,
+          "sha256": "fbb0c00b072c156abe4dd781ffd839bb3d162e25162199312ac5fbb23d3b105c",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "comic",
+      "name": "漫画",
+      "kind": "plugin",
+      "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/comic-arm64-v8a.koreplugin",
+          "size": 217623,
+          "sha256": "55b8dcf32ab8620f9aed32a85687fefb3de1c2064cf79c6f139c388f482efb96",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "name": "计算器 Demo",
+      "kind": "plugin",
+      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/demo-arm64-v8a.koreplugin",
+          "size": 66691,
+          "sha256": "514f0f1038fb7eb7a85b1f2a5beb8132a849e542ee2cbbc5d842f2a7238b1086",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "ijk",
+      "name": "IJK 播放器",
+      "kind": "plugin",
+      "description": "IJK 播放引擎，同源自建包，与本本体同签名。（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/ijk-arm64-v8a.koreplugin",
+          "size": 6253120,
+          "sha256": "9aa79b6212e09cc67b9388f782aa0bb098401deb313452176e22493e8d61b891",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "node",
+      "name": "Node.js 运行时",
+      "kind": "plugin",
+      "description": "Node.js 接口与项目运行支持，同源自建包，与本本体同签名。（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/node-arm64-v8a.koreplugin",
+          "size": 37245499,
+          "sha256": "6bf82c3d3bb7be3cbb2baaf0f9c6f9f4cea58bb6b67797a81ebc6625622ff78d",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "nodeprojects",
+      "name": "Node.js 项目管理器",
+      "kind": "plugin",
+      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/nodeprojects-arm64-v8a.koreplugin",
+          "size": 227909,
+          "sha256": "a7433fbf8fa2ffb0a01c9aa93e7873492d498e7ae21d789e3a27bc75f55b0b92",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "name": "小说",
+      "kind": "plugin",
+      "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/novel-arm64-v8a.koreplugin",
+          "size": 253952,
+          "sha256": "319fde54bac7bd43088c08cbba298d1bc873f8d36849c1581d5729eaea85dc80",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "ssh",
+      "name": "SSH 管理",
+      "kind": "plugin",
+      "description": "管理多台 SSH 主机、使用交互终端、监控系统资源、浏览和传输文件、编辑代码及管理 Docker 容器。（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/ssh-arm64-v8a.koreplugin",
+          "size": 633437,
+          "sha256": "315d51086022b179276da8c8e49bcb5a8373e61038587892d022f058570cc1cb",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "webpages",
+      "name": "网页",
+      "kind": "plugin",
+      "description": "从底部导航浏览网页，支持媒体资源、搜索与播放。（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/webpages-arm64-v8a.koreplugin",
+          "size": 112730,
+          "sha256": "c8a7fe06580d50d5d1ff93cc89b5bdb0498239f81bd023db7c3759f19ecf561c",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
+        }
+      ]
+    },
+    {
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "plugin",
+      "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置（同源自建 v1.0.45，官方包与本本体不配套勿装）",
+      "versions": [
+        {
+          "version": "1.0.45",
+          "abi": "arm64-v8a",
+          "url": "packages/zhuiju-arm64-v8a.koreplugin",
+          "size": 659903,
+          "sha256": "8407c923d150f0d7c0aaf924700124d38dda003ce8e0da36a472be8ce34c3763",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-31",
+          "notes": "与 Koreplay 2026.12.32 同批自建、同签名；官方同名包只能装官方本体。"
         }
       ]
     }
