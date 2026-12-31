@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "name": "Koreplay 扩展市场（fanren）",
+  "description": "Koreplay VPM 模块目录，与 JLPlay 主源合并列出。演员库数据库走 fanren index.json 通用链，不在此重复开包。",
+  "updatedAt": "2026-12-31",
+  "mirrors": [],
+  "entries": [
+    {
+      "id": "actress",
+      "name": "🔞演员库",
+      "kind": "vpm",
+      "moduleId": "com.fanren.actress",
+      "description": "装上底栏最后一个位置出演员库页签，卸载连页签一起没、数据保留。作品流/女优名单/详情/标签分类/搜索/榜单+2026榜/导入数据库（在线通用链+手动）/挂载库/收藏历史/补全补链爬虫。数据库约148MB不打进插件包。",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "abi": "any",
+          "url": "../packages/actress-v1.1.0.vpm",
+          "size": 85289,
+          "sha256": "13b913ccbc73a51213f019404be3ef116eb60e57e3e72bc27600408c92a7084a",
+          "minSdk": 26,
+          "publishedAt": "2026-12-31",
+          "notes": "Koreplay 宿主版：底栏最后页签、本地数据库导入/收藏/历史、openMedia 多线路播放。"
+        }
+      ]
+    }
+  ]
+}
