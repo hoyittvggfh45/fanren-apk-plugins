@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Koreplay 扩展市场（fanren）",
   "description": "Koreplay 扩展市场（fanren 第二源，置顶合并）：🔞演员库 VPM 模块与同源自建 koreplugin（与本本体同签名 v1.0.45，官方封印包与本本体不配套勿装）。演员库数据库走 fanren index.json 通用链，不在此重复开包。",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "mirrors": [],
   "entries": [
     {
@@ -10,17 +10,17 @@
       "name": "🔞演员库",
       "kind": "vpm",
       "moduleId": "com.fanren.actress",
-      "description": "装上底栏最后一个位置出演员库页签，卸载连页签一起没、数据保留。作品流/女优名单/详情/标签分类/搜索/榜单+2026榜/导入数据库（在线通用链+手动）/挂载库/收藏历史/补全补链爬虫。数据库约148MB不打进插件包。",
+      "description": "装上底栏设置正前方出演员库页签，卸载连页签一起没、数据保留。作品流/女优名单/详情/标签分类/搜索/榜单+2026榜/导入数据库（在线通用链+手动）/挂载库/收藏历史/补全补链爬虫。数据库约148MB不打进插件包。",
       "versions": [
         {
-          "version": "1.1.1",
+          "version": "1.1.2",
           "abi": "any",
-          "url": "../packages/actress-v1.1.1.vpm",
-          "size": 86895,
-          "sha256": "bd072d46bac9a1ef4c1b221e8a8a6bb47987025168ba07f6cd7421bbc823cf9f",
+          "url": "../packages/actress-v1.1.2.vpm",
+          "size": 86817,
+          "sha256": "cd060cf98d7ae608320e047b5fc8198aaf2440c222711cd788f25c585aef7f45",
           "minSdk": 26,
-          "publishedAt": "2026-12-31",
-          "notes": "作品详情海报墙大播放键主入口、点海报真播第一条线路失败自动换线（须宿主 2026.12.33 播放链修复）；播放异常明示中文原因；女优头像播放徽标进其作品。"
+          "publishedAt": "2027-01-01",
+          "notes": "海报中央大播放键+多线路真播换线（须宿主 2026.12.33 配套）；作品详情播放线路隐藏原始链接、只显来源名，磁力点按复制。"
         }
       ]
     },
