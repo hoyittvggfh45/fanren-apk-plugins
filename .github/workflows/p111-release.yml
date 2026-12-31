@@ -1,0 +1,16 @@
+name: p111-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p111/part* > bundle.zip
+          echo "89d19c00edc9282ce9965d6c97c702e84fcdc56d6aeec0e64750aa1876064481  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-111" bundle.zip --clobber
