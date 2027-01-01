@@ -1,18 +1,19 @@
 {
  "flavor": "auth",
- "baseVersionCode": 202612156,
- "baseVersion": "2026.12.156",
+ "baseVersionCode": 202701001,
+ "baseVersion": "2027.1.1",
  "patch": 1,
- "minBaseVersionCode": 202612156,
- "maxBaseVersionCode": 202612156,
- "targetVersion": "2026.12.156",
- "targetVersionCode": 202612156,
+ "minBaseVersionCode": 202701001,
+ "maxBaseVersionCode": 202701001,
+ "targetVersion": "2027.1.1",
+ "targetVersionCode": 202701001,
  "perBase": {
   "202612151": 123,
   "202612152": 123,
   "202612153": 123,
   "202612154": 123,
-  "202612156": 1
+  "202612156": 1,
+  "202701001": 1
  },
- "notes": "156补丁1:导航模块钮彩色立体图标恢复(多聚短剧/红果短剧橙色场记板);播放链接到期显示(详情页信息卡时效行);删除过期播放链接(详情页点删+库管理页全库清理,只删已过期,无时效线路保留)。新签名钥匙首补丁,仅156基线可吃,151-154请升156整包恢复热更新。本包带libapp加防跳包强制件dex/ktv.vpm/drengine.vpm/pan.jar/墨澜音源(明文bundle)。"
+ "notes": "2027.1.1补丁1:直播源夜色聚合/青橙/半糖置顶;直播无声修复(首次进页并发建播抢音频焦点,起播前等旧播放器释放+无声自检选轨恢复音量无音轨换线);内置站点全量实测614站,MissAV补现行域名。"
 }

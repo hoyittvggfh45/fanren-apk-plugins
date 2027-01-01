@@ -4732,6 +4732,60 @@
    ],
    "notes": "156补丁1:导航模块钮彩色立体图标恢复(多聚短剧/红果短剧橙色场记板);播放链接到期显示(详情页信息卡时效行);删除过期播放链接(详情页点删+库管理页全库清理,只删已过期,无时效线路保留)。新签名钥匙首补丁,仅156基线可吃,151-154请升156整包恢复热更新。本包带libapp加防跳包强制件dex/ktv.vpm/drengine.vpm/pan.jar/墨澜音源(明文bundle)。",
    "sig": "eW8jCFYRdqosCWWmSJrStUGdINgk7OUIePATiYdT-imPhyP7qmKHYG6YBqUoLR0lBGg6qQBH_boyX-hXbVyIvg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
+   "patch": 1,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-1/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-1/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-1/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-1/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "6c47cc10b84b0ecb27bc8b3a69cea699cee079ca1028c1f36c733affaad95689",
+   "size": 22572094,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "86f963194e716741791882b1c22b7ab699306d65f68b1dcf49a8198259a700b6",
+     "size": 31327192
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁1:直播源夜色聚合/青橙/半糖置顶;直播无声修复(首次进页并发建播抢音频焦点,起播前等旧播放器释放+无声自检选轨恢复音量无音轨换线);内置站点全量实测614站,MissAV补现行域名。",
+   "sig": "9sHUFtiS8-wGpy8nGDNrdhd46MKQkt9ozcvOO-7bDbxLAowMcLgsyu6GeCy4PHqwRwZn8n8kLtue-F7TeuZ5sg"
   }
  ]
 }
