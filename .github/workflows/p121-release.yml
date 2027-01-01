@@ -1,0 +1,16 @@
+name: p121-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat tmp-p121/part* > bundle.zip
+          echo "857bc933801686e511088da9b89c3002c2ac37f67db74bc50110248ea8f42d81  bundle.zip" | sha256sum -c -
+          gh release upload "hotpatch-auth-202612151-122" bundle.zip --clobber
