@@ -1,6 +1,6 @@
 {
   "name": "凡人APK站点插件仓库",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "minShellVersion": 20261296,
   "plugins": [
     {
@@ -4847,6 +4847,19 @@
       "category": "影视",
       "adult": true,
       "updatedAt": "2027-01-01"
+    },
+    {
+      "pluginId": "com.fanren.plugin.py.ptt6",
+      "name": "🔞PTT6影视",
+      "version": "1.0.0",
+      "url": "packages/ptt6.exe",
+      "format": "fxp1",
+      "sha256": "49632d6ad9de8d351865be58c5c8168d72cc5d89eb77b13c9426d19e28e44d60",
+      "size": 13091,
+      "stations": 1,
+      "category": "影视",
+      "adult": true,
+      "updatedAt": "2027-01-02"
     }
   ],
   "cores": [
