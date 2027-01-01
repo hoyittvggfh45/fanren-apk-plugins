@@ -1,6 +1,6 @@
 {
   "name": "凡人APK站点插件仓库",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "minShellVersion": 20261296,
   "plugins": [
     {
@@ -4834,6 +4834,19 @@
       "category": "影视",
       "adult": true,
       "updatedAt": "2026-12-31"
+    },
+    {
+      "pluginId": "com.fanren.plugin.idj.baoyu",
+      "name": "🔞鲍鱼tv",
+      "version": "2.0.1",
+      "url": "packages/idj/baoyu.idjplugin",
+      "format": "idj",
+      "sha256": "a8f92787b2012346e46f8da199ece96b56c804d80407b449c6139fe67fa912ba",
+      "size": 54018,
+      "stations": 1,
+      "category": "影视",
+      "adult": true,
+      "updatedAt": "2027-01-01"
     }
   ],
   "cores": [
