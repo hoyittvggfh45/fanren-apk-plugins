@@ -4462,6 +4462,60 @@
       "size": 21082223,
       "notes": "151-154补丁119合并包（只带变了的件加防跳包强制件）：修复昨天新增idj插件提示版本太低无法安装，定根补丁118分支基底跳过117的idj宿主规格升1.6.50两笔致包内规格回退1.5.2，119补回idj宿主三文件规格1.6.50，minAppVersion1.6与1.6.50插件可装。含此前全部修复含底栏模块钮隐藏。本包带libapp加墨澜音源资产加dr引擎更新包加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
       "sig": "P_wnQ3YwFs40fR7TxjNIudGaumYwBckU-pCiCHSxPUVihZNj7OcJqmL1As9clHxUXi1wzMtylHgcTVllHtP2mg"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612151,
+      "baseVersion": "2026.12.151",
+      "patch": 120,
+      "minBaseVersionCode": 202612151,
+      "maxBaseVersionCode": 202612154,
+      "targetVersion": "2026.12.154",
+      "targetVersionCode": 202612154,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-120/bundle.zip",
+      "mirrors": [
+        "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-120/bundle.zip",
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-120/bundle.zip",
+        "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-120/bundle.zip"
+      ],
+      "kind": "bundle",
+      "files": [
+        {
+          "path": "libapp.so",
+          "sha256": "5341b1ad0f9182b7419a3653c128bb5e201301bf376d17e2cd1632fd0732deb1",
+          "size": 31196120
+        },
+        {
+          "path": "dex/classes.dex",
+          "sha256": "80018f86706f3e30d90fb8a0a0728a1be6e7cb9f693d05652561a3ca4efe69b4",
+          "size": 4411828
+        },
+        {
+          "path": "assets/modules/ktv.vpm",
+          "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+          "size": 181069
+        },
+        {
+          "path": "assets/modules/drengine.vpm",
+          "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+          "size": 1212254
+        },
+        {
+          "path": "assets/jars/pan.jar",
+          "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+          "size": 6775388
+        },
+        {
+          "path": "assets/music/lx_molan_v2.5.0.js",
+          "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+          "size": 553482
+        }
+      ],
+      "sha256": "3d9732099b1b745b989153e0d4ada67159e412cd8c356bb2249af8cf66d0ca3a",
+      "size": 22534261,
+      "notes": "151-154补丁120合并包（只带变了的件加防跳包强制件）：修复引擎vpm模块打开失败Intrinsics解析不到，补丁dex带Kotlin/协程/okhttp/okio/gson通用运行时，所有vpm通用。含此前全部修复含idj规格1.6.50与底栏模块钮隐藏。本包带libapp加墨澜音源资产加dr引擎更新包加防跳包强制件dex/ktv.vpm/pan.jar，未变native核心落盘继承（明文bundle，151-154同吃，热更新链接不变）。",
+      "sig": "vIJ_6n49zMmpCrf_lS12cGkCGzbadVdrSp6I1Hk3iKPTZRbVYpaW3PzX87pPQwISgdSVseeBW6G6j6N5IydCmQ"
     }
   ]
 }
