@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Koreplay 扩展市场（fanren）",
-  "description": "Koreplay 扩展市场（fanren 第二源，置顶合并）：🔞演员库 VPM 模块与同源自建 koreplugin（与本本体同签名 v1.0.45，官方封印包与本本体不配套勿装）。演员库数据库走 fanren index.json 通用链，不在此重复开包。",
+  "description": "Koreplay 扩展市场（fanren 第二源，置顶合并）：🔞演员库 VPM 模块、核心四件（🔞短剧/小说/漫画/听书）、客运站四引擎（小果/i短剧/HGhubX/DB，minSdk 33）与同源自建 koreplugin（与本本体同签名 v1.0.45，官方封印包与本本体不配套勿装）。须宿主2027.01.04。演员库数据库走 fanren index.json 通用链，不在此重复开包。",
   "updatedAt": "2027-01-01",
   "mirrors": [],
   "entries": [
@@ -13,14 +13,166 @@
       "description": "装上底栏设置正前方出演员库页签，卸载连页签一起没、数据保留。作品流/女优名单/详情/标签分类/搜索/榜单+2026榜/导入数据库（在线通用链+手动）/挂载库/收藏历史/补全补链爬虫。数据库约148MB不打进插件包。",
       "versions": [
         {
-          "version": "1.1.5",
+          "version": "1.1.6",
           "abi": "any",
-          "url": "../packages/actress-v1.1.5.vpm",
-          "size": 88403,
-          "sha256": "c3b1031d558d9bf53909c20880a1f737c6b93b9235b1ebe6dbfdbba9f10a5409",
+          "url": "../packages/actress-v1.1.6.vpm",
+          "size": 95980,
+          "sha256": "b4ded80b331d665665a1ba85c8f97b1d977386e01f9a6481e29d8b175c678c53",
           "minSdk": 26,
           "publishedAt": "2027-01-01",
-          "notes": "修MissAV线路播放失败：库内线路按来源补Referer/UA（surrit防盗链），须宿主2027.01.03配套；线路隐藏原始链接只显来源名。"
+          "notes": "演员库详情页与鸿蒙视界播放详情页对齐：海报墙固定播放区进详情自动页内播、演员照片卡/相关分类/信息卡/剧照全部页/线路来源行高亮/简介展开/相关推荐/收藏作品；线路按来源排序带Referer/UA失败自动换线、全失败自动补链（须宿主2027.01.04）。MissAV单条本机出口被CF挡未证真播，真机未验。"
+        }
+      ]
+    },
+    {
+      "id": "core-drama",
+      "name": "🔞短剧",
+      "kind": "vpm",
+      "moduleId": "com.fanren.core.drama",
+      "description": "核心四件之一：短剧分类/搜索/详情页内播/刷剧/书架，须宿主 2027.01.04 页内播放契约；数据源蓝果短剧。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "any",
+          "url": "../packages/core-drama-v1.0.0.vpm",
+          "size": 59419,
+          "sha256": "5ff4c0f3d36ae9d8cb870829adf81198a2d6faf74b3187d87a469d15f9c55bf0",
+          "minSdk": 26,
+          "publishedAt": "2027-01-01",
+          "notes": "核心四件之一：短剧分类/搜索/详情页内播/刷剧/书架，须宿主 2027.01.04 页内播放契约；数据源蓝果短剧。番茄原生签名链未移植、数据源为站点源，真机未验。"
+        }
+      ]
+    },
+    {
+      "id": "core-novel",
+      "name": "小说",
+      "kind": "vpm",
+      "moduleId": "com.fanren.core.novel",
+      "description": "核心四件之一：小说分类/搜索/阅读器正文/听小说男女声/书架；数据源 aabook。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "any",
+          "url": "../packages/core-novel-v1.0.0.vpm",
+          "size": 58838,
+          "sha256": "c9a2534e4f946151f1c771fca5fe47423a2355d9a93151f0d8408784356938dc",
+          "minSdk": 26,
+          "publishedAt": "2027-01-01",
+          "notes": "核心四件之一：小说分类/搜索/阅读器正文/听小说男女声/书架；数据源 aabook。须宿主2027.01.04。番茄原生签名链未移植、数据源为站点源，真机未验。"
+        }
+      ]
+    },
+    {
+      "id": "core-comic",
+      "name": "漫画",
+      "kind": "vpm",
+      "moduleId": "com.fanren.core.comic",
+      "description": "核心四件之一：漫画分类/搜索/阅读器正文图/书架；数据源拷贝漫画。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "any",
+          "url": "../packages/core-comic-v1.0.0.vpm",
+          "size": 59775,
+          "sha256": "28b32586bd20c31ae307a0ca4b7649b56503331bce53f2bb4aa566675ca74e3e",
+          "minSdk": 26,
+          "publishedAt": "2027-01-01",
+          "notes": "核心四件之一：漫画分类/搜索/阅读器正文图/书架；数据源拷贝漫画。须宿主2027.01.04。番茄原生签名链未移植、数据源为站点源，真机未验。"
+        }
+      ]
+    },
+    {
+      "id": "core-audio",
+      "name": "听书",
+      "kind": "vpm",
+      "moduleId": "com.fanren.core.audio",
+      "description": "核心四件之一：听书分类/章节/播放器真出声/跳片头片尾/书架；数据源喜马拉雅。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "any",
+          "url": "../packages/core-audio-v1.0.0.vpm",
+          "size": 59388,
+          "sha256": "ff8d84762c17ea50c0c60134fe57e1aac2b9bf8adbcc598f2779311467ac38cb",
+          "minSdk": 26,
+          "publishedAt": "2027-01-01",
+          "notes": "核心四件之一：听书分类/章节/播放器真出声/跳片头片尾/书架；数据源喜马拉雅。须宿主2027.01.04。番茄原生签名链未移植、数据源为站点源，真机未验。"
+        }
+      ]
+    },
+    {
+      "id": "keyun-guo",
+      "name": "小果引擎",
+      "kind": "vpm",
+      "moduleId": "com.keyun.engine.guo",
+      "description": "小果影视模块兼容引擎：红果/野果/笔盒等小果模块分类、详情、取播与封面解密，导入小果模块包自动登记站源，模块区有说明页。",
+      "versions": [
+        {
+          "version": "0.1.40",
+          "abi": "arm64-v8a",
+          "url": "../packages/com.keyun.engine.guo-v0.1.40-koreplay.vpm",
+          "size": 1479872,
+          "sha256": "7deaf5eb8094cf06339c8b2db969eb42901e5b3d3d3fd4b75d5066b161f7c0f9",
+          "minSdk": 33,
+          "publishedAt": "2027-01-01",
+          "notes": "须宿主2027.01.04（语言认领 guo/iduanju/hghubx/hpp、okhttp 模块优先、包文件导入登记）；minSdk 33，旧系统装不上。适配包已重签，曾侧载原包的须先卸载原包再装。真机未验。"
+        }
+      ]
+    },
+    {
+      "id": "keyun-iduanju",
+      "name": "i短剧引擎",
+      "kind": "vpm",
+      "moduleId": "com.keyun.engine.iduanju",
+      "description": "i短剧引擎：iDuanJu 插件包（com.iduanju.*）分类、详情、选集与取播，含 CENC 解密链，导入插件包自动登记站源。",
+      "versions": [
+        {
+          "version": "0.1.40",
+          "abi": "arm64-v8a",
+          "url": "../packages/com.keyun.engine.iduanju-v0.1.40-koreplay.vpm",
+          "size": 1765741,
+          "sha256": "1d53f11f92f80cc7937c8ed0e637a49c4e97622baeb544191dbf2cc71cc12b49",
+          "minSdk": 33,
+          "publishedAt": "2027-01-01",
+          "notes": "须宿主2027.01.04（语言认领 guo/iduanju/hghubx/hpp、okhttp 模块优先、包文件导入登记）；minSdk 33，旧系统装不上。适配包已重签，曾侧载原包的须先卸载原包再装。真机未验。 只认 com.iduanju.*，与 HGhubX 引擎分工不双登记。"
+        }
+      ]
+    },
+    {
+      "id": "keyun-hghubx",
+      "name": "HGhubX 引擎",
+      "kind": "vpm",
+      "moduleId": "com.keyun.engine.hghubx",
+      "description": "HGhubX 引擎：商店包 v1 与 HPP 1.0 单文件插件，导入 .hpp、商店包 JSON 或分享口令自动登记站源，分类、详情、选集与取播走本引擎。",
+      "versions": [
+        {
+          "version": "0.1.40",
+          "abi": "arm64-v8a",
+          "url": "../packages/com.keyun.engine.hghubx-v0.1.40-koreplay.vpm",
+          "size": 1765598,
+          "sha256": "124f45e1dfc326706b3b395ba24b1ee4105a55e0b4d7108d8585e45a17347cbc",
+          "minSdk": 33,
+          "publishedAt": "2027-01-01",
+          "notes": "须宿主2027.01.04（语言认领 guo/iduanju/hghubx/hpp、okhttp 模块优先、包文件导入登记）；minSdk 33，旧系统装不上。适配包已重签，曾侧载原包的须先卸载原包再装。真机未验。 拒绝 com.iduanju.* 包，与 i短剧引擎分工不双登记。"
+        }
+      ]
+    },
+    {
+      "id": "keyun-db",
+      "name": "DB 数据源",
+      "kind": "vpm",
+      "moduleId": "com.keyun.db",
+      "description": "DB 数据源：导入 .db/zip，每库一源，分类、搜索、海报墙、详情选集，宿主内核播放，模块区打开使用。",
+      "versions": [
+        {
+          "version": "0.1.39",
+          "abi": "any",
+          "url": "../packages/com.keyun.db-v0.1.39.vpm",
+          "size": 1017418,
+          "sha256": "8997c3378b7285d45f55f23afb4a84521e2791e135fb06fd5bd5b41ed1de726f",
+          "minSdk": 33,
+          "publishedAt": "2027-01-01",
+          "notes": "原包上架保留原签名；minSdk 33，旧系统装不上。真机导入与播放未验。"
         }
       ]
     },
