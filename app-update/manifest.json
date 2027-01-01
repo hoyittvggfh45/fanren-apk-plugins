@@ -3,17 +3,17 @@
   "releases": [
     {
       "flavor": "auth",
-      "version": "2026.12.148",
-      "versionCode": 202612148,
-      "tag": "v2026.12.148",
-      "name": "鸿蒙视界 2026.12.148",
-      "notes": "148:Hope插件适配/直播内置29源/点播站源常在;补丁1删音乐MissAV首页广告本地优先;补丁2全维度核查修复",
-      "apkName": "hmfq-v2026.12.148-arm64.apk",
-      "apkSize": 90010913,
-      "apkSha256": "a5b30b8ed473b489119c0b1f3bd162f5d04453f0e6e563871305f34f809d2586",
-      "publishedAt": "2026-12-17T10:25:51Z",
-      "apkUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/download/v2026.12.148/hmfq-v2026.12.148-arm64.apk",
-      "htmlUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/tag/v2026.12.148"
+      "version": "2026.12.156",
+      "versionCode": 202612156,
+      "tag": "v2026.12.156",
+      "name": "鸿蒙视界 2026.12.156",
+      "notes": "156:网盘多媒体刮削修复/热更新换新签名钥匙(旧版须升156整包恢复热更新)/苹果版同挂发布;补丁1导航模块钮彩色图标+播放链接到期显示+删除过期链接",
+      "apkName": "hmfq-v2026.12.156-arm64.apk",
+      "apkSize": 100997039,
+      "apkSha256": "adf91345d0fc95647fdfef57b20a23fe6bca68bd8e85a23faa296fcd7e40d266",
+      "publishedAt": "2027-01-01T11:20:12Z",
+      "apkUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/download/v2026.12.156/hmfq-v2026.12.156-arm64.apk",
+      "htmlUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/tag/v2026.12.156"
     }
   ]
 }
