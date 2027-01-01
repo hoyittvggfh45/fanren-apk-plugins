@@ -4860,6 +4860,19 @@
       "category": "影视",
       "adult": true,
       "updatedAt": "2027-01-02"
+    },
+    {
+      "pluginId": "com.fanren.plugin.hiker.quzuanba",
+      "name": "🔞撸撸番剧视频",
+      "version": "1.0.0",
+      "url": "packages/quzuanba_hiker.exe",
+      "format": "fxp1",
+      "sha256": "6d93f1a752b5909a0e87a81ea72c98d765ae57b51410dd5300d06412f2290903",
+      "size": 3215,
+      "stations": 0,
+      "category": "hiker",
+      "adult": true,
+      "updatedAt": "2027-01-02"
     }
   ],
   "cores": [
