@@ -4894,6 +4894,60 @@
    ],
    "notes": "2027.1.1补丁2:91三级起播现换签名链(演员库详情页/选集页+现有源);演员头像封面兜底(bcwni死图床判失效,无头像取作品封面);在线数据库导入失败真写日志。",
    "sig": "vCwqi3YS9CigKIyIhEETg7xIec6RuwMLCQP7Y-lpFjNwGkV9SD5x-D412bHttYsusYJT_UDWV0ViQCTCEF9N0A"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
+   "patch": 3,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-3/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-3/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-3/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-3/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "28cf3cac007bb6c8fac17e793964de2911bf48d98ed29c97e00bba32b76a2dd5",
+   "size": 22580030,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "842c5702cd6624ce2e9328b2eaba4df2cf1b5c7281a442ba8a4e880cb5a3d31a",
+     "size": 31327192
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁3:黄果短剧+591AV起播自动换链(详情页/选集页现换签名链);页面线路播放中签名过期自动同线换链带进度续播(91三级/黄果/591AV,内嵌+全屏);含补丁2全部内容。",
+   "sig": "xU3Lm3ez3eV-rUyRUVkTtn3BAdKjNkvXfdFn6unz-2Pu5KzZMqNdSow-me5HrjukmfNKyaWk7YmciSNReF7owg"
   }
  ]
 }
