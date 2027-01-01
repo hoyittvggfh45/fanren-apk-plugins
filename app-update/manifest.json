@@ -3,17 +3,17 @@
   "releases": [
     {
       "flavor": "auth",
-      "version": "2026.12.156",
-      "versionCode": 202612156,
-      "tag": "v2026.12.156",
-      "name": "鸿蒙视界 2026.12.156",
-      "notes": "156:网盘多媒体刮削修复/热更新换新签名钥匙(旧版须升156整包恢复热更新)/苹果版同挂发布;补丁1导航模块钮彩色图标+播放链接到期显示+删除过期链接",
-      "apkName": "hmfq-v2026.12.156-arm64.apk",
-      "apkSize": 100997039,
-      "apkSha256": "adf91345d0fc95647fdfef57b20a23fe6bca68bd8e85a23faa296fcd7e40d266",
-      "publishedAt": "2027-01-01T11:20:12Z",
-      "apkUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/download/v2026.12.156/hmfq-v2026.12.156-arm64.apk",
-      "htmlUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/tag/v2026.12.156"
+      "version": "2027.1.1",
+      "versionCode": 202701001,
+      "tag": "v2027.1.1",
+      "name": "鸿蒙视界 2027.1.1",
+      "notes": "2027.1.1:独立包名,可与稳定版共存;换新签名证书,旧版不能直接覆盖,先备份再卸载旧版重装,已装闪退包的可直接覆盖装新包;含闪退修复+夜色聚合;苹果包同挂发布",
+      "apkName": "hmfq-v2027.1.1-arm64.apk",
+      "apkSize": 110856482,
+      "apkSha256": "8c126362c114e729e39a29d59b22daf737d7f417d419584a5f60eb9efa7865c7",
+      "publishedAt": "2027-01-01T14:08:29Z",
+      "apkUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/download/v2027.1.1/hmfq-v2027.1.1-arm64.apk",
+      "htmlUrl": "https://github.com/hoyittvggfh45/wanyuan-tongguan/releases/tag/v2027.1.1"
     }
   ]
 }
