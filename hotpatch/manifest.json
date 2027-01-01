@@ -4840,6 +4840,60 @@
    ],
    "notes": "稳定版补丁1:直播源青橙/半糖置顶;直播无声修复(首次进页并发建播抢音频焦点,起播前等旧播放器释放+无声自检选轨恢复音量无音轨换线);内置站点全量实测614站,MissAV补现行域名;在线数据库导入校验失败写日志。",
    "sig": "0gYQ-uWEvJ9knaNGpmNd-yH5Jly-YfOnbilapDUkMB-GQPc72r1N7UnLu-gAPAbkuF6QmIxfPo04ScsIfr8kCQ"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
+   "patch": 2,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-2/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-2/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-2/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-2/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "fe3b822a6835bb718632925181af9b4066452cad6557ee7213b6ba5d2c9c6620",
+   "size": 22578441,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "474e095754a93e4822027ba555818000abfd8593191756e450930916bea5dea2",
+     "size": 31327192
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁2:91三级起播现换签名链(演员库详情页/选集页+现有源);演员头像封面兜底(bcwni死图床判失效,无头像取作品封面);在线数据库导入失败真写日志。",
+   "sig": "vCwqi3YS9CigKIyIhEETg7xIec6RuwMLCQP7Y-lpFjNwGkV9SD5x-D412bHttYsusYJT_UDWV0ViQCTCEF9N0A"
   }
  ]
 }
