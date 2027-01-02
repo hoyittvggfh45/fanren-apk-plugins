@@ -4912,6 +4912,19 @@
       "category": "影视",
       "adult": true,
       "updatedAt": "2027-01-02"
+    },
+    {
+      "pluginId": "com.fanren.plugin.py.rou123",
+      "name": "🔞肉视频123",
+      "version": "1.0.0",
+      "url": "packages/rou123.exe",
+      "format": "fxp1",
+      "sha256": "26494629c93f744c5b2fd75b6c36f19cb99a63e7e626118c20c217f6fb0518cd",
+      "size": 13596,
+      "stations": 1,
+      "category": "影视",
+      "adult": true,
+      "updatedAt": "2027-01-02"
     }
   ],
   "cores": [
