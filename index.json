@@ -4899,6 +4899,19 @@
       "category": "影视",
       "adult": true,
       "updatedAt": "2027-01-02"
+    },
+    {
+      "pluginId": "com.fanren.plugin.py.rou66",
+      "name": "🔞肉視頻66",
+      "version": "1.0.0",
+      "url": "packages/rou66.exe",
+      "format": "fxp1",
+      "sha256": "978c8230501f8777d8b44943be614901f5a691b37c91b1916e3127be09014f13",
+      "size": 16358,
+      "stations": 1,
+      "category": "影视",
+      "adult": true,
+      "updatedAt": "2027-01-02"
     }
   ],
   "cores": [
