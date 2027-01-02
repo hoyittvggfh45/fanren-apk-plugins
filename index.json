@@ -4925,6 +4925,19 @@
       "category": "影视",
       "adult": true,
       "updatedAt": "2027-01-02"
+    },
+    {
+      "pluginId": "com.fanren.plugin.py.av591",
+      "name": "🔞591AV精选亚洲素人",
+      "version": "1.0.0",
+      "url": "packages/591av.exe",
+      "format": "fxp1",
+      "sha256": "4fae0cc227690bb1b50b72932963610a6fd7f977bcd41afdfbe30d6562f59a14",
+      "size": 12254,
+      "stations": 1,
+      "category": "影视",
+      "adult": true,
+      "updatedAt": "2027-01-02"
     }
   ],
   "cores": [
