@@ -5331,25 +5331,25 @@
    "flavor": "auth",
    "baseVersionCode": 202701001,
    "baseVersion": "2027.1.1",
-   "patch": 11,
+   "patch": 12,
    "minBaseVersionCode": 202701001,
    "maxBaseVersionCode": 202701001,
    "targetVersion": "2027.1.1",
    "targetVersionCode": 202701001,
    "flutter": "3.50.0",
-   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-12/bundle.zip",
    "mirrors": [
-    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip",
-    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip",
-    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip"
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-12/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-12/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-12/bundle.zip"
    ],
    "kind": "bundle",
-   "sha256": "832bd11ad20a8b5386e2818d447feb1065f9ba05f39b8a84fd8f55b6aa7148a7",
-   "size": 22604027,
+   "sha256": "bfb8a35c82c820b456d00f168907516f1aa25c40cc5ead0d60b173730e02a559",
+   "size": 22604190,
    "files": [
     {
      "path": "libapp.so",
-     "sha256": "1045083ddb687bbb914b3ba9a1ab9612e46ee97b9e0a912a4663ef42a8d1e34c",
+     "sha256": "f9a73e23e5c72a52f164bc3447202969a960ba91fc056707112869a140a55990",
      "size": 31327192
     },
     {
@@ -5378,8 +5378,8 @@
      "size": 4413444
     }
    ],
-   "notes": "2027.1.1补丁11:素人女友全0部修复(gossip系列脏名云端蜜战/云雨娇啼/孕馨阁等不当演员,汇总/名单/胶囊/计数同排;素人女友只留素人桶+有可播作品真人,无播放链接316人剔除,作品数与详情同有链口径,汇总签名v7强制重建);含补丁10全部。",
-   "sig": "WcFDEtuMx5CrRYQfyGj9mbG4SOriWNP6Wd48bv-juRTSkuC-G71xvSb-6t0U-jraOfvjqV-RLttZzVU_jpSX_Q"
+   "notes": "2027.1.1补丁12:磁力dn方括号编码(dn=[javlist.me]裸方括号不合URI规范致网盘云下载解析失败0B,复制/分享/115与PikPak离线提交统一encodeURIComponent dn,其余参数保留,批量提取不截断);含补丁11全部。",
+   "sig": "5UakapLOUqdwCFApvFNNEVBYGxZlQbdgUUsE0QlO9VfBM1ghdBgxbe8qLNCqyE9C4fLxuD5A0H2VaHO3l5DgbA"
   }
  ]
 }
