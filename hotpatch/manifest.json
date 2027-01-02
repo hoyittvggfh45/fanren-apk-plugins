@@ -5272,6 +5272,60 @@
    ],
    "notes": "2027.1.1补丁9:演员分类胶囊没数据修复(素人女友/SWAG/of博主/AI明星/素人暂无人物、国籍模特只出1人:胶囊人数按名单口径、分类短页直查兜底、旧空名单缓存失效)+素人归入素人女友(普通名单不显示素人桶,只在素人女友/搜索/厂商筛出卡)+鉴权一号最多绑两槽客户端上报;含补丁8全部。",
    "sig": "mheJUGBXGjQYIRMJNcu2j9kzoZ7VZFusHFiX14sSvjgZ6nUC6hZUfNywIl_X6oZodiQtVlQ9v-7Qa7YzHruLUw"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
+   "patch": 10,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-10/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-10/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-10/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-10/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "3929a401b54b148048a09a7ec1ace2122e682e544c37e0279711a58aac693c5e",
+   "size": 22599402,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "5f1346c2131f70883b277ffcf780d711460183fcc4ef763afdb7ff24738c0e58",
+     "size": 31327192
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁10:网盘刮削读演员库参照(番号/标题全等匹配库内作品,封面/女优/头像简介/分类/标签从数据库取,本地完整命中停链不打外部站,库里没有再走JavDB/TMDB等外部刮削;国产/影视链前置本地);含补丁9全部。",
+   "sig": "nD6SroeuLMJJbv472rFKSG3-QkIGuN58jHfv8831P07wBl1RQLWnp5zsWo34wHAjvl_oU-KnB78qQW2q4Kddew"
   }
  ]
 }
