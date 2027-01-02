@@ -5655,25 +5655,25 @@
    "flavor": "auth",
    "baseVersionCode": 202701001,
    "baseVersion": "2027.1.1",
-   "patch": 17,
+   "patch": 18,
    "minBaseVersionCode": 202701001,
    "maxBaseVersionCode": 202701001,
    "targetVersion": "2027.1.1",
    "targetVersionCode": 202701001,
    "flutter": "3.50.0",
-   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-18/bundle.zip",
    "mirrors": [
-    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
-    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
-    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip"
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-18/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-18/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-18/bundle.zip"
    ],
    "kind": "bundle",
-   "sha256": "97d02fac2430a8667d7f410e78b72e2b0a7b0c8ed9b5ab321cc7b9f689976b99",
-   "size": 22621364,
+   "sha256": "7cf41491eec84b8ad46ea6226cf30bb9137be104670b30b448993141faea093f",
+   "size": 22621634,
    "files": [
     {
      "path": "libapp.so",
-     "sha256": "38c62c44e99f009384fa1cc9223381619c0e237a6c01b12f724ef40550813e0f",
+     "sha256": "6bb640ce323b94940687f9151af8249da9d1f9d5f6c3cbaff471144683f5d63d",
      "size": 31392728
     },
     {
@@ -5702,8 +5702,8 @@
      "size": 4413444
     }
    ],
-   "notes": "2027.1.1补丁17:短剧成人合并混刷(全屏短剧档每2条混入1条成人卡一起竖滑,成人档保留分类筛选,滑近尾部续批);视频流落盘缓存(成人档/混入/站点分类第一次加载保存,下次打开直接出缓存不重新加载,过期后台刷新);含补丁16全部。",
-   "sig": "2nSm8XHarCpuO2JfwJZK7YmB26Q1FHEJpzZmatVjOCatx_VX2B83Ldebree0HivPL3Ph_4107AKwfA6zVkyiag"
+   "notes": "2027.1.1补丁18:播放失败修复(麻豆asian带Referer播完整版非10秒预览,本地死线探活跳过自动换线,页面线换链失败判死不转圈,预览片假完播自动换线);含补丁17全部。",
+   "sig": "ocJHQkcok4N6KSFSbVIDfYpmJZnxr444CFilscyu4TJrtANR448yIRHtJnFda5Zuzl6c_NjM9S434NRm0BXS-w"
   }
  ]
 }
