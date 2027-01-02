@@ -5434,6 +5434,60 @@
    ],
    "notes": "2027.1.1补丁12:磁力dn方括号编码(dn=[javlist.me]裸方括号不合URI规范致网盘云下载解析失败0B,复制/分享/115与PikPak离线提交统一encodeURIComponent dn,其余参数保留,批量提取不截断);含补丁11全部。",
    "sig": "5UakapLOUqdwCFApvFNNEVBYGxZlQbdgUUsE0QlO9VfBM1ghdBgxbe8qLNCqyE9C4fLxuD5A0H2VaHO3l5DgbA"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
+   "patch": 13,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-13/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-13/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-13/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-13/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "b5051ca8a0fa9affd1f676666f5a73a6d87dfd94beae061ba19ead9bc2261fcc",
+   "size": 22605988,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "6ea03ab21e56095ec9ec68f0d553e0cccb9f86a3fb32b6095d4602cf43444d96",
+     "size": 31327192
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁13:分类/详情秒开+加载误报修复+在线库加载/换库卡死修复(下载连接30秒空闲90秒超时换路断点续传,size=0合成条目认续传,真实进度阶段MB上屏;换库关主连接最多等10秒超时照样换库,建索引30秒放后台不挡激活,失败回退本地库可用);含补丁12全部。",
+   "sig": "y8VHtKTKSDmhJ8XD8v2XaNAfzseWC3KxDx66G2mPpx5UYvGVqJT7BgmX1Lm2qh0cDXs6CXuxqtDdaZ0s1GWr1w"
   }
  ]
 }
