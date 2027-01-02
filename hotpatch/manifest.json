@@ -5650,6 +5650,60 @@
    ],
    "notes": "2027.1.1补丁16:鉴权免签到(已绑定直接进界面不盖签到门不锁内置源,绑定在群校验照旧,自愿签到攒积分保留);含补丁15远程加载秒开全部。",
    "sig": "Su3Ma8QCbbs_SSswH-vqiGCBnlV9-M_c5WxHDDQhz5Vnci9-vpA0_BDYw_y1_nnpHld41rJ2FwobJZsBsmiLEg"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
+   "patch": 17,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "97d02fac2430a8667d7f410e78b72e2b0a7b0c8ed9b5ab321cc7b9f689976b99",
+   "size": 22621364,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "38c62c44e99f009384fa1cc9223381619c0e237a6c01b12f724ef40550813e0f",
+     "size": 31392728
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁17:短剧成人合并混刷(全屏短剧档每2条混入1条成人卡一起竖滑,成人档保留分类筛选,滑近尾部续批);视频流落盘缓存(成人档/混入/站点分类第一次加载保存,下次打开直接出缓存不重新加载,过期后台刷新);含补丁16全部。",
+   "sig": "2nSm8XHarCpuO2JfwJZK7YmB26Q1FHEJpzZmatVjOCatx_VX2B83Ldebree0HivPL3Ph_4107AKwfA6zVkyiag"
   }
  ]
 }
