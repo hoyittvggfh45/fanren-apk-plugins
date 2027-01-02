@@ -1277,6 +1277,45 @@
    "flavor": "auth",
    "baseVersionCode": 202612151,
    "baseVersion": "2026.12.151",
+   "patch": 43,
+   "minBaseVersionCode": 202612151,
+   "maxBaseVersionCode": 202612154,
+   "targetVersion": "2026.12.154",
+   "targetVersionCode": 202612154,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip"
+   ],
+   "kind": "bundle",
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "60e5e2e593e51f494e5fa4bd8bed41c9af493e24e0e7c336a894d95afbbdff9f",
+     "size": 28902360
+    },
+    {
+     "path": "exec/juduoxing",
+     "sha256": "d114cb1cb142fa74b7fd8b6aa887960f849ad33208dd10a5eb6f8566c4833629",
+     "size": 11993441
+    },
+    {
+     "path": "native/libfqapi_core.so",
+     "sha256": "845025a8f3bc7daad31a67843221b2d140d2c81a8ec2443ff4b9ea8ae7e9e52d",
+     "size": 8679712
+    }
+   ],
+   "sha256": "9350c41f058a31fae268fba9e6e037f948fc4a7298c373564e2f6620a4160c7c",
+   "size": 49575855,
+   "notes": "151-154合并补丁43（bundle补丁包）：点播暂无内容修复（父分类空阶梯兜底走子分类/首页、分类父级标记保留）；段评仍空白定根修复（comment/list整面110001回退ugc/comment_list取正文，native核心so随bundle下发）；DS三模块导航分区+宿主桥阅读播放（多聚短剧/聚多星进多媒体组、多聚阅听进阅读组，模块内小说漫画听书短剧走宿主原生阅读播放）；含补丁42 DS二进制插件运行时+聚多星exec、补丁41段评/短剧弹幕/听书章评、补丁40听书后台无缝自动下一集及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
+   "sig": "6VpWUEkpRVPNcRD-CIZ3lVob13zYrmRyUjepnZgExpdmiLBtUpMYbLi8umrbSb5db-_583n0GbPzPiLv67BTGQ"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202612151,
+   "baseVersion": "2026.12.151",
    "patch": 46,
    "minBaseVersionCode": 202612151,
    "maxBaseVersionCode": 202612153,
@@ -1316,45 +1355,6 @@
    "size": 49593129,
    "notes": "151-153补丁46（bundle补丁包）：dex原生热更新与原热更新合并（bundle新增dex/classes.dex纯Java入口com.hongmeng.hotpatch.Entry，151起基线DexClassLoader动态加载，承载高刷请求与刷新率推送、导航栏inset、书架多选/扫描文件夹pickBookFiles+pickBookFolder，通道与原生同名同口径后注册接管，软件更新页显原生dex热更新已生效自检行；Manifest新权限组件与已声明Service类本体仍须整包）；含补丁43点播暂无内容+段评正文修复+DS三模块导航宿主桥、补丁42 DS二进制插件运行时+聚多星exec、补丁41段评/短剧弹幕/听书章评、补丁40听书后台无缝自动下一集及此前全部修复（明文bundle补丁，151、152与153基线同吃，热更新链接不变）。",
    "sig": "JjKb5ypM9PrZFpShKRNnfWIRcD7BhUYPfi6OvZ81EVZ_V3FbMamQ3TOvbMywAKOqR5A7zl81ERHCfPsMGav2VA"
-  },
-  {
-   "flavor": "auth",
-   "baseVersionCode": 202612151,
-   "baseVersion": "2026.12.151",
-   "patch": 43,
-   "minBaseVersionCode": 202612151,
-   "maxBaseVersionCode": 202612154,
-   "targetVersion": "2026.12.154",
-   "targetVersionCode": 202612154,
-   "flutter": "3.50.0",
-   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip",
-   "mirrors": [
-    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip",
-    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip",
-    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612151-43/bundle.zip"
-   ],
-   "kind": "bundle",
-   "files": [
-    {
-     "path": "libapp.so",
-     "sha256": "60e5e2e593e51f494e5fa4bd8bed41c9af493e24e0e7c336a894d95afbbdff9f",
-     "size": 28902360
-    },
-    {
-     "path": "exec/juduoxing",
-     "sha256": "d114cb1cb142fa74b7fd8b6aa887960f849ad33208dd10a5eb6f8566c4833629",
-     "size": 11993441
-    },
-    {
-     "path": "native/libfqapi_core.so",
-     "sha256": "845025a8f3bc7daad31a67843221b2d140d2c81a8ec2443ff4b9ea8ae7e9e52d",
-     "size": 8679712
-    }
-   ],
-   "sha256": "9350c41f058a31fae268fba9e6e037f948fc4a7298c373564e2f6620a4160c7c",
-   "size": 49575855,
-   "notes": "151-154合并补丁43（bundle补丁包）：点播暂无内容修复（父分类空阶梯兜底走子分类/首页、分类父级标记保留）；段评仍空白定根修复（comment/list整面110001回退ugc/comment_list取正文，native核心so随bundle下发）；DS三模块导航分区+宿主桥阅读播放（多聚短剧/聚多星进多媒体组、多聚阅听进阅读组，模块内小说漫画听书短剧走宿主原生阅读播放）；含补丁42 DS二进制插件运行时+聚多星exec、补丁41段评/短剧弹幕/听书章评、补丁40听书后台无缝自动下一集及此前全部修复（明文bundle补丁，151、152、153与154基线同吃，热更新链接不变）。",
-   "sig": "6VpWUEkpRVPNcRD-CIZ3lVob13zYrmRyUjepnZgExpdmiLBtUpMYbLi8umrbSb5db-_583n0GbPzPiLv67BTGQ"
   },
   {
    "flavor": "auth",
@@ -4789,60 +4789,6 @@
   },
   {
    "flavor": "auth",
-   "baseVersionCode": 202701002,
-   "baseVersion": "2026.12.154",
-   "patch": 1,
-   "minBaseVersionCode": 202701002,
-   "maxBaseVersionCode": 202701002,
-   "targetVersion": "2026.12.154",
-   "targetVersionCode": 202701002,
-   "flutter": "3.50.0",
-   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip",
-   "mirrors": [
-    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip",
-    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip",
-    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip"
-   ],
-   "kind": "bundle",
-   "sha256": "3b01668b05c11c3b2bcec4ab1771cb16ecd54b8716a65e0677dca9009fcd448f",
-   "size": 22548033,
-   "files": [
-    {
-     "path": "libapp.so",
-     "sha256": "1463b410c85f813b86268187ffc6d2aaeed494dee93cefabefa0ab3c7febf91f",
-     "size": 31261656
-    },
-    {
-     "path": "assets/jars/pan.jar",
-     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
-     "size": 6775388
-    },
-    {
-     "path": "assets/modules/drengine.vpm",
-     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
-     "size": 1212254
-    },
-    {
-     "path": "assets/modules/ktv.vpm",
-     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
-     "size": 181069
-    },
-    {
-     "path": "assets/music/lx_molan_v2.5.0.js",
-     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
-     "size": 553482
-    },
-    {
-     "path": "dex/classes.dex",
-     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
-     "size": 4413444
-    }
-   ],
-   "notes": "稳定版补丁1:直播源青橙/半糖置顶;直播无声修复(首次进页并发建播抢音频焦点,起播前等旧播放器释放+无声自检选轨恢复音量无音轨换线);内置站点全量实测614站,MissAV补现行域名;在线数据库导入校验失败写日志。",
-   "sig": "0gYQ-uWEvJ9knaNGpmNd-yH5Jly-YfOnbilapDUkMB-GQPc72r1N7UnLu-gAPAbkuF6QmIxfPo04ScsIfr8kCQ"
-  },
-  {
-   "flavor": "auth",
    "baseVersionCode": 202701001,
    "baseVersion": "2027.1.1",
    "patch": 2,
@@ -5061,60 +5007,6 @@
    "flavor": "auth",
    "baseVersionCode": 202701001,
    "baseVersion": "2027.1.1",
-   "patch": 7,
-   "minBaseVersionCode": 202701001,
-   "maxBaseVersionCode": 202701001,
-   "targetVersion": "2027.1.1",
-   "targetVersionCode": 202701001,
-   "flutter": "3.50.0",
-   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
-   "mirrors": [
-    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
-    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
-    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip"
-   ],
-   "kind": "bundle",
-   "sha256": "ba0f22cba5083b291621ebfd3904035eace65dfe6252e5325b340183e7c426f5",
-   "size": 22590003,
-   "files": [
-    {
-     "path": "libapp.so",
-     "sha256": "fe8e1bbb11ebb98f277a2cee30cac5353a63c496b66dc9a4008ebee1942c9d15",
-     "size": 31327192
-    },
-    {
-     "path": "assets/jars/pan.jar",
-     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
-     "size": 6775388
-    },
-    {
-     "path": "assets/modules/drengine.vpm",
-     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
-     "size": 1212254
-    },
-    {
-     "path": "assets/modules/ktv.vpm",
-     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
-     "size": 181069
-    },
-    {
-     "path": "assets/music/lx_molan_v2.5.0.js",
-     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
-     "size": 553482
-    },
-    {
-     "path": "dex/classes.dex",
-     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
-     "size": 4413444
-    }
-   ],
-   "notes": "2027.1.1补丁7:数据库自动更新修复(回前台再查+节流15分钟+自导入提示一键更新+索引缓存穿透)+yyk-vN版号适配+切后台导入不中断(前台服务先投递+下载断点续传3轮重试+回前台接续进度)+导入提速(FXPK直激活+SQL大批量索引延后);含补丁6全部内容。",
-   "sig": "oUC3lkRVV_YrtyE2e-LaH_UV2DqYEfayJap4eNIJQaV3pBqck3DiQ5s6H8pEPVWu_c8NRu7jHA10RKRHNlOa4g"
-  },
-  {
-   "flavor": "auth",
-   "baseVersionCode": 202701001,
-   "baseVersion": "2027.1.1",
    "patch": 6,
    "minBaseVersionCode": 202701001,
    "maxBaseVersionCode": 202701001,
@@ -5164,6 +5056,60 @@
    ],
    "notes": "2027.1.1补丁6:麻豆起播验活判死+302轮换CDN/代理Range陷阱修复,撸撸番剧play页抽链撞验证门判死走兜底;含补丁5全部内容。",
    "sig": "zEXccO5SbbaYSLxEzmzrBxoZ8Dvykdq0Ow8B_J-05R3kdlE6eoQpBUyIULUd5DqGDyC5Hew3o3oRaVP4_WGnug"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
+   "patch": 7,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "ba0f22cba5083b291621ebfd3904035eace65dfe6252e5325b340183e7c426f5",
+   "size": 22590003,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "fe8e1bbb11ebb98f277a2cee30cac5353a63c496b66dc9a4008ebee1942c9d15",
+     "size": 31327192
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁7:数据库自动更新修复(回前台再查+节流15分钟+自导入提示一键更新+索引缓存穿透)+yyk-vN版号适配+切后台导入不中断(前台服务先投递+下载断点续传3轮重试+回前台接续进度)+导入提速(FXPK直激活+SQL大批量索引延后);含补丁6全部内容。",
+   "sig": "oUC3lkRVV_YrtyE2e-LaH_UV2DqYEfayJap4eNIJQaV3pBqck3DiQ5s6H8pEPVWu_c8NRu7jHA10RKRHNlOa4g"
   },
   {
    "flavor": "auth",
@@ -5655,6 +5601,60 @@
    "flavor": "auth",
    "baseVersionCode": 202701001,
    "baseVersion": "2027.1.1",
+   "patch": 17,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-17/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "97d02fac2430a8667d7f410e78b72e2b0a7b0c8ed9b5ab321cc7b9f689976b99",
+   "size": 22621364,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "38c62c44e99f009384fa1cc9223381619c0e237a6c01b12f724ef40550813e0f",
+     "size": 31392728
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁17:短剧成人合并混刷(全屏短剧档每2条混入1条成人卡一起竖滑,成人档保留分类筛选,滑近尾部续批);视频流落盘缓存(成人档/混入/站点分类第一次加载保存,下次打开直接出缓存不重新加载,过期后台刷新);含补丁16全部。",
+   "sig": "2nSm8XHarCpuO2JfwJZK7YmB26Q1FHEJpzZmatVjOCatx_VX2B83Ldebree0HivPL3Ph_4107AKwfA6zVkyiag"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
    "patch": 18,
    "minBaseVersionCode": 202701001,
    "maxBaseVersionCode": 202701001,
@@ -5704,6 +5704,60 @@
    ],
    "notes": "2027.1.1补丁18:播放失败修复(麻豆asian带Referer播完整版非10秒预览,本地死线探活跳过自动换线,页面线换链失败判死不转圈,预览片假完播自动换线);含补丁17全部。",
    "sig": "ocJHQkcok4N6KSFSbVIDfYpmJZnxr444CFilscyu4TJrtANR448yIRHtJnFda5Zuzl6c_NjM9S434NRm0BXS-w"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701002,
+   "baseVersion": "2026.12.154",
+   "patch": 1,
+   "minBaseVersionCode": 202701002,
+   "maxBaseVersionCode": 202701002,
+   "targetVersion": "2026.12.154",
+   "targetVersionCode": 202701002,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701002-1/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "3b01668b05c11c3b2bcec4ab1771cb16ecd54b8716a65e0677dca9009fcd448f",
+   "size": 22548033,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "1463b410c85f813b86268187ffc6d2aaeed494dee93cefabefa0ab3c7febf91f",
+     "size": 31261656
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "稳定版补丁1:直播源青橙/半糖置顶;直播无声修复(首次进页并发建播抢音频焦点,起播前等旧播放器释放+无声自检选轨恢复音量无音轨换线);内置站点全量实测614站,MissAV补现行域名;在线数据库导入校验失败写日志。",
+   "sig": "0gYQ-uWEvJ9knaNGpmNd-yH5Jly-YfOnbilapDUkMB-GQPc72r1N7UnLu-gAPAbkuF6QmIxfPo04ScsIfr8kCQ"
   }
  ]
 }
