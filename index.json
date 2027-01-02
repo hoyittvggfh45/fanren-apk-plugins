@@ -4859,7 +4859,7 @@
       "stations": 1,
       "category": "影视",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:43:42+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.hiker.quzuanba",
@@ -4872,7 +4872,7 @@
       "stations": 0,
       "category": "hiker",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:43:42+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.py.jable66",
@@ -4885,7 +4885,7 @@
       "stations": 1,
       "category": "影视",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:43:42+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.py.hsex02",
@@ -4898,7 +4898,7 @@
       "stations": 1,
       "category": "影视",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:43:42+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.py.rou66",
@@ -4911,7 +4911,7 @@
       "stations": 1,
       "category": "影视",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:43:42+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.py.rou123",
@@ -4924,7 +4924,7 @@
       "stations": 1,
       "category": "影视",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:53:03+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.py.av591",
@@ -4937,7 +4937,7 @@
       "stations": 1,
       "category": "影视",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:53:36+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.hiker.dage",
@@ -4950,7 +4950,7 @@
       "stations": 0,
       "category": "hiker",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T09:54:53+08:00"
     },
     {
       "pluginId": "com.fanren.plugin.py.hsck01",
@@ -4963,7 +4963,7 @@
       "stations": 1,
       "category": "影视",
       "adult": true,
-      "updatedAt": "2027-01-02"
+      "updatedAt": "2027-01-02T10:07:56+08:00"
     }
   ],
   "cores": [
