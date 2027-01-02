@@ -1,6 +1,6 @@
 {
   "name": "凡人APK站点插件仓库",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02T08:20:00+08:00",
   "minShellVersion": 20261296,
   "plugins": [
     {
@@ -2708,11 +2708,11 @@
     {
       "pluginId": "com.fanren.plugin.data.actress_db",
       "name": "🔞女优库数据库",
-      "version": "20270101slim3lyt18mdqsurendedupnamemergemissav5yk162getav67287full3sanji3731slim1hg1885getav67309hg1904madou67618av59131353qzb80885r2getav67310sanji3751madou176567qzb204647",
-      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/actress-db-20270101slim3lyt18mdqsurendedupnamemergemissav5yk162getav67287full3sanji3731slim1hg1885getav67309hg1904madou67618av59131353qzb80885r2getav67310sanji3751madou176567qzb204647/actress_db.exe",
+      "version": "v1",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/actress-db-yyk-v1/yyk-v1.sql",
       "format": "fxp1",
-      "sha256": "4a2654bdc2d21393db3097cee121294211fdfc0923a50568e8e0823ab2738691",
-      "size": 355888234,
+      "sha256": "34b5388488c1da81fcb0437ac3be59c51567eaeabd84e4a547955514d7773102",
+      "size": 355887998,
       "stations": 0,
       "updatedAt": "2027-01-02",
       "category": "数据库"
