@@ -2,7 +2,7 @@
  "flavor": "auth",
  "baseVersionCode": 202701001,
  "baseVersion": "2027.1.1",
- "patch": 11,
+ "patch": 12,
  "minBaseVersionCode": 202701001,
  "maxBaseVersionCode": 202701001,
  "targetVersion": "2027.1.1",
@@ -13,7 +13,7 @@
   "202612153": 123,
   "202612154": 123,
   "202612156": 1,
-  "202701001": 11,
+  "202701001": 12,
   "202701002": 1
  },
  "notes": "2027.1.1补丁12:磁力dn方括号编码(dn=[javlist.me]裸方括号不合URI规范致网盘云下载解析失败0B,复制/分享/115与PikPak离线提交统一encodeURIComponent dn,其余参数保留,批量提取不截断);含补丁11全部。"

@@ -5331,6 +5331,60 @@
    "flavor": "auth",
    "baseVersionCode": 202701001,
    "baseVersion": "2027.1.1",
+   "patch": 11,
+   "minBaseVersionCode": 202701001,
+   "maxBaseVersionCode": 202701001,
+   "targetVersion": "2027.1.1",
+   "targetVersionCode": 202701001,
+   "flutter": "3.50.0",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip",
+   "mirrors": [
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-11/bundle.zip"
+   ],
+   "kind": "bundle",
+   "sha256": "832bd11ad20a8b5386e2818d447feb1065f9ba05f39b8a84fd8f55b6aa7148a7",
+   "size": 22604027,
+   "files": [
+    {
+     "path": "libapp.so",
+     "sha256": "1045083ddb687bbb914b3ba9a1ab9612e46ee97b9e0a912a4663ef42a8d1e34c",
+     "size": 31327192
+    },
+    {
+     "path": "assets/jars/pan.jar",
+     "sha256": "a933b04530c4a1c4f6149250c4c51bef680a11dfec5bd7c8f6bf10ba14aa6465",
+     "size": 6775388
+    },
+    {
+     "path": "assets/modules/drengine.vpm",
+     "sha256": "d5e4eabf5b4d2bc1297ad5e4a011341551f0918f331fd19d7d4d16af7b96a584",
+     "size": 1212254
+    },
+    {
+     "path": "assets/modules/ktv.vpm",
+     "sha256": "4f21f111c06e47f7fc4990a812e78ef69971178d1eb4fedbd9e9d3f4b4563ef0",
+     "size": 181069
+    },
+    {
+     "path": "assets/music/lx_molan_v2.5.0.js",
+     "sha256": "40eb82fb06841c8ab13340ec21d9085beb9e0285d5d140d9c1de21e5ced139ce",
+     "size": 553482
+    },
+    {
+     "path": "dex/classes.dex",
+     "sha256": "7a300ccdab4623071ef5a504afa2e4a53a0af4a620320cc9c84d467a6bbc3333",
+     "size": 4413444
+    }
+   ],
+   "notes": "2027.1.1补丁11:素人女友全0部修复(gossip系列脏名云端蜜战/云雨娇啼/孕馨阁等不当演员,汇总/名单/胶囊/计数同排;素人女友只留素人桶+有可播作品真人,无播放链接316人剔除,作品数与详情同有链口径,汇总签名v7强制重建);含补丁10全部。",
+   "sig": "WcFDEtuMx5CrRYQfyGj9mbG4SOriWNP6Wd48bv-juRTSkuC-G71xvSb-6t0U-jraOfvjqV-RLttZzVU_jpSX_Q"
+  },
+  {
+   "flavor": "auth",
+   "baseVersionCode": 202701001,
+   "baseVersion": "2027.1.1",
    "patch": 12,
    "minBaseVersionCode": 202701001,
    "maxBaseVersionCode": 202701001,
