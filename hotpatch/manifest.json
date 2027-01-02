@@ -5061,25 +5061,25 @@
    "flavor": "auth",
    "baseVersionCode": 202701001,
    "baseVersion": "2027.1.1",
-   "patch": 6,
+   "patch": 7,
    "minBaseVersionCode": 202701001,
    "maxBaseVersionCode": 202701001,
    "targetVersion": "2027.1.1",
    "targetVersionCode": 202701001,
    "flutter": "3.50.0",
-   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-6/bundle.zip",
+   "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
    "mirrors": [
-    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-6/bundle.zip",
-    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-6/bundle.zip",
-    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-6/bundle.zip"
+    "https://gh-proxy.playdreamer.cn/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
+    "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip",
+    "https://gh-proxy.org/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202701001-7/bundle.zip"
    ],
    "kind": "bundle",
-   "sha256": "516e0cc8caeac03038eb8e9bdd4c1aaeffebb9d8732e8d0710c5436f478003c2",
-   "size": 22583743,
+   "sha256": "ba0f22cba5083b291621ebfd3904035eace65dfe6252e5325b340183e7c426f5",
+   "size": 22590003,
    "files": [
     {
      "path": "libapp.so",
-     "sha256": "da9e6b7a50b06e260f521cff91f7121a214e904b6ae4d9db2d1e2b28bfd49041",
+     "sha256": "fe8e1bbb11ebb98f277a2cee30cac5353a63c496b66dc9a4008ebee1942c9d15",
      "size": 31327192
     },
     {
@@ -5108,8 +5108,8 @@
      "size": 4413444
     }
    ],
-   "notes": "2027.1.1补丁6:麻豆起播验活判死+302轮换CDN/代理Range陷阱修复,撸撸番剧play页抽链撞验证门判死走兜底;含补丁5全部内容。",
-   "sig": "zEXccO5SbbaYSLxEzmzrBxoZ8Dvykdq0Ow8B_J-05R3kdlE6eoQpBUyIULUd5DqGDyC5Hew3o3oRaVP4_WGnug"
+   "notes": "2027.1.1补丁7:数据库自动更新修复(回前台再查+节流15分钟+自导入提示一键更新+索引缓存穿透)+yyk-vN版号适配+切后台导入不中断(前台服务先投递+下载断点续传3轮重试+回前台接续进度)+导入提速(FXPK直激活+SQL大批量索引延后);含补丁6全部内容。",
+   "sig": "oUC3lkRVV_YrtyE2e-LaH_UV2DqYEfayJap4eNIJQaV3pBqck3DiQ5s6H8pEPVWu_c8NRu7jHA10RKRHNlOa4g"
   }
  ]
 }
