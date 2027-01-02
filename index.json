@@ -4886,6 +4886,19 @@
       "category": "影视",
       "adult": true,
       "updatedAt": "2027-01-02"
+    },
+    {
+      "pluginId": "com.fanren.plugin.py.hsex02",
+      "name": "🔞片吧365 Tv",
+      "version": "1.0.0",
+      "url": "packages/hsex02.exe",
+      "format": "fxp1",
+      "sha256": "75ad10430427244cedd8cbfa030600040c7953113f89109cf8011b8b9125c85b",
+      "size": 10322,
+      "stations": 1,
+      "category": "影视",
+      "adult": true,
+      "updatedAt": "2027-01-02"
     }
   ],
   "cores": [
